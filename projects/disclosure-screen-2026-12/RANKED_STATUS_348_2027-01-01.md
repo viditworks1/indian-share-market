@@ -45,37 +45,45 @@ Weighted expected return is the three-scenario average: 50% base, 25% bull, 25% 
 | 7 | BLS International | 1.34x | own, sized small |
 | 8 | Valiant Organics | 1.34x | watch |
 | 9 | 20 Microns | 1.25x | watch |
-| 10 | Mayur Uniquoters | 1.24x | watch |
-| 11 | Waaree Renewable | 1.16x | watch |
-| 12 | Aries Agro | 1.15x | watch |
-| 13 | Great Eastern | 1.13x | watch at a price |
-| 14 | Dhabriya Polywood | 1.12x | watch |
-| 15 | Sanghvi Movers | 1.11x | watch |
-| 16 | Waaree Energies | 1.08x | watch |
-| 17 | Arrow Greentech | 1.08x | watch |
-| 18 | Medi Assist | 1.07x | watch |
-| 19 | Bhageria | 1.07x | watch |
-| 20 | Pennar Industries | 1.06x | watch |
-| 21 | Pix Transmissions | 1.06x | watch |
-| 22 | Bodal | 1.05x | avoid |
-| 23 | Capacit'e | 1.05x | avoid, audit gate |
-| 24 | Jyoti Resins | 1.03x | watch |
-| 25 | Kaveri Seeds | 1.02x | watch |
-| 26 | Andhra Sugars | 1.01x | watch |
-| 27 | TCI Express | 1.01x | avoid |
-| 28 | NGL Fine-Chem | 0.98x | watch |
-| 29 | Suprajit Engineering | 0.98x | watch |
-| 30 | Ambika | 0.94x | avoid |
-| 31 | Rain | 0.94x | avoid |
-| 32 | Deep Industries | 0.90x | avoid |
-| 33 | Kamat Hotels | 0.90x | avoid |
-| 34 | Jeena Sikho | 0.89x | avoid, audit gate |
-| 35 | West Coast Paper | 0.87x | avoid |
-| 36 | Sarda Energy | 0.87x | avoid |
-| 37 | Premco Global | 0.81x | avoid |
-| 38 | Steelcast | 0.80x | avoid |
-| 39 | Sika Interplant | 0.78x | avoid |
-| 40 | Repro India | 0.62x | avoid |
+| 10 | 3B Blackbio DX | 1.25x | watch |
+| 11 | Mayur Uniquoters | 1.24x | watch |
+| 12 | Waaree Renewable | 1.16x | watch |
+| 13 | Aries Agro | 1.15x | watch |
+| 14 | Great Eastern | 1.13x | watch at a price |
+| 15 | Dhabriya Polywood | 1.12x | watch |
+| 16 | Sanghvi Movers | 1.11x | watch |
+| 17 | Waaree Energies | 1.08x | watch |
+| 18 | Arrow Greentech | 1.08x | watch |
+| 19 | Medi Assist | 1.07x | watch |
+| 20 | Bhageria | 1.07x | watch |
+| 21 | Pennar Industries | 1.06x | watch |
+| 22 | Pix Transmissions | 1.06x | watch |
+| 23 | J.G. Chemicals | 1.06x | watch |
+| 24 | Bodal | 1.05x | avoid |
+| 25 | Capacit'e | 1.05x | avoid, audit gate |
+| 26 | Jyoti Resins | 1.03x | watch |
+| 27 | Kaveri Seeds | 1.02x | watch |
+| 28 | FIEM Industries | 1.02x | watch |
+| 29 | Tinna Rubber | 1.02x | watch |
+| 30 | Andhra Sugars | 1.01x | watch |
+| 31 | TCI Express | 1.01x | avoid |
+| 32 | Salzer Electronics | 1.00x | avoid |
+| 33 | NGL Fine-Chem | 0.98x | watch |
+| 34 | Suprajit Engineering | 0.98x | watch |
+| 35 | Rajratan Global | 0.97x | watch |
+| 36 | Carysil | 0.97x | watch |
+| 37 | Ambika | 0.94x | avoid |
+| 38 | Rain | 0.94x | avoid |
+| 39 | Deep Industries | 0.90x | avoid |
+| 40 | Kamat Hotels | 0.90x | avoid |
+| 41 | Jeena Sikho | 0.89x | avoid, audit gate |
+| 42 | West Coast Paper | 0.87x | avoid |
+| 43 | Sarda Energy | 0.87x | avoid |
+| 44 | Premco Global | 0.81x | avoid |
+| 45 | Steelcast | 0.80x | avoid |
+| 46 | Shivalik Bimetal | 0.79x | avoid |
+| 47 | Sika Interplant | 0.78x | avoid |
+| 48 | Repro India | 0.62x | avoid |
 
 Full reasoning, the numbers behind each scenario and the open items sit in `names/<slug>.md` for each of the 28.
 
@@ -94,14 +102,9 @@ These pass the seven automated tests and have not had a full dive. The disclosur
 | Venus Remedies | Rs 1,727 Cr | 14.2x | PASS | unread | emphasis of matter present; the text did not extract and has not been read |
 | Technocraft Industries | Rs 6,028 Cr | 15.9x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Mahanagar Gas Ltd | not available | 16.3x | PASS | excluded on size | Rs 10,960 Cr. A tenfold from here would need a market capitalisation of Rs 109,600 Cr, which is larger than all but a handful of Indian companies. This is a rejection on arithmetic, not on quality |
-| Salzer Electronics | Rs 824 Cr | 18.2x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| 3B Blackbio DX Ltd | not available | 18.5x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Advanced Enzyme Technologies Ltd | not available | 19.8x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| FIEM industries : auto ancillary player | Rs 5,658 Cr | 20.0x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Deepak Nitrite | not available | 20.3x | PASS | excluded on size | Rs 21,789 Cr. A tenfold from here would need a market capitalisation of Rs 217,890 Cr, which is larger than all but a handful of Indian companies. This is a rejection on arithmetic, not on quality |
-| J.G. Chemicals | Rs 1,863 Cr | 21.3x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Avanti Feeds Ltd | Rs 9,964 Cr | 21.5x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| Carysil (earlier Acrysil) | not available | 21.6x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Mahindra & Mahindra Ltd. | not available | 21.6x | PASS WITH FLAGS | excluded on size | Rs 432,785 Cr. A tenfold from here would need a market capitalisation of Rs 4,327,850 Cr, which is larger than all but a handful of Indian companies. This is a rejection on arithmetic, not on quality |
 | Marksans Pharma | Rs 12,328 Cr | 22.0x | PASS | excluded on size | Rs 12,328 Cr. A tenfold from here would need a market capitalisation of Rs 123,280 Cr, which is larger than all but a handful of Indian companies. This is a rejection on arithmetic, not on quality |
 | Caplin Point Laboratories | not available | 22.2x | PASS | excluded on size | Rs 15,284 Cr. A tenfold from here would need a market capitalisation of Rs 152,840 Cr, which is larger than all but a handful of Indian companies. This is a rejection on arithmetic, not on quality |
@@ -109,11 +112,9 @@ These pass the seven automated tests and have not had a full dive. The disclosur
 | Tata Power Limited | not available | 23.9x | PASS WITH FLAGS | excluded on size | Rs 102,579 Cr. A tenfold from here would need a market capitalisation of Rs 1,025,790 Cr, which is larger than all but a handful of Indian companies. This is a rejection on arithmetic, not on quality |
 | Eris Lifesciences | not available | 24.1x | PASS WITH FLAGS | excluded on size | Rs 17,981 Cr. A tenfold from here would need a market capitalisation of Rs 179,810 Cr, which is larger than all but a handful of Indian companies. This is a rejection on arithmetic, not on quality |
 | PI Industries Ltd | not available | 24.1x | PASS WITH FLAGS | excluded on size | Rs 19,115 Cr. A tenfold from here would need a market capitalisation of Rs 191,150 Cr, which is larger than all but a handful of Indian companies. This is a rejection on arithmetic, not on quality |
-| Rajratan Global | not available | 24.2x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Aarti Industries Ltd | not available | 26.2x | PASS | excluded on size | Rs 15,852 Cr. A tenfold from here would need a market capitalisation of Rs 158,520 Cr, which is larger than all but a handful of Indian companies. This is a rejection on arithmetic, not on quality |
 | Lumax Industries | Rs 5,685 Cr | 26.2x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Sheela Foam | Rs 6,241 Cr | 26.5x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| Tinna rubber | Rs 1,786 Cr | 26.7x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Pitti Engineering | Rs 3,335 Cr | 26.8x | PASS | unread | emphasis of matter present; the text did not extract and has not been read |
 | Heritage Foods Ltd | not available | 27.6x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Jubilant Ingrevia | not available | 27.7x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
@@ -140,7 +141,6 @@ These pass the seven automated tests and have not had a full dive. The disclosur
 | Bliss GVS Pharma Ltd | Rs 7,618 Cr | 46.8x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Cummins India | Rs 116,779 Cr | 50.2x | PASS | excluded on size | Rs 116,779 Cr. A tenfold from here would need a market capitalisation of Rs 1,167,790 Cr, which is larger than all but a handful of Indian companies. This is a rejection on arithmetic, not on quality |
 | Tube Investments Ltd ~ Diversified Engineeri | not available | 55.1x | PASS WITH FLAGS | excluded on size | Rs 37,965 Cr. A tenfold from here would need a market capitalisation of Rs 379,650 Cr, which is larger than all but a handful of Indian companies. This is a rejection on arithmetic, not on quality |
-| Shivalik Bimetal Controls Ltd (SBCL) | not available | 56.0x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Marico Limited (NSE: MARICO) | Rs 121,845 Cr | 60.4x | PASS WITH FLAGS | excluded on size | Rs 121,845 Cr. A tenfold from here would need a market capitalisation of Rs 1,218,450 Cr, which is larger than all but a handful of Indian companies. This is a rejection on arithmetic, not on quality |
 | Apollo Hospital : The one stop healthcare se | not available | 61.1x | PASS WITH FLAGS | excluded on size | Rs 138,292 Cr. A tenfold from here would need a market capitalisation of Rs 1,382,920 Cr, which is larger than all but a handful of Indian companies. This is a rejection on arithmetic, not on quality |
 | Navin Fluorine International Ltd | not available | 62.7x | PASS | excluded on size | Rs 57,463 Cr. A tenfold from here would need a market capitalisation of Rs 574,630 Cr, which is larger than all but a handful of Indian companies. This is a rejection on arithmetic, not on quality |

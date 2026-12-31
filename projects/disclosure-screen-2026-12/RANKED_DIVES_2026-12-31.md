@@ -366,3 +366,28 @@ Added 1 January 2027. First dives on the small names from Part 2 that had cleare
 BCL Industries takes the top of the list at 1.44x, above Websol and Transrail. Kaveri Seeds and Andhra Sugars join the watch band at 1.02x and 1.01x. Premco joins the avoids.
 
 **That makes five owns out of 348:** BCL 1.44x, Websol 1.41x, Transrail 1.41x, DDev 1.39x, BLS 1.34x. The ratio screen found BCL and Premco in the same price band and they are opposite calls, which is the point of the dives: 6.7x on a business earning 13% on capital and 15x on one earning 4% are not the same thing even though both look cheap next to the market.
+
+---
+
+## Batch 12: 3B Blackbio DX, J.G. Chemicals, FIEM Industries, Tinna Rubber, Salzer Electronics, Rajratan Global, Carysil, Shivalik Bimetal
+
+Added 1 January 2027. The last of the small Part 2 names that cleared both gates. Files in `names/` for each.
+
+| Name | Weighted | Call | The one fact that decides it |
+|---|---|---|---|
+| 3B Blackbio DX | 1.25x | watch | 18.5x, 25.5% ROCE, no debt, cash conversion 0.88x; held back by receivables at 129 days |
+| J.G. Chemicals | 1.06x | watch | sales up 66% year on year but cash conversion 0.48x |
+| FIEM Industries | 1.02x | watch | 29.3% ROCE and 20x; debtor days doubled from 28 to 50 |
+| Tinna Rubber | 1.02x | watch | 22.5% ROCE, 26.7x, and two quarters of flat sales |
+| Salzer Electronics | 1.00x | avoid | borrowings of Rs 605 Cr against reserves of Rs 593 Cr at 11.3% ROCE, 18.2x |
+| Rajratan Global | 0.97x | watch | 13.2% ROCE at 24.2x, with debt of Rs 414 Cr |
+| Carysil | 0.97x | watch | inventory at 319 days and rising every year |
+| Shivalik Bimetal | 0.79x | avoid | 56x for 26.6% ROCE, cash conversion 0.47x |
+
+**No new own.** 3B Blackbio at 1.25x is the closest and would become a candidate if its receivables were explained. The batch is a study in the same lesson: at 18-26x the businesses are decent and the price already says so.
+
+### Where the programme stands
+
+48 names dived across 12 batches. Five owns out of 348: BCL Industries 1.44x, Websol 1.41x, Transrail Lighting 1.41x, DDev Plastiks 1.39x, BLS International 1.34x. Every other name is a watch with a named reason or an avoid with a stated fact.
+
+The ratio screen cannot find the owns on its own. BCL and Premco both passed it and are opposite calls; Shivalik and 3B Blackbio both passed it and are 56x and 18.5x. What separates them is the reading, not the screen.
