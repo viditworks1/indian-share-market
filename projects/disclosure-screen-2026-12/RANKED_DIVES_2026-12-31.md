@@ -346,3 +346,23 @@ Batch 10 recorded Steelcast as "valuation not computable" because the screener p
 Steelcast is therefore an **avoid on price at 0.80x weighted**, not an unranked watch. The dated correction sits at the foot of `names/steelcast.md`; the original text is not deleted.
 
 The eight small caps of batches 9 and 10 therefore produced one near-own (Mayur Uniquoters 1.24x), five watches, two avoids (Sika 0.78x, Steelcast 0.80x), and no new own.
+
+---
+
+## Batch 11: BCL Industries, Kaveri Seeds, Andhra Sugars, Premco Global
+
+Added 1 January 2027. First dives on the small names from Part 2 that had cleared both gates. Files: `names/bcl-industries.md`, `names/kaveri-seeds-company-limited.md`, `names/andhra-sugar.md`, `names/premco-global.md`.
+
+**BCL Industries enters at 1.44x and is a fifth own, sized small.** 6.7x, 0.83x book, borrowings of Rs 504 Cr against reserves of Rs 920 Cr, receivables at 10 days, inventory at 47, operating cash flow of Rs 268 Cr against Rs 126 Cr of profit. It is the highest weighted expected return in the programme and it is an own with a named risk: ROCE of 12.8% is the lowest of the five, and the contingent note names Kushal Impex, a proprietorship of a relative of a key managerial person, at Rs 209.55 lakh against Rs 46.51 lakh the year before. Base case assumes only a partial re-rating to 8x because ethanol is a policy business.
+
+**Kaveri Seeds 1.02x, watch.** 15.6x, 15.8% ROCE, Rs 4 Cr of borrowings, 60.50% promoter holding, but operating cash flow turned negative in the latest year and the price is full.
+
+**Andhra Sugars 1.01x, watch.** 0.60x book and almost no debt, but ROCE of 8.44% and ROE of 6.14%. Cheap for a reason: a business earning 8% on capital does not compound.
+
+**Premco Global 0.81x, avoid.** ROCE of 4.38% and ROE of 2.20% at 15.1x, with inventory at 205 days. The balance sheet is not the problem; the returns are.
+
+### Interim order across 40 names
+
+BCL Industries takes the top of the list at 1.44x, above Websol and Transrail. Kaveri Seeds and Andhra Sugars join the watch band at 1.02x and 1.01x. Premco joins the avoids.
+
+**That makes five owns out of 348:** BCL 1.44x, Websol 1.41x, Transrail 1.41x, DDev 1.39x, BLS 1.34x. The ratio screen found BCL and Premco in the same price band and they are opposite calls, which is the point of the dives: 6.7x on a business earning 13% on capital and 15x on one earning 4% are not the same thing even though both look cheap next to the market.
