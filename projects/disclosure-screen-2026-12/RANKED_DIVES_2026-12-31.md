@@ -314,3 +314,25 @@ None of the three is an own, and the reason is the same in each case: the price 
 ### Interim order across 31 names
 
 Unchanged at the top. Pix Transmissions sits between Waaree Energies and Medi Assist on 1.06x; Dhabriya Polywood between Sanghvi Movers and Waaree Energies on 1.12x; Arrow Greentech level with Waaree Energies on 1.08x and placed below it on the balance-sheet tie-break.
+
+---
+
+## Batch 10: Mayur Uniquoters, NGL Fine-Chem, Suprajit Engineering, Sika Interplant, Steelcast
+
+Added 1 January 2027. The remaining five of the eight small caps from the widened universe. Files: `names/mayur-uniquoters.md`, `names/ngl-fine-chem-ltd.md`, `names/suprajit-engineering-ltd.md`, `names/sika-interplant-systems.md`, `names/steelcast.md`.
+
+**Mayur Uniquoters 1.24x, watch, and the closest of the eight to an own.** 13.2x, 24.5% ROCE, borrowings of Rs 3 Cr against reserves of Rs 1,201 Cr, revenue up from Rs 216 Cr to Rs 283 Cr a quarter. The one thing between it and an own is cash conversion of 0.59x with inventory at 170 days.
+
+**NGL Fine-Chem 0.98x, watch.** 30.6x for 18.6% ROCE, borrowings of Rs 127 Cr against reserves of Rs 360 Cr, cash conversion 0.68x. The business is fine; the multiple assumes the growth arrives.
+
+**Suprajit Engineering 0.98x, watch.** 34.0x for 15.5% ROCE, borrowings of Rs 975 Cr against reserves of Rs 1,522 Cr, and a Rs 13 Cr quarter between two Rs 50 Cr quarters that needs explaining.
+
+**Sika Interplant 0.78x, avoid.** 54.6x on a top line that has fallen from Rs 68.0 Cr to Rs 46.4 Cr a quarter. The cleanest example in this programme of a good small business at a price that already assumes the recovery.
+
+**Steelcast: watch, valuation not computable.** Debt-free, Rs 422 Cr of reserves, about Rs 94 Cr of profit over twelve months, 45.00% promoter holding unchanged for twelve quarters, and a quantified US judgment of USD 277,379 in Note 38(c). The source carries no market cap, price or P/E for this company, so the expected return is recorded as not computable rather than estimated. At 15x it is a candidate; at 25x it is not, and that is a fact to look up.
+
+### Interim order across 36 names
+
+Mayur Uniquoters enters at 1.24x, between 20 Microns and Waaree Renewable. Pix 1.06x, Arrow 1.08x, Dhabriya 1.12x, NGL 0.98x and Suprajit 0.98x slot into the watch band below the owns. Sika 0.78x joins the avoid list. Steelcast is unranked pending its price.
+
+The eight small caps produced one near-own (Mayur), five watches, one avoid and one unranked. None of them failed on business quality: they failed on cash conversion or on price. That is a materially different result from the first 28, where the failures were balance sheets, write-offs and auditor problems, and it is what widening the universe was meant to test.
