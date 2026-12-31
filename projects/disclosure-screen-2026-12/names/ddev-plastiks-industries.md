@@ -1,6 +1,6 @@
 # DDev Plastiks Industries
 
-**Research as of 31 December 2026.** First-pass dive, 31 Dec 2026. Open items listed at the end.
+**Research as of 31 December 2026.** Revision 2, 31 Dec 2026: the Kkalpana related-party amounts are now read and stated at the end. Open items listed there too.
 
 ## Recommendation
 
@@ -50,3 +50,21 @@ Kkalpana Industries is the listed parent, holds 74.99%, and is party to material
 - The forum argument not written up.
 
 The recommendation is "own, sized small" on the evidence in hand. If the Kkalpana transactions turn out to be a large share of DDev's purchases or sales, that call changes to watch, and the document will carry the correction with its date.
+## 31 December 2026, later: the Kkalpana transactions, read
+
+The AOC-2 for FY25 gives the amounts, and they are larger than "a resolution exists" implied:
+
+| Item | Detail |
+|---|---|
+| Counterparty | Kkalpana Industries (India) Ltd, described as a **fellow subsidiary having a common holding company and promoters**, not the parent itself |
+| Nature | sale, purchase or supply of goods, directly or through an agent, **plus a royalty and branding fee** |
+| Value approved | goods up to **Rs 300 Cr**; royalty and branding fee up to **Rs 15 Cr**, at Re 1 per kg of finished goods |
+| Duration | FY2024-25, twelve months |
+| Approval | board 20 May 2024; members by postal ballot, result declared 26 June 2024 |
+| Advances paid | nil |
+
+Against DDev's own scale (revenue of about Rs 3,600 Cr annualised, profit Rs 219 Cr), Rs 300 Cr of related-party trade is roughly 8% of revenue and the Rs 15 Cr royalty is about 7% of profit.
+
+**What this does to the call.** The trade is large enough to matter but not large enough to define the business. The royalty is the part that deserves the weight: a polymer processor paying a related party a branding fee of up to Rs 15 Cr a year is paying for the name it sells under, and that payment is a permanent, approved transfer of about 7% of profit to a promoter-affiliated entity. That is not misconduct and it was approved by shareholders. It is a leak, and it belongs in the base case rather than in a footnote.
+
+The call stays **own it, sized small**, with the royalty named: about 7% of profit leaves for a related party, which is one more reason this is a small position and not a core one. The remaining open items are the contingent liabilities note and the peer set.

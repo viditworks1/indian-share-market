@@ -136,3 +136,34 @@ Four more, same basis. All first-pass; each document lists what is open.
 16. Repro India 0.62x (avoid)
 
 **Three owns now, all sized small.** Websol, Transrail and DDev share a shape: high return on capital, little debt relative to equity, and a multiple between 8x and 12x. That is what the dives keep finding, and it is a more useful answer than "the cheap end fails": the cheap end fails on the *very* cheapest names, and the ones worth owning are one tier up in price with much better capital returns.
+## Batch 5, first-pass dives, 31 December 2026
+
+| Name | Weighted | Base | Call | The one thing that decides it |
+|---|---|---|---|---|
+| Waaree Renewable Technologies | 1.16x | 1.23x | Watch | 83% ROCE and 68% ROE at 12.2x, but borrowings went from Rs 146 Cr to Rs 1,493 Cr in one year and now exceed reserves |
+| Sanghvi Movers | 1.11x | 1.16x | Watch | Crane rental at 14.6x with borrowings from Rs 183 Cr to Rs 805 Cr in three years to buy fleet: the earnings arrive after the interest |
+| West Coast Paper Mills | 0.87x | 0.87x | **Avoid** | A paper mill earning 6% on capital at the top of its cycle, priced at 13.7x, with 72% of its loans and advances to related parties |
+
+**Closed since the last batch:** DDev's Kkalpana transactions are Rs 300 Cr of goods and a Rs 15 Cr royalty and branding fee, about 7% of profit leaving to a promoter-affiliated fellow subsidiary, approved by postal ballot. The call stays own, sized small, with the royalty named in the base case.
+
+**Interim order across nineteen names:**
+
+1. SAMHI 1.53x (watch)
+2. Websol 1.41x (own)
+3. Transrail Lighting 1.41x (own, first pass)
+4. IRM Energy 1.40x (watch)
+5. DDev Plastiks 1.39x (own, first pass)
+6. Valiant Organics 1.34x (watch)
+7. 20 Microns 1.25x (watch)
+8. Waaree Renewable 1.16x (watch)
+9. Aries Agro 1.15x (watch)
+10. Great Eastern 1.13x (watch at a price)
+11. Sanghvi Movers 1.11x (watch)
+12. Bhageria 1.07x (watch)
+13. Capacit'e 1.05x (avoid, audit gate)
+14. Bodal 1.05x (avoid)
+15. Ambika 0.94x (avoid)
+16. Rain 0.94x (avoid)
+17. Kamat Hotels 0.90x (avoid)
+18. West Coast Paper 0.87x (avoid)
+19. Repro India 0.62x (avoid)
