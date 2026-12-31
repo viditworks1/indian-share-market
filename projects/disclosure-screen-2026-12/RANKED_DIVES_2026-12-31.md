@@ -52,3 +52,27 @@ Eighty names from the shortlist, including the data-thin names the screen could 
 **The two avoids are not the same.** Ambika's 0.94x comes from a flat business at 0.78x book: the assets limit the damage, the earnings do not grow. Rain's 0.94x comes from a levered cyclical whose profit swung from a Rs 1,079 Cr quarterly loss to a Rs 780 Cr year in under two years. Same expected return, different shape of risk, and the second is the one that can take the equity to zero.
 
 **What the correction says about the screen.** The cheap end of the price-ordered shortlist produced two avoids, one watch and two names worth owning at the right size. That is a worse hit rate than the screen's PASS count suggests, and it is the same conclusion as revision 1: the screen removes red flags, it does not find returns.
+## Batch 2, first-pass dives, 31 December 2026
+
+Four more names off the shortlist, dived on the same basis. These are first-pass: each document lists what is still open, and none of them is marked finished.
+
+| Name | Weighted | Base | Call | The one thing that decides it |
+|---|---|---|---|---|
+| DDev Plastiks Industries | 1.39x | 1.40x | Own, sized small | ROCE 31-45% with Rs 76 Cr of debt at 10.2x, but the top line is growing a third and the parent holds 74.99%: the related-party amounts with Kkalpana are the next read |
+| 20 Microns | 1.25x | 1.22x | Watch | Cash conversion 3.8x and 17% ROCE, but flat sales for two years and contingent liabilities named a key audit matter, size not yet read |
+| Capacit'e Infraprojects | 1.05x | 1.06x | **Avoid** | Qualified auditor opinion on trade receivables, carried since September 2023, with debtor days going from 71 to 151 in a year |
+| Repro India | 0.62x | 0.40x | **Avoid** | The 3.5x multiple is one quarter of Rs 128.56 Cr inside a business earning 1.2% on capital, plus a Rs 58 Cr customs demand from 2006-09 imports |
+
+**Interim order across the nine names dived so far**, on weighted expected return with the stated tie-break rule:
+
+1. SAMHI 1.53x (watch)
+2. Websol 1.41x (own)
+3. DDev Plastiks 1.39x (own, first pass)
+4. 20 Microns 1.25x (watch)
+5. Great Eastern 1.13x (watch at a price)
+6. Capacit'e 1.05x (avoid, on the audit gate)
+7. Ambika 0.94x (avoid)
+8. Rain 0.94x (avoid)
+9. Repro India 0.62x (avoid)
+
+**What Capacit'e adds to the argument.** It is the first name where the screen passed everything and the dive found a red flag the machine could not see: a qualified opinion on the largest asset in the business. Four of the nine names have now been rejected or downgraded on something a ratio screen cannot detect (a qualified opinion, a one-off quarter, a key audit matter, a flat top line). That is the case for doing the dives at all, and it is the case for not publishing the price-ordered shortlist as a list of opportunities.
