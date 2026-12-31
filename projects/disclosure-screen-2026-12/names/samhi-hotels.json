@@ -2,7 +2,7 @@
  "slug": "samhi-hotels",
  "name": "SAMHI Hotels",
  "research_as_of": "2026-12-31",
- "revision": "2026-12-31 first dive",
+ "revision": "2026-12-31 rev2",
  "recommendation": {
   "call": "watch",
   "price_trigger_inr": null,
@@ -22,9 +22,9 @@
  },
  "manual_tests": {
   "auditor": {
-   "status": "open",
-   "finding": "two-column layout; opinion paragraph does not extract reliably, page located, OCR needed",
-   "source": "FY2024-25 AR",
+   "status": "closed",
+   "finding": "unmodified opinion, standalone and consolidated; B S R & Co. LLP (FRN 101248W/W-100022) for FY25; scheduled rotation to Walker Chandiok & Co. LLP (FRN 001076N/N500013) for five years from the 15th AGM (board 3 Jul 2025), not a resignation; CARO Rule 11(g) exception on accounting-software audit trail; audit fee Rs 43.66 mn consolidated, no separate non-audit fee disclosed",
+   "source": "FY2024-25 AR auditor's report pp83-89 and 128-133; AGM notice item 3",
    "date": "2026-12-31"
   },
   "contingent": {
@@ -35,8 +35,8 @@
   },
   "rpt": {
    "status": "closed",
-   "finding": "directors' report: Section 188 transactions arm's length, ordinary course, none materially significant",
-   "source": "FY2024-25 AR directors' report p27",
+   "finding": "Section 188 transactions arm's length, ordinary course, none materially significant (directors' report p27); but note-level disclosure: loans to related parties Rs 5,445.76 mn = 45.70% of total loans, Rs 472.68 mn with no repayment terms, Rs 4,973.08 mn on demand; auditors unable to comment on regularity where no schedule is stipulated",
+   "source": "FY2024-25 AR directors' report p27 and CARO annexure p87",
    "date": "2026-12-31"
   }
  },

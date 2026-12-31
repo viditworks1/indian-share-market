@@ -1,6 +1,6 @@
 # Rain Industries
 
-**Research as of 31 December 2026.** Revision: first dive, 31 Dec 2026.
+**Research as of 31 December 2026.** Revision: rev2, 31 Dec 2026 (contingent liabilities tabulated).
 
 ## Recommendation
 
@@ -62,3 +62,24 @@ Rain is at half the sector multiple with a third of the returns and four times t
 ## Sources
 
 FY2024 annual report (BSE filing, retrieved 31 Dec 2026): auditor's report, related-party note p184 (OCR), contingent-liability note. Filings summary retrieved 31 Dec 2026. Prior note: `projects/valuepickr-open-screen/data/rain-industries.json`.
+
+## 31 December 2026, later the same evening: contingent liabilities tabulated
+
+Note 45 to the consolidated accounts (Rs million, 31 Dec 2024 vs 31 Dec 2023):
+
+| Item | 2024 | 2023 |
+|---|---|---|
+| Income tax demands | 239.84 | 225.84 |
+| Wheeling charges (APERC matter, in dispute since 2002) | 447.76 | 447.76 |
+| Grid support charges | 40.74 | 37.13 |
+| State load dispatch centre and minimum energy/demand charges | 2.95 | 2.95 |
+| Customs, sales tax, service tax and excise matters under dispute | 1,905.83 | 2,007.95 |
+| Fuel surcharge adjustment levied by distribution companies | 232.14 | 192.58 |
+| Others | 466.69 | 466.69 |
+| **Total** | **3,335.95** | **3,380.90** |
+
+Rs 3.34 bn, about Rs 334 Cr, against reserves of Rs 7,927 Cr: roughly 4% of net worth. The customs and excise block fell because the Supreme Court dismissed CESTAT's appeal on cess for export-oriented units and the company reduced the exposure. A bank guarantee of Rs 146.96 mn stands behind the wheeling-charges claim, which is the oldest and most contested item.
+
+**Class: bad, but not because of the size.** These are long-running tax and electricity-regulatory disputes in the Indian cement and carbon subsidiaries, some twenty years old, and they sit on top of a company whose interest cover is already the reason it ranks last. Nothing here is a fraud signal; what it shows is a group that has spent two decades arguing with regulators in its most capital-intensive businesses while earning close to nothing on its equity. That is the same fact the leverage finding already carries.
+
+The recommendation does not change: avoid. The contingent liabilities are not the reason; the Rs 10,795 Cr of borrowings against Rs 7,927 Cr of reserves is.

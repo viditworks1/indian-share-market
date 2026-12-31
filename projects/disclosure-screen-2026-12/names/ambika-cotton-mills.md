@@ -1,6 +1,6 @@
 # Ambika Cotton Mills
 
-**Research as of 31 December 2026.** Revision: first dive, 31 Dec 2026.
+**Research as of 31 December 2026.** Revision: rev2, 31 Dec 2026 (related-party statement read and sized).
 
 ## Recommendation
 
@@ -54,3 +54,17 @@ Prior note: `projects/valuepickr-open-screen/data/ambika-cotton-mills.json`.
 ## Sources
 
 FY2025 annual report (BSE filing, retrieved 31 Dec 2026): auditor's report, contingent liabilities note, directors' report. Filings summary (annual P&L, cash flow, ratios) retrieved 31 Dec 2026. Prior note: `projects/valuepickr-open-screen/data/ambika-cotton-mills.json`.
+
+## 31 December 2026, later the same evening: related-party statement read and sized
+
+The directors' report states that the company has no transactions with related parties as defined in Section 188 of the Companies Act, 2013, and therefore no Form AOC-2. The notes' own related-party disclosure, under the SEBI LODR additional-disclosure section, is limited to key managerial personnel and their relatives (Rs lakh, FY25):
+
+| Person | Relationship | Salary | Sitting fees | Total | Balance payable |
+|---|---|---|---|---|---|
+| P.V. Chandran | Chairman, KMP | 24.00 | 1.25 | 25.25 | 1.99 |
+| Vidya Jyothish Pillai | Daughter of the chairman | nil | 2.25 | 2.25 | nil |
+| Bhavya Chandran | Daughter of the chairman | nil | 1.25 | 1.25 | nil |
+
+Rs 28.75 lakh in total, against a company with Rs 779 Cr of market cap. **Class: clean.** There is no promoter trading company, no group entity taking a margin, no loans to related parties and no rent paid to the family. For a Coimbatore family-controlled mill that is the single most common way value leaks out, and here it does not.
+
+The recommendation does not change: avoid, and for the reason already given, which has nothing to do with governance. The business has not grown in thirteen years.

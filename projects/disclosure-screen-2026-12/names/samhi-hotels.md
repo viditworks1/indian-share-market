@@ -1,6 +1,6 @@
 # SAMHI Hotels
 
-**Research as of 31 December 2026.** Revision: first dive, 31 Dec 2026.
+**Research as of 31 December 2026.** Revision: rev2, 31 Dec 2026 (auditor test closed, related-party loans sized).
 
 ## Recommendation
 
@@ -54,3 +54,20 @@ Prior note: `projects/valuepickr-open-screen/data/samhi-hotels.json`.
 ## Sources
 
 FY2024-25 annual report (BSE filing, retrieved 31 Dec 2026): Note 40 contingent liabilities and commitments (p178), directors' report (p27). Filings summary (ratios, borrowings, reserves) retrieved 31 Dec 2026. Prior note: `projects/valuepickr-open-screen/data/samhi-hotels.json`.
+
+## 31 December 2026, later the same evening: the auditor test is closed
+
+The one test left open in rev1 is now read. Source: FY2024-25 annual report PDF, auditor's report pages 83-89 (standalone) and 128-133 (consolidated). The two-column pages turned out to be legible through text extraction in reading order; OCR was not needed in the end.
+
+| Item | Finding | Class |
+|---|---|---|
+| Opinion, standalone and consolidated | Unmodified. "In our opinion and to the best of our information and according to the explanations given to us, the aforesaid standalone financial statements give the information required by the Companies Act, 2013 in the manner so required and give a true and fair view." No qualification, no emphasis of matter, no going-concern paragraph. | clean |
+| Auditor, FY25 | B S R & Co. LLP, Chartered Accountants (FRN 101248W/W-100022). | clean |
+| Auditor change | BSR completes its second and final term at the 15th AGM. Walker Chandiok & Co. LLP (FRN 001076N/N500013) is appointed for five years from that AGM (board resolution 3 July 2025; item 3 of the AGM notice). This is rotation at the end of the statutory term, not a resignation, a dispute or a fee disagreement. The notice discloses that the same firm audited SAMHI before BSR. | clean |
+| Audit fee and independence | FY25 statutory audit fee Rs 43.66 mn consolidated, Rs 20.10 mn standalone, described as including "other services, if any"; no separate non-audit fee is disclosed. Proposed FY26 fee about Rs 30 mn. | clean |
+| CARO Rule 11(g) | Exception reported: the accounting software's audit trail was not enabled and operating effectively for part of the period. | flag |
+| Related-party loans | Loans to related parties Rs 5,445.76 mn = 45.70% of total loans. Of that, Rs 4,973.08 mn is repayable on demand and Rs 472.68 mn has no terms or period of repayment stipulated. Auditors state they are unable to comment on the regularity of repayment where no schedule is stipulated: Paulmech Rs 216.50 mn, Argon Rs 1,296.27 mn, Duet India Hotels (Chennai) Rs 3.00 mn, Duet India Hotels (Hyderabad) Rs 448.58 mn. | flag |
+
+**What this changes.** The auditor line in "What would change the call" is now satisfied: the opinion is unmodified and the change of auditor is a scheduled rotation, which is what a well-governed company does at the end of a firm's term, not a warning. The call itself does not move, because the two flags land on the same point the rev1 note already made: this is a leveraged group whose parent funds its subsidiaries. Nearly half the loan book being related-party lending, a third of it with no repayment terms, is part of the leverage story, not a separate one. The audit-trail exception is a process finding and is common; it is recorded rather than weighted.
+
+The recommendation stays: watch, do not own yet, until core earnings carry the multiple and net debt/EBITDA is under 2.5x.

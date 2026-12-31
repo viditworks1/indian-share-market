@@ -2,7 +2,7 @@
  "slug": "rain-industries",
  "name": "Rain Industries",
  "research_as_of": "2026-12-31",
- "revision": "2026-12-31 first dive",
+ "revision": "2026-12-31 rev2",
  "recommendation": {
   "call": "avoid",
   "reason": "7.3x is a leverage trap: Rs 10,795 Cr borrowings vs Rs 7,927 Cr reserves, ROE ~3% through a cycle"
@@ -32,8 +32,8 @@
   },
   "contingent": {
    "status": "closed",
-   "finding": "tax and legal disputes; amount to be tabulated",
-   "source": "FY2024 AR",
+   "finding": "Note 45 consolidated total Rs 3,335.95 mn: income tax 239.84, wheeling charges 447.76 (BG 146.96, disputed since 2002), grid support 40.74, SLDC/minimum demand 2.95, customs/sales tax/service tax/excise 1,905.83, fuel surcharge adjustment 232.14, others 466.69. About 4% of reserves; long-running regulatory disputes, not a fraud signal",
+   "source": "FY2024 AR Note 45 consolidated (p361 area)",
    "date": "2026-12-31"
   }
  },

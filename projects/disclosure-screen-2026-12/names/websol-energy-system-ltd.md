@@ -1,6 +1,6 @@
 # Websol Energy System
 
-**Research as of 31 December 2026.** Revision: first dive, 31 Dec 2026.
+**Research as of 31 December 2026.** Revision: rev2, 31 Dec 2026 (contingent liabilities and capital commitments tabulated).
 
 ## Recommendation
 
@@ -63,3 +63,26 @@ At 7.8x Websol trades at roughly half the sector multiple for the best returns i
 ## Sources
 
 FY2025 annual report (BSE filing, retrieved 31 Dec 2026): auditor's report p131, RPT and contingent-liability notes. Filings summary (ratios, borrowings, cash flow) retrieved 31 Dec 2026. Peer multiples from the same filings source on the same date. Prior note: `projects/valuepickr-open-screen/data/websol-energy-system-ltd.json`.
+
+## 31 December 2026, later the same evening: contingent liabilities and commitments tabulated
+
+Note 35, "Other disclosures and additional regulatory information" (Rs lakh, 31 Mar 2025 vs 31 Mar 2024):
+
+| Item | 31 Mar 2025 | 31 Mar 2024 |
+|---|---|---|
+| Excise duty and penalty | 57.12 | 57.12 |
+| Employee provident fund damages and interest | nil | 15.82 |
+| Income tax | 7,506.54 | 10,622.20 |
+| **Contingent liabilities total** | **7,563.66** | **10,695.14** |
+| Capital commitments, PPE net of advances | 7,823.75 | 815.79 |
+| Letter of comfort issued for a related party | 590.00 | 590.00 |
+
+Two things matter here.
+
+**The income-tax demand is Rs 75.07 Cr, and it fell from Rs 106.22 Cr.** The company has provided Rs 7.50 Cr of it against an appeal it expects to partly lose. At Rs 75 Cr it is about 10% of reserves and close to a full year's PAT of Rs 80 Cr. It is not new, it is shrinking, and it is partly provided for, so it does not disturb the "own it" call, but it does cap how much of the balance sheet you can treat as spare: the net-cash position is real on borrowings of Rs 12 Cr, and this is the one claim that could take a bite out of it.
+
+**Capital commitments jumped from Rs 8.16 Cr to Rs 78.24 Cr.** That is the clearest single piece of evidence that the growth is being spent on, not just reported: capacity is being added, and the Rs 255 Cr of operating cash flow is funding it without borrowing. It also means FY26 free cash flow will be lower than FY25, which the base case should carry.
+
+The letter of comfort of Rs 5.90 Cr for a related party is small and has not moved in a year. **Class: flag, sized.**
+
+The recommendation does not change: own it, sized small. The reason to size it small was never the balance sheet; it is the solar policy cycle, and a Rs 75 Cr tax demand that is being argued rather than settled adds to that rather than replacing it.
