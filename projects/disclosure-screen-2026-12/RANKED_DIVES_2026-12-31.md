@@ -59,7 +59,7 @@ Four more names off the shortlist, dived on the same basis. These are first-pass
 | Name | Weighted | Base | Call | The one thing that decides it |
 |---|---|---|---|---|
 | DDev Plastiks Industries | 1.39x | 1.40x | Own, sized small | ROCE 31-45% with Rs 76 Cr of debt at 10.2x, but the top line is growing a third and the parent holds 74.99%: the related-party amounts with Kkalpana are the next read |
-| 20 Microns | 1.25x | 1.22x | Watch | Cash conversion 3.8x and 17% ROCE, but flat sales for two years and contingent liabilities named a key audit matter, size not yet read |
+| 20 Microns | 1.25x | 1.22x | Watch | Cash conversion 3.8x and 17% ROCE, but flat sales for two years. Contingent liabilities since closed at Rs 8.44 Cr, 1.7% of reserves: the watch now rests on volume growth alone |
 | Capacit'e Infraprojects | 1.05x | 1.06x | **Avoid** | Qualified auditor opinion on trade receivables, carried since September 2023, with debtor days going from 71 to 151 in a year |
 | Repro India | 0.62x | 0.40x | **Avoid** | The 3.5x multiple is one quarter of Rs 128.56 Cr inside a business earning 1.2% on capital, plus a Rs 58 Cr customs demand from 2006-09 imports |
 
@@ -76,3 +76,33 @@ Four more names off the shortlist, dived on the same basis. These are first-pass
 9. Repro India 0.62x (avoid)
 
 **What Capacit'e adds to the argument.** It is the first name where the screen passed everything and the dive found a red flag the machine could not see: a qualified opinion on the largest asset in the business. Four of the nine names have now been rejected or downgraded on something a ratio screen cannot detect (a qualified opinion, a one-off quarter, a key audit matter, a flat top line). That is the case for doing the dives at all, and it is the case for not publishing the price-ordered shortlist as a list of opportunities.
+## Batch 3, first-pass dives, 31 December 2026
+
+Four more, same basis. All first-pass; each document lists what is open.
+
+| Name | Weighted | Base | Call | The one thing that decides it |
+|---|---|---|---|---|
+| IRM Energy | 1.40x | 1.37x | Watch | 10.2x and 0.84x book for a city gas distributor whose ROCE fell from 47% to 8% while it built new geographies; debt is down from Rs 251 Cr to Rs 70 Cr and sales are up 29%, so the trade is the return recovering |
+| Valiant Organics | 1.34x | 1.34x | Watch | ROCE from 30% to 5% in four years with sales up half; at 12x the whole question is whether 30% or 5% was the anomaly |
+| Aries Agro | 1.15x | 1.18x | Watch | Debtor days 118 to 46 and inventory days 271 to 148 in six quarters, ROCE 13% to 21%: real, but earnings swing on the monsoon |
+| Bodal Chemical | 1.05x | 1.07x | Avoid | Revenue up 76% with ROCE at 5.6% on Rs 822 Cr of debt; the latest quarter includes a fire loss that the auditor flags by emphasis of matter |
+
+**Closed since the last batch:** 20 Microns' contingent liabilities are Rs 8.44 Cr, 1.7% of reserves, down from Rs 11.06 Cr. The auditor's key-audit-matter language is about judgement, not size. That item is no longer open.
+
+**Interim order across thirteen names**, on weighted expected return with the tie-break rule:
+
+1. SAMHI 1.53x (watch)
+2. Websol 1.41x (own)
+3. IRM Energy 1.40x (watch)
+4. DDev Plastiks 1.39x (own, first pass)
+5. Valiant Organics 1.34x (watch)
+6. 20 Microns 1.25x (watch)
+7. Aries Agro 1.15x (watch)
+8. Great Eastern 1.13x (watch at a price)
+9. Capacit'e 1.05x (avoid, audit gate)
+10. Bodal Chemical 1.05x (avoid)
+11. Ambika 0.94x (avoid)
+12. Rain 0.94x (avoid)
+13. Repro India 0.62x (avoid)
+
+**What the batch shows.** Eight of the thirteen are now "watch" or better, and only two are "own". The dives keep producing the same shape: cheap names with a real but unresolved question. That is a different problem from a screen full of red flags, and it is worth saying plainly: in this universe the binding constraint is not finding cheap businesses, it is finding cheap businesses where the open question has an answer that can be checked in the next two quarters.

@@ -46,3 +46,19 @@ A 1.25x expected return would rank it third in this set, above Great Eastern. It
 - Prior repo note not re-read in this pass.
 - Peer set not built: the mineral-processing names in the universe are not a clean comparison.
 - The forum argument not written up.
+## 31 December 2026, later: the contingent liability is closed, and it is small
+
+Note 44 to the consolidated accounts (Rs lakh, 31 March 2025 vs 31 March 2024):
+
+| Item | 2025 | 2024 |
+|---|---|---|
+| Statutory claims | 405.39 | 667.39 |
+| of which sales tax, VAT and CST (net of Rs 4.50 lakh deposited under protest) | 44.10 | 37.22 |
+| of which income tax (net of refunds adjusted and paid under protest) | 157.36 | 157.36 |
+| of which labour disputes | 203.93 | 472.81 |
+| Claims against the group not acknowledged as debt | 438.51 | 438.51 |
+| **Total** | **843.90** | **1,105.90** |
+
+Rs 8.44 Cr against reserves of Rs 494 Cr is 1.7%, and it fell by Rs 2.62 Cr over the year. The auditor's key-audit-matter language ("the amount involved is significant") is about the judgement involved in quantifying the claims, not about a number that threatens the balance sheet.
+
+That removes the reason this name sat at "watch pending the contingent amount". It does not make it an own: the top line is still flat at Rs 215-261 Cr a quarter for two years, and the base case of 1.22x rests on growth the last two years do not show. **The call stays watch, and it now rests on one thing only: whether volume growth returns.**
