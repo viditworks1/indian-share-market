@@ -5,13 +5,20 @@ def get(u,t=30):
     return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=t).read()
 def ar_links(code):
     h=get(f'https://www.screener.in/company/{code}/consolidated/').decode('utf-8','ignore')
-    # annual report links
-    links=re.findall(r'href="(https?://[^"]*(?:annualreport|AnnualReport|annual_report)[^"]*)"',h,re.I)
-    if not links:
-        i=h.find('Annual reports')
-        seg=h[i:i+4000] if i>0 else ''
-        links=re.findall(r'href="([^"]+)"',seg)
-    return list(dict.fromkeys(links))[:3], h
+    i=h.find('Annual reports')
+    seg=h[i:i+20000] if i>0 else h
+    # pair each "Annual Report YYYY" label with the next href after it
+    pairs=[]
+    for m in re.finditer(r'Annual Report\s*(\d{4})',seg):
+        nxt=seg.find('href="',m.end())
+        if nxt<0: continue
+        end=seg.find('"',nxt+6)
+        pairs.append((int(m.group(1)),seg[nxt+6:end]))
+    pairs.sort(reverse=True)
+    seen=[]; 
+    for y,u in pairs:
+        if u not in [x[1] for x in seen]: seen.append((y,u))
+    return [u for y,u in seen[:3]], h
 TERMS={'auditor':[r'qualified opinion',r'auditor.{0,40}resign',r'resignation of.{0,30}auditor',r'emphasis of matter',r'disclaimer of opinion'],
        'rpt':[r'related part'],'contingent':[r'contingent liabilit']}
 slug=sys.argv[1]
