@@ -12,7 +12,7 @@ Seven machine-readable: promoter holding 4-quarter change (FAIL <= -1.0pp), pled
 Three not machine-readable at this scale: auditor identity and qualifications, related-party transactions, contingent liabilities. Never marked clean. A forum keyword hit makes them "manual check required" with the post date.
 
 ## Result (31 Dec 2026)
-200 names: 84 FAIL, 42 PASS, 47 PASS WITH FLAGS, 27 NOT JUDGEABLE (26 with no retrievable filings summary, 1 too sparse).
+200 names, evidence classed in three parts (revision 2, 31 Dec 2026): 84 BAD (FAIL), 58 CLEAN (23 PASS + 35 PASS WITH FLAGS), 58 ABSENT (DATA-THIN - one or more tests not computable, own bucket, judged at the annual report in the dive).
 
 Exclusions by red flag: promoter 31, cash conversion 31, quarterly decline 20, inventory 20, dilution 19, debtor 13.
 
@@ -26,3 +26,7 @@ Exclusions by red flag: promoter 31, cash conversion 31, quarterly decline 20, i
 
 ## Method notes
 Prices and multiples at the 31 Dec 2026 close. Filings summaries retrieved 31 December 2026. A missing filing is never a pass. No verdict rests on the forum alone: forum scans can add a flag, never clear one.
+
+## Revision history
+- 2026-12-31 rev1: first screen, 200 names, single NOT JUDGEABLE bucket.
+- 2026-12-31 rev2: evidence split into clean / absent / bad; DATA-THIN is its own bucket and is not ranked below judged names for thin history; metrics that cannot be computed are stated with their reason, never scored zero.

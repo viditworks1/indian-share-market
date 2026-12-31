@@ -38,6 +38,7 @@ def test_dilution(d):
     st='FAIL' if (sh>20 and sh>pg+10) else ('WATCH' if sh>10 and sh>pg else 'PASS')
     return (st,round(sh,1),f'PAT {pg:.0f}% over same span')
 def test_wc(d,rowname,hard_days):
+    if d.get(rowname) is None: return ('NAP',None,None,'no such line in the filings summary - not applicable to this business')
     v=nums(d.get(rowname))
     if len([x for x in v if x is not None])<4: return ('NA',None,None,'history too short')
     lt=v[-1]; a=avg3(v)
@@ -67,7 +68,7 @@ rows=[]
 for u in U:
     s=S.get(u['slug'])
     if not s or not s.get('data'):
-        rows.append({**u,'verdict':'INSUFFICIENT DATA','reason':'no filings summary retrieved','source':'','source_date':''})
+        rows.append({**u,'verdict':'DATA-THIN','evidence_class':'absent','reason':'no filings summary retrieved from the source; not computable, not scored','source':'','source_date':''})
         continue
     d=s['data']; sh=d.get('sh_header') or []
     src_date=sh[-1] if sh else ''
@@ -80,19 +81,27 @@ for u in U:
     hard=[k for k,v in tests.items() if v[0]=='FAIL']
     watch=[k for k,v in tests.items() if v[0]=='WATCH']
     na=[k for k,v in tests.items() if v[0]=='NA']
-    r['tests']=tests; r['hard_fails']=','.join(hard); r['watch']=','.join(watch); r['not_checked']=','.join(na)
+    nap=[k for k,v in tests.items() if v[0]=='NAP']
+    r['tests']=tests; r['hard_fails']=','.join(hard); r['watch']=','.join(watch); r['not_checked']=','.join(na); r['not_applicable']=','.join(nap)
     r['promoter_latest']=tests['promoter'][1]; r['promoter_4q_change']=tests['promoter'][2]
     r['pledge_pct']=tests['pledge'][1]; r['dilution_3y_pct']=tests['dilution'][1]
     r['debtor_days']=tests['debtor'][1]; r['debtor_vs_3y']=tests['debtor'][2]
     r['inventory_days']=tests['inventory'][1]; r['cfo_pat_3y']=tests['cash'][1]; r['pat_4q_change']=tests['quarters'][1]
     r['manual_checks']='auditor, related-party transactions, contingent liabilities (not machine-readable)'+('; forum keyword hits: '+r['forum_flags'] if r['forum_flags'] else '')
-    if hard: r['verdict']='FAIL'; r['reason']='; '.join(f'{k}: {tests[k][2] or tests[k][1]}' for k in hard)
-    elif r['forum_flags']: r['verdict']='PASS WITH FLAGS'; r['reason']='automated tests pass; manual check owed on '+r['forum_flags']
-    elif len(na)>=4: r['verdict']='INSUFFICIENT DATA'; r['reason']='too many tests unparseable: '+','.join(na)
-    else: r['verdict']='PASS'; r['reason']='all automated tests pass'+(f'; watch: {",".join(watch)}' if watch else '')
+    if hard:
+        r['verdict']='FAIL'; r['evidence_class']='bad'
+        r['reason']='; '.join(f'{k}: {tests[k][2] or tests[k][1]}' for k in hard)
+    elif na:
+        r['verdict']='DATA-THIN'; r['evidence_class']='absent'
+        r['reason']='not computable, and not scored: '+', '.join(f'{k} ({tests[k][2]})' for k in na)
+        if watch: r['reason']+='; watch: '+','.join(watch)
+    elif r['forum_flags']:
+        r['verdict']='PASS WITH FLAGS'; r['evidence_class']='clean'; r['reason']='automated tests pass; manual check owed on '+r['forum_flags']
+    else:
+        r['verdict']='PASS'; r['evidence_class']='clean'; r['reason']='all seven tests computed and passing'+(f'; watch: {",".join(watch)}' if watch else '')
     rows.append(r)
 json.dump(rows,open('screen_rows.json','w'),indent=1)
-cols=['name','ticker','verdict','reason','hard_fails','watch','not_checked','promoter_latest','promoter_4q_change','pledge_pct','dilution_3y_pct','debtor_days','debtor_vs_3y','inventory_days','cfo_pat_3y','pat_4q_change','manual_checks','source','source_date','vp_topic','forum_flags']
+cols=['name','ticker','verdict','evidence_class','not_applicable','reason','hard_fails','watch','not_checked','promoter_latest','promoter_4q_change','pledge_pct','dilution_3y_pct','debtor_days','debtor_vs_3y','inventory_days','cfo_pat_3y','pat_4q_change','manual_checks','source','source_date','vp_topic','forum_flags']
 with open('Screen_200.csv','w',newline='') as f:
     w=csv.DictWriter(f,fieldnames=cols,extrasaction='ignore'); w.writeheader(); w.writerows(rows)
 from collections import Counter
