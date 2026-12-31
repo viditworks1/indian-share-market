@@ -1,5 +1,5 @@
-# Ranked status, not a final list: 348 companies, 1 January 2027
-**Research as of 31 December 2026.** Written 1 January 2027. Revision 1. **Status document, not the deliverable.** 45 rows in Part 2 have no annual-report scan and 86 have no dive; the final document is the one where every row carries either a verdict or a sourced reason why it cannot have one yet.
+# Ranked status, not the deliverable: 348 companies, 1 January 2027
+**Research as of 31 December 2026.** Written 1 January 2027. Revision 2. **Status document, not the deliverable.** Every row carries a verdict or a sourced reason it cannot have one yet, but 78 names in Part 2 still lack a line-by-line reading of their related-party and contingent notes, and that is the next batch.
 ## What this document is
 
 The universe is 348 companies, drawn from 394 depth-scored forum threads with 39 duplicate threads collapsed and six sector threads excluded. This is the whole of it: the 28 names that have been through a full dive, the 41 that have cleared the ratio screen and the auditor gate, the 132 that fail the screen, and the 114 where the data does not permit a verdict.
@@ -55,98 +55,92 @@ Full reasoning, the numbers behind each scenario and the open items sit in `name
 
 ## Part 2: cleared the ratio screen, not yet dived (86 names)
 
-These pass the seven automated tests and have not had a full dive. The disclosure column matters: for 41 of them the annual report has been scanned (auditor opinion, emphasis of matter, resignation); for the other 45 the scan has not been done yet, and those say so rather than implying a clean result. Passing the ratio screen earns a reading, not a ranking.
+These pass the seven automated tests and have not had a full dive. The disclosure column is the result of the annual-report scan on all 85: auditor opinion, emphasis of matter and auditor resignation. The scan is a keyword pass over the audit report and notes, not a line-by-line reading of the related-party and contingent notes, and the document says so where it matters. Passing both gates earns a reading, not a ranking.
 
 | Name | Market cap | P/E | Screen | Disclosure | What the scan found |
 |---|---|---|---|---|---|
-| Kalyani Cast-Tech Ltd: Riding the Growth Wav | Rs 14 Cr | 6.0x | PASS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
+| Kalyani Cast-Tech Ltd: Riding the Growth Wav | Rs 14 Cr | 6.0x | PASS | flag | the statutory auditor resigned during the year, and the CARO report records that the outgoing auditor raised no issue, objection or concern; an older emphasis of matter on the surrender of NBFC registration also appears in the file |
 | BCL Industries | Rs 785 Cr | 6.7x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
 | National Aluminium Company Ltd (NALCO) | Rs 52,087 Cr | 7.3x | PASS WITH FLAGS | flag | emphasis of matter on two Rajasthan wind plants with no power purchase agreement since 2019 |
 | Vaibhav Global ~ Vertically integrated value | not available | 8.7x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Andhra Sugar- A sweet chemical story | not available | 9.4x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Smartlink --- Cash for free | Rs 198 Cr | 10.5x | PASS | flag | emphasis of matter on the Synegra EMS merger; routine and disclosed |
-| Mayur Uniquoters | Rs 2,952 Cr | 13.2x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Venus Remedies | Rs 1,727 Cr | 14.2x | PASS | unread | emphasis of matter present; the text did not extract and has not been read |
-| Arrow Greentech | Rs 1,048 Cr | 14.3x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| Dhabriya Polywood | Rs 509 Cr | 15.0x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Premco Global --- Narrow Fabric (A critical  | Rs 119 Cr | 15.1x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Kaveri seeds company limited -- kscl | not available | 15.6x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| Pix Transmissions Ltd | Rs 2,216 Cr | 15.7x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Technocraft Industries | Rs 6,028 Cr | 15.9x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| Mahanagar Gas Ltd | not available | 16.3x | PASS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| Salzer Electronics | Rs 824 Cr | 18.2x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| 3B Blackbio DX Ltd | not available | 18.5x | PASS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| Advanced Enzyme Technologies Ltd | not available | 19.8x | PASS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
+| Mahanagar Gas Ltd | not available | 16.3x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| Salzer Electronics | Rs 824 Cr | 18.2x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| 3B Blackbio DX Ltd | not available | 18.5x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| Advanced Enzyme Technologies Ltd | not available | 19.8x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | FIEM industries : auto ancillary player | Rs 5,658 Cr | 20.0x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| Deepak Nitrite | not available | 20.3x | PASS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
+| Deepak Nitrite | not available | 20.3x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | J.G. Chemicals | Rs 1,863 Cr | 21.3x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Avanti Feeds Ltd | Rs 9,964 Cr | 21.5x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| Carysil (earlier Acrysil) | not available | 21.6x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| Mahindra & Mahindra Ltd. | not available | 21.6x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
+| Carysil (earlier Acrysil) | not available | 21.6x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| Mahindra & Mahindra Ltd. | not available | 21.6x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Marksans Pharma | Rs 12,328 Cr | 22.0x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| Caplin Point Laboratories | not available | 22.2x | PASS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| Bajaj Auto | not available | 22.7x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| Tata Power Limited | not available | 23.9x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| Eris Lifesciences | not available | 24.1x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| PI Industries Ltd | not available | 24.1x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| Rajratan Global | not available | 24.2x | PASS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| Aarti Industries Ltd | not available | 26.2x | PASS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
+| Caplin Point Laboratories | not available | 22.2x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| Bajaj Auto | not available | 22.7x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| Tata Power Limited | not available | 23.9x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| Eris Lifesciences | not available | 24.1x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| PI Industries Ltd | not available | 24.1x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| Rajratan Global | not available | 24.2x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| Aarti Industries Ltd | not available | 26.2x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Lumax Industries | Rs 5,685 Cr | 26.2x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Sheela Foam | Rs 6,241 Cr | 26.5x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Tinna rubber | Rs 1,786 Cr | 26.7x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Pitti Engineering | Rs 3,335 Cr | 26.8x | PASS | unread | emphasis of matter present; the text did not extract and has not been read |
-| Heritage Foods Ltd | not available | 27.6x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| Jubilant Ingrevia | not available | 27.7x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
+| Heritage Foods Ltd | not available | 27.6x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| Jubilant Ingrevia | not available | 27.7x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Clean Science and Technology Ltd | Rs 6,453 Cr | 27.7x | PASS | flag | auditor resigned during FY25; Price Waterhouse now in place; the resignation letter is unread |
-| Windlas Biotech Ltd | not available | 28.0x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| V-guard | not available | 28.4x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
+| Windlas Biotech Ltd | not available | 28.0x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| V-guard | not available | 28.4x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Control Print | Rs 957 Cr | 28.6x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| Sunflag Iron & Steel | not available | 29.6x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| NGL Fine | Rs 1,952 Cr | 30.6x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| Stylam Industries Ltd | not available | 31.0x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| SRF Limited | not available | 31.1x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| Exide Industries Ltd | not available | 33.0x | PASS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| Himadri Speciality Chemical Ltd (HSCL) | not available | 33.5x | PASS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| KEI Industries Ltd | not available | 33.7x | PASS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| Suprajit Engineering | Rs 6,461 Cr | 34.0x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| Action Construction Equipment (ACE) | not available | 34.2x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
+| Sunflag Iron & Steel | not available | 29.6x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| Stylam Industries Ltd | not available | 31.0x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| SRF Limited | not available | 31.1x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| Exide Industries Ltd | not available | 33.0x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| Himadri Speciality Chemical Ltd (HSCL) | not available | 33.5x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| KEI Industries Ltd | not available | 33.7x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| Action Construction Equipment (ACE) | not available | 34.2x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Polycab India ~ Connection Zindagi Ka | not available | 34.9x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Medplus Health Service second largest pharma | not available | 35.2x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| HBL Engineering: Booting-up for the Race of  | not available | 35.4x | PASS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
+| HBL Engineering: Booting-up for the Race of  | not available | 35.4x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Vimta Labs | Rs 2,197 Cr | 36.1x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| Parag Milk Foods | not available | 37.3x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| Garware Hi-Tech Films Ltd | not available | 38.7x | PASS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| Saregama India Ltd | not available | 41.3x | PASS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| Rainbow Children's Medicare | not available | 45.2x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| Permanent Magnets | Rs 850 Cr | 46.3x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
+| Parag Milk Foods | not available | 37.3x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| Garware Hi-Tech Films Ltd | not available | 38.7x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| Saregama India Ltd | not available | 41.3x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| Rainbow Children's Medicare | not available | 45.2x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| Permanent Magnets | Rs 850 Cr | 46.3x | PASS WITH FLAGS | flag | emphasis of matter referring to Note 03 of the accounts; the note itself is not yet read |
 | Bliss GVS Pharma Ltd | Rs 7,618 Cr | 46.8x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Cummins India | Rs 116,779 Cr | 50.2x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| Sika Interplant Systems Ltd | Rs 1,873 Cr | 54.6x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Tube Investments Ltd ~ Diversified Engineeri | not available | 55.1x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| Shivalik Bimetal Controls Ltd (SBCL) | not available | 56.0x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
+| Shivalik Bimetal Controls Ltd (SBCL) | not available | 56.0x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Marico Limited (NSE: MARICO) | Rs 121,845 Cr | 60.4x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| Apollo Hospital : The one stop healthcare se | not available | 61.1x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| Navin Fluorine International Ltd | not available | 62.7x | PASS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| Neuland Laboratories Limited | not available | 65.4x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
+| Apollo Hospital : The one stop healthcare se | not available | 61.1x | PASS WITH FLAGS | unread | an emphasis of matter is present and did not extract cleanly from the two-column layout |
+| Navin Fluorine International Ltd | not available | 62.7x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| Neuland Laboratories Limited | not available | 65.4x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Avenue Supermarts Ltd (DMart): A Slow Compou | not available | 72.8x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| Zen technologies | not available | 77.7x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
+| Zen technologies | not available | 77.7x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Sona BLW Precision Forgings Ltd | Rs 61,397 Cr | 79.0x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| Acutaas Chemicals Ltd (Erst. Ami Organics Lt | not available | 79.3x | PASS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
+| Acutaas Chemicals Ltd (Erst. Ami Organics Lt | not available | 79.3x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Astra Microwave | Rs 18,138 Cr | 83.9x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| Laurus Labs | not available | 108.0x | PASS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
+| Laurus Labs | not available | 108.0x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Sai Life Sciences | Rs 46,477 Cr | 122.0x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| Kovai Medical Center and Hospital | not available | 139.0x | PASS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
+| Kovai Medical Center and Hospital | not available | 139.0x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Raymond | Rs 7,498 Cr | 141.0x | PASS | flag | emphasis of matter on the demerger of the real-estate and lifestyle undertakings; post-event numbers needed |
-| Relaxo Footwear: a wannabe brand play | not available | not available | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| Data Patterns (India) Limited | not available | not available | PASS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| Wonderla Holidays | not available | not available | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
-| Hitachi Energy India Ltd | not available | not available | PASS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
+| Relaxo Footwear: a wannabe brand play | not available | not available | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| Data Patterns (India) Limited | not available | not available | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| Wonderla Holidays | not available | not available | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
+| Hitachi Energy India Ltd | not available | not available | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | KMC Speciality hospital | not available | not available | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Abbott India: MNC pharma play on increased c | not available | not available | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Procter & Gamble Hygiene and Health Care Ltd | not available | not available | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| Steelcast | not available | not available | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 
-Two of these are the same size as the owns and would be candidates on a first read: Pix Transmissions, Steelcast, NGL Fine Chem, Dhabriya Polywood, Arrow Greentech, Mayur Uniquoters, Sika Interplant and Suprajit. Several are large caps that came in on forum depth rather than size (DMart, Marico, Polycab, NALCO, Cummins India, Abbott India, P&G Hygiene, Tube Investments, Sona BLW) and will not produce a tenfold from here whatever their quality.
+Eight of these have since been dived (Mayur Uniquoters, Pix Transmissions, Dhabriya Polywood, Arrow Greentech, NGL Fine Chem, Suprajit, Sika Interplant, Steelcast) and they now sit in Part 1 or are recorded there as unranked. Of the rest, several are large caps that came in on forum depth rather than size (DMart, Marico, Polycab, NALCO, Cummins India, Abbott India, P&G Hygiene, Tube Investments, Sona BLW) and will not produce a tenfold from here whatever their quality.
+
+**What every row in this part still lacks:** a line-by-line reading of its related-party and contingent liabilities notes. The scan covers the audit report. That reading is the next batch of work, and until it is done none of these names can be ranked against the ones in Part 1.
 
 ---
 
