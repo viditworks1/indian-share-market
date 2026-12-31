@@ -8,21 +8,22 @@ The universe is 348 companies, drawn from 394 depth-scored forum threads with 39
 
 ## The headline, said plainly
 
-**Four owns out of 348, all sized small.** Websol, Transrail Lighting, DDev Plastiks and BLS International. Every one of them sits one tier up from the cheapest end of the screen, at 8 to 16 times earnings with returns on capital above 30% and little debt. Nothing at the very bottom of the price range survived a dive: the names under 1.0x weighted expected return got there through a balance sheet, a write-off, or a promoter and auditor problem, not through price.
+**Five owns out of 348, all sized small.** BCL Industries, Websol, Transrail Lighting, DDev Plastiks and BLS International. Every one of them sits one tier up from the cheapest end of the screen, at 8 to 16 times earnings with returns on capital above 30% and little debt. Nothing at the very bottom of the price range survived a dive: the names under 1.0x weighted expected return got there through a balance sheet, a write-off, or a promoter and auditor problem, not through price.
 
-The number of names in this document is not a count of opportunities. On the evidence gathered, roughly one in eighty-seven of this universe is worth owning, and that ratio is the honest output of the work rather than a failure of it.
+The number of names in this document is not a count of opportunities. On the evidence gathered, roughly one in seventy of this universe is worth owning, and that ratio is the honest output of the work rather than a failure of it.
 
 ---
 
 ## Part 0: what to do, in one table
 
-Four owns. Each is a small cap, each carries a company-specific risk that is named in its own document, and each is sized small. The stop price is the price at which the weighted base-case expected return falls to 1.00x, i.e. the price at which it stops being worth owning rather than merely being dearer.
+Five owns. Each is a small cap, each carries a company-specific risk that is named in its own document, and each is sized small. The stop price is the price at which the weighted base-case expected return falls to 1.00x, i.e. the price at which it stops being worth owning rather than merely being dearer.
 
 | Own | Price now | Position size | Stops being an own above | Why it is an own |
 |---|---|---|---|---|
 | Websol Energy System | Rs 62 | 1-2% of the equity book | **Rs 88** | 7.8x, ROCE above 30%, solar cells with a capacity expansion already funded |
 | Transrail Lighting | Rs 376 | 1-2% | **Rs 530** | 11.8x, T&D EPC with a Rs 15,915 Cr order book and L1, low debt |
 | DDev Plastiks | Rs 215 | 1-2% | **Rs 299** | 8-9x, polymer compounds, high returns on capital, little debt |
+| BCL Industries | Rs 27 | 1-2% | **Rs 38** | 6.7x, 0.83x book, cash conversion 2.1x; ROCE 12.8% and a related-party contingent are why it is small |
 | BLS International | Rs 278 | 1-2% | **Rs 373** | 15.0x, 30% ROCE, cash conversion 1.19x, sized small for government-contract concentration |
 
 The sizing is my recommendation, not a rule of the user's: 1-2% per name and no more than 4% of the equity book across the four, because each is a small cap whose specific risk is a single contract, a single customer or a single auditor question. The stop prices are arithmetic: current price multiplied by the weighted expected return, which is where that return reaches zero.
@@ -36,33 +37,45 @@ Weighted expected return is the three-scenario average: 50% base, 25% bull, 25% 
 | # | Name | Weighted | Call |
 |---|---|---|---|
 | 1 | SAMHI | 1.53x | watch |
-| 2 | Websol | 1.41x | own |
-| 3 | Transrail Lighting | 1.41x | own, first pass |
-| 4 | IRM Energy | 1.40x | watch |
-| 5 | DDev Plastiks | 1.39x | own, first pass |
-| 6 | BLS International | 1.34x | own, sized small |
-| 7 | Valiant Organics | 1.34x | watch |
-| 8 | 20 Microns | 1.25x | watch |
-| 9 | Waaree Renewable | 1.16x | watch |
-| 10 | Aries Agro | 1.15x | watch |
-| 11 | Great Eastern | 1.13x | watch at a price |
-| 12 | Sanghvi Movers | 1.11x | watch |
-| 13 | Waaree Energies | 1.08x | watch |
-| 14 | Medi Assist | 1.07x | watch |
-| 15 | Bhageria | 1.07x | watch |
-| 16 | Bodal | 1.05x | avoid |
-| 17 | Pennar Industries | 1.06x | watch |
-| 18 | Capacit'e | 1.05x | avoid, audit gate |
-| 19 | Jyoti Resins | 1.03x | watch |
-| 20 | TCI Express | 1.01x | avoid |
-| 21 | Ambika | 0.94x | avoid |
-| 22 | Rain | 0.94x | avoid |
-| 23 | Deep Industries | 0.90x | avoid |
-| 24 | Kamat Hotels | 0.90x | avoid |
-| 25 | Jeena Sikho Lifecare | 0.89x | avoid, audit gate |
-| 26 | West Coast Paper | 0.87x | avoid |
-| 27 | Sarda Energy | 0.87x | avoid |
-| 28 | Repro India | 0.62x | avoid |
+| 2 | BCL Industries | 1.44x | own, sized small |
+| 3 | Websol | 1.41x | own |
+| 4 | Transrail Lighting | 1.41x | own, first pass |
+| 5 | IRM Energy | 1.40x | watch |
+| 6 | DDev Plastiks | 1.39x | own, first pass |
+| 7 | BLS International | 1.34x | own, sized small |
+| 8 | Valiant Organics | 1.34x | watch |
+| 9 | 20 Microns | 1.25x | watch |
+| 10 | Mayur Uniquoters | 1.24x | watch |
+| 11 | Waaree Renewable | 1.16x | watch |
+| 12 | Aries Agro | 1.15x | watch |
+| 13 | Great Eastern | 1.13x | watch at a price |
+| 14 | Dhabriya Polywood | 1.12x | watch |
+| 15 | Sanghvi Movers | 1.11x | watch |
+| 16 | Waaree Energies | 1.08x | watch |
+| 17 | Arrow Greentech | 1.08x | watch |
+| 18 | Medi Assist | 1.07x | watch |
+| 19 | Bhageria | 1.07x | watch |
+| 20 | Pennar Industries | 1.06x | watch |
+| 21 | Pix Transmissions | 1.06x | watch |
+| 22 | Bodal | 1.05x | avoid |
+| 23 | Capacit'e | 1.05x | avoid, audit gate |
+| 24 | Jyoti Resins | 1.03x | watch |
+| 25 | Kaveri Seeds | 1.02x | watch |
+| 26 | Andhra Sugars | 1.01x | watch |
+| 27 | TCI Express | 1.01x | avoid |
+| 28 | NGL Fine-Chem | 0.98x | watch |
+| 29 | Suprajit Engineering | 0.98x | watch |
+| 30 | Ambika | 0.94x | avoid |
+| 31 | Rain | 0.94x | avoid |
+| 32 | Deep Industries | 0.90x | avoid |
+| 33 | Kamat Hotels | 0.90x | avoid |
+| 34 | Jeena Sikho | 0.89x | avoid, audit gate |
+| 35 | West Coast Paper | 0.87x | avoid |
+| 36 | Sarda Energy | 0.87x | avoid |
+| 37 | Premco Global | 0.81x | avoid |
+| 38 | Steelcast | 0.80x | avoid |
+| 39 | Sika Interplant | 0.78x | avoid |
+| 40 | Repro India | 0.62x | avoid |
 
 Full reasoning, the numbers behind each scenario and the open items sit in `names/<slug>.md` for each of the 28.
 
@@ -75,14 +88,10 @@ These pass the seven automated tests and have not had a full dive. The disclosur
 | Name | Market cap | P/E | Screen | Disclosure | What the scan found |
 |---|---|---|---|---|---|
 | Kalyani Cast-Tech Ltd: Riding the Growth Wav | Rs 14 Cr | 6.0x | PASS | flag | the statutory auditor resigned during the year, and the CARO report records that the outgoing auditor raised no issue, objection or concern; an older emphasis of matter on the surrender of NBFC registration also appears in the file |
-| BCL Industries | Rs 785 Cr | 6.7x | PASS WITH FLAGS | not scanned | the annual report has not been through the disclosure scan; this is not a clean result, it is no result |
 | National Aluminium Company Ltd (NALCO) | Rs 52,087 Cr | 7.3x | PASS WITH FLAGS | excluded on size | Rs 52,087 Cr. A tenfold from here would need a market capitalisation of Rs 520,870 Cr, which is larger than all but a handful of Indian companies. This is a rejection on arithmetic, not on quality |
 | Vaibhav Global ~ Vertically integrated value | not available | 8.7x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| Andhra Sugar- A sweet chemical story | not available | 9.4x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Smartlink --- Cash for free | Rs 198 Cr | 10.5x | PASS | flag | emphasis of matter on the Synegra EMS merger; routine and disclosed |
 | Venus Remedies | Rs 1,727 Cr | 14.2x | PASS | unread | emphasis of matter present; the text did not extract and has not been read |
-| Premco Global --- Narrow Fabric (A critical  | Rs 119 Cr | 15.1x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
-| Kaveri seeds company limited -- kscl | not available | 15.6x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Technocraft Industries | Rs 6,028 Cr | 15.9x | PASS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
 | Mahanagar Gas Ltd | not available | 16.3x | PASS | excluded on size | Rs 10,960 Cr. A tenfold from here would need a market capitalisation of Rs 109,600 Cr, which is larger than all but a handful of Indian companies. This is a rejection on arithmetic, not on quality |
 | Salzer Electronics | Rs 824 Cr | 18.2x | PASS WITH FLAGS | clean | auditor opinion unmodified, no emphasis of matter, no resignation found by the keyword scan |
