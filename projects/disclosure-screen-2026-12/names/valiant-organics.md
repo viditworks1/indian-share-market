@@ -40,3 +40,17 @@ ROCE tells the story: 30%, 21%, 14%, 1%, 3%, 5%. Sales are up by half in that ti
 - Note 36, the contingent liabilities, not read: this is the key audit matter and its size is the missing fact.
 - Prior repo note not re-read in this pass.
 - Peer set not built: the speciality chemical names in the universe are the obvious comparison and need their multiples pulled.
+## 31 December 2026, later: Note 36 read, and it is 4% of net worth
+
+| Item (Rs lakh) | 31 Mar 2025 | 31 Mar 2024 |
+|---|---|---|
+| GST matters | 139.98 | 111.98 |
+| Income tax matters | 2,963.30 | 2,875.37 |
+| Stamp duty | 199.87 | 199.87 |
+| Bank guarantees against statutory notices | 18.78 | 25.13 |
+| **Total** | **3,321.92** | **3,212.35** |
+| Capital commitments, net of advances | 384.84 | 524.15 |
+
+Rs 33.22 Cr, of which Rs 29.63 Cr is an income-tax demand under appeal that has been essentially flat for a year. Against reserves of Rs 778 Cr that is 4.3%; against the Rs 66 Cr of profit earned in the last twelve months it is half a year's earnings. Material enough to size, not material enough to threaten the company. The same note gives FY25 revenue of Rs 718.76 Cr, of which Rs 36.49 Cr outside India.
+
+The key audit matter is closed and it does not change the call. **Watch stands**, and it rests entirely on the return on capital: 5% is not a business you pay 12x for unless it is about to become 20% again.

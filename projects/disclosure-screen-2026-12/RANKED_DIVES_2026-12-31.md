@@ -167,3 +167,39 @@ Four more, same basis. All first-pass; each document lists what is open.
 17. Kamat Hotels 0.90x (avoid)
 18. West Coast Paper 0.87x (avoid)
 19. Repro India 0.62x (avoid)
+## Batch 6, first-pass dives, 31 December 2026
+
+| Name | Weighted | Base | Call | The one thing that decides it |
+|---|---|---|---|---|
+| Waaree Energies | 1.08x | 1.14x | Watch | 38% ROCE and 13.5x, but profit is falling quarter on quarter while sales hold and cash conversion is 0.42x: the margin, not the volume, is going |
+| TCI Express | 1.01x | 1.04x | **Avoid** | ROCE halved from 36% to 14% with flat sales: pricing power gone, at 15.6x |
+| Sarda Energy & Minerals | 0.87x | 0.90x | **Avoid** | A metals cyclical at 13.8x and 1.96x book on earnings that doubled and halved within four quarters |
+
+**Closed since the last batch:** Valiant Organics' contingent liabilities are Rs 33.22 Cr, of which Rs 29.63 Cr is an income-tax demand under appeal, flat year on year: 4.3% of reserves, half a year's profit. Material enough to size, not enough to threaten the company. Watch stands, on the 5% return on capital.
+
+**Interim order across twenty-two names:**
+
+1. SAMHI 1.53x (watch)
+2. Websol 1.41x (own)
+3. Transrail Lighting 1.41x (own, first pass)
+4. IRM Energy 1.40x (watch)
+5. DDev Plastiks 1.39x (own, first pass)
+6. Valiant Organics 1.34x (watch)
+7. 20 Microns 1.25x (watch)
+8. Waaree Renewable 1.16x (watch)
+9. Aries Agro 1.15x (watch)
+10. Great Eastern 1.13x (watch at a price)
+11. Sanghvi Movers 1.11x (watch)
+12. Waaree Energies 1.08x (watch)
+13. Bhageria 1.07x (watch)
+14. Capacit'e 1.05x (avoid, audit gate)
+15. Bodal 1.05x (avoid)
+16. TCI Express 1.01x (avoid)
+17. Ambika 0.94x (avoid)
+18. Rain 0.94x (avoid)
+19. Kamat Hotels 0.90x (avoid)
+20. West Coast Paper 0.87x (avoid)
+21. Sarda Energy 0.87x (avoid)
+22. Repro India 0.62x (avoid)
+
+**A note on the two Waaree entities.** Waaree Energies (the manufacturer) and Waaree Renewable Technologies (the EPC and O&M arm) share a promoter group and a related-party resolution. Neither document should be read without the other, and the inter-company terms are open in both.
