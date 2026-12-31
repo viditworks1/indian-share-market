@@ -41,3 +41,14 @@ The profit path is the problem. A zero-profit quarter followed by Rs 81 Cr is no
 - Contingent liabilities note not read.
 - Prior repo note not re-read in this pass.
 - Peer set not built.
+## 31 December 2026, later: Note 50 read, and it does not explain the profit swing
+
+Note 50, the fire the auditor flags by emphasis of matter, is small:
+
+- December 2024, a fire at the blending operations area of the Dyes Plant at Unit 7, Dudhwada, Vadodara. No injury, no loss of life, and the plant did not stop.
+- Inventory loss at book value Rs 50.12 mn, less a GST reversal of Rs 6.76 mn, with an insurance claim receivable of Rs 44.38 mn recognised. Property, plant and equipment loss still being determined.
+- The net charge presented under exceptional items for the year is **Rs 12.50 mn**, about Rs 1.25 Cr.
+
+Against a company with Rs 1,245 Cr of reserves and a Rs 1,680 Cr market cap, that is immaterial. So my earlier suggestion that the fire is "part of why one quarter showed zero profit and the next showed Rs 81 Cr" is wrong, and the correction matters: the profit swing is the business, not the fire. Quarterly profit went Rs 0, 32, 30, 81 Cr with no exceptional item large enough to explain it.
+
+That strengthens the avoid rather than weakening it. The emphasis of matter is properly disclosed and immaterial; the volatility is operational; and the returns are still 5.6% on capital with Rs 822 Cr of debt. **Avoid stands.**

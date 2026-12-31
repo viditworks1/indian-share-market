@@ -106,3 +106,33 @@ Four more, same basis. All first-pass; each document lists what is open.
 13. Repro India 0.62x (avoid)
 
 **What the batch shows.** Eight of the thirteen are now "watch" or better, and only two are "own". The dives keep producing the same shape: cheap names with a real but unresolved question. That is a different problem from a screen full of red flags, and it is worth saying plainly: in this universe the binding constraint is not finding cheap businesses, it is finding cheap businesses where the open question has an answer that can be checked in the next two quarters.
+## Batch 4, first-pass dives, 31 December 2026
+
+| Name | Weighted | Base | Call | The one thing that decides it |
+|---|---|---|---|---|
+| Transrail Lighting | 1.41x | 1.44x | **Own, sized small** | ROCE 34%, operating cash flow 1.5x profit, 12.1x, growing a third: the best combination found so far, sized small for a short listed history and EPC working capital |
+| Bhageria Industries | 1.07x | 1.09x | Watch | One quarter of Rs 456 Cr sales against Rs 286 Cr before it, after four years of 4-9% ROCE: new level or spread spike |
+| Kamat Hotels | 0.90x | 0.85x | **Avoid** | Four consecutive quarters of falling sales and profit, in a period when hotel rates rose, plus a 30-year promoter-owned business contract worth up to Rs 90 Cr a year |
+
+**Closed since the last batch:** Bodal's Note 50 fire is Rs 1.25 Cr net of insurance, immaterial. That corrects my earlier suggestion that the fire explained its profit swing; the volatility is operational, which strengthens the avoid.
+
+**Interim order across sixteen names:**
+
+1. SAMHI 1.53x (watch)
+2. Websol 1.41x (own)
+3. Transrail Lighting 1.41x (own, first pass; ranks below Websol on the tie-break: Rs 766 Cr of borrowings against Rs 12 Cr)
+4. IRM Energy 1.40x (watch)
+5. DDev Plastiks 1.39x (own, first pass)
+6. Valiant Organics 1.34x (watch)
+7. 20 Microns 1.25x (watch)
+8. Aries Agro 1.15x (watch)
+9. Great Eastern 1.13x (watch at a price)
+10. Bhageria 1.07x (watch)
+11. Capacit'e 1.05x (avoid, audit gate)
+12. Bodal 1.05x (avoid)
+13. Ambika 0.94x (avoid)
+14. Rain 0.94x (avoid)
+15. Kamat Hotels 0.90x (avoid)
+16. Repro India 0.62x (avoid)
+
+**Three owns now, all sized small.** Websol, Transrail and DDev share a shape: high return on capital, little debt relative to equity, and a multiple between 8x and 12x. That is what the dives keep finding, and it is a more useful answer than "the cheap end fails": the cheap end fails on the *very* cheapest names, and the ones worth owning are one tier up in price with much better capital returns.
