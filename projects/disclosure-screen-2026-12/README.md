@@ -49,3 +49,9 @@ New files:
 - `PART2_NOTES_2027-01-01.md` - the related-party and contingent note reading for the small names that pass the screen but have not been dived.
 - `NEW_NAMES_DISCLOSURE_PASS_2026-12-31.md` - the auditor-gate scan on the 85 screen-pass names.
 - `EXTENDED_UNIVERSE_2026-12-31.md` - how 200 became 348, with the arithmetic.
+
+### Revision 5, 1 January 2027: batches 13 and 14, the last of the coverage
+
+Every name in the universe now has either a dive or a stated reason. Batch 13 dived the last 27 small names that clear both gates (`DIVES_BATCH13_2027-01-01.md`, with individual files for the six watches); batch 14 dived the last 39, all of which are above Rs 10,000 Cr and are therefore excluded on size arithmetic rather than deferred (`DIVES_BATCH14_2027-01-01.md`).
+
+**75 names dived. Five owns. 348 of 348 rows carry a verdict or a stated reason.** The deliverable's four parts reconcile exactly: 75 dived, 39 excluded on size, 132 failed with their reason, 102 data-thin with the missing series named.
