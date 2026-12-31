@@ -47,3 +47,7 @@ Waaree Renewable Technologies (dived separately, watch at 1.16x) is the EPC and 
 - The inter-company arrangement with Waaree Renewable Technologies: volumes and pricing.
 - Prior repo note not re-read in this pass.
 - The policy dependence: ALMM and DCR are the moat and neither is a permanent feature of the market.
+
+### Open item, 31 December 2026
+
+The inter-company terms with Waaree Renewable are still not closed. Nothing in this pass establishes them, and the related-party note needs to be read against the sibling company's own related-party note before either document's margin is taken at face value. Recorded as unfinished rather than resolved.

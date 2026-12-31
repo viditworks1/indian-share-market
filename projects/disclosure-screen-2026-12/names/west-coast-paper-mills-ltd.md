@@ -43,3 +43,9 @@ The related-party lending is the governance point: 72% of the company's loans an
 - Note 39, the contingent liabilities, not read.
 - The Rs 2,700 Cr or so of related-party loans and advances not read: who they are to, and on what terms.
 - Prior repo note not re-read in this pass.
+
+### Open item closed, 31 December 2026
+
+The related-party loan figure is in **Note 36, not Note 39**. Loans to related parties (the subsidiary) were **Rs 1,926.35 lakh (Rs 19.26 Cr), up from Rs 1,414.26 lakh (Rs 14.14 Cr)**, and the inter-corporate deposit with an NBFC fell from Rs 1,000.00 lakh (Rs 10 Cr) to nil. Both sit inside current loans.
+
+So the company is lending more to its subsidiary year on year while withdrawing from the NBFC deposit. At Rs 19.26 Cr against a market capitalisation in the low thousands of crores it is not a solvency question, but it is a cash-flow question, and the subsidiary's use of the money is not disclosed in this note.

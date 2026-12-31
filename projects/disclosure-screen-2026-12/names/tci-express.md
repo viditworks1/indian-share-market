@@ -41,3 +41,9 @@ The ROCE series is 34%, 36%, 27%, 15%, 14%: the business has lost more than half
 - Why the auditor changed: whether the previous firm completed its term or resigned.
 - The contingent liabilities note.
 - Prior repo note not re-read in this pass.
+
+### Open item closed, 31 December 2026
+
+The auditor change is a **rotation at the end of a term, not a resignation**. M/s. Brahmayya & Co., Chartered Accountants (FRN 000511S) were appointed as statutory auditors in place of the retiring auditors M/s. R.S. Agarwala & Co. The resolution in the notice puts it as an appointment "in place of retiring auditors", which is the ordinary course.
+
+That removes the audit-continuity flag. The avoid on TCI Express rests on the numbers, not on the auditor.

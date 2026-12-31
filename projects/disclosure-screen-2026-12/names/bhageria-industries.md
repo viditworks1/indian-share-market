@@ -41,3 +41,9 @@ ROCE tells you what the base rate is: 18%, 19%, 4%, 5%, 8%, 9%. This is a busine
 - What drove the Rs 456 Cr quarter: a capacity addition, a price spike, or a one-off. This is the whole question.
 - The Rs 4.14 Cr of related-party receivables, which appeared this year and were nil last year.
 - Prior repo note not re-read in this pass.
+
+### Open item closed, 31 December 2026
+
+The auditor item is closed and it closes in the company's favour. There was **no resignation of the statutory auditor** during FY25: the CARO report says so in terms ("During the year, there has been no resignation of the statutory auditors and accordingly this clause is not applicable"). The earlier flag came from the CARO clause heading "In respect of Resignation of Statutory Auditors", which appears in every audit report whether or not anything happened. Sarda & Pareek LLP (FRN 109262W/W100673) were appointed for a five-year term commencing at the conclusion of the 33rd AGM, and no ADT-4 report was filed.
+
+Still open: what drove the Rs 456 Cr quarter. That quarter is FY26 and does not appear in the FY25 annual report, so it needs the quarterly results filing rather than another read of the annual report.

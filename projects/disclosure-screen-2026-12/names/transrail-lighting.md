@@ -42,3 +42,9 @@ The returns are what make it worth owning. ROCE has been 27-35% for five of six 
 - The December 2024 IPO means less than two years of listed history; the pre-IPO financials in the prospectus are not verified here.
 - Prior repo note not re-read in this pass.
 - Peer set not built, though Pennar at 14.7x and Capacit'e at 6.6x are the nearest names in the universe and this sits between them on both multiple and quality.
+
+### Open item closed, 31 December 2026
+
+Order book from the FY2024-25 annual report: **unexecuted order book and L1 of Rs 15,915 crore**, against FY25 revenue in the low thousands of crores, with Rs 3,329 crore of new orders added during the year across Kenya, Ethiopia, the Philippines, Oman and Jamaica. The railway segment's unexecuted order book is Rs 6,508 crore of track linking and electrification work.
+
+That is the fact the earlier note asked for. It does not change the call on its own; it removes the concern that the revenue base was running on a thin book.

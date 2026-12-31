@@ -45,3 +45,9 @@ A 30-year business contract with a promoter-owned hotel company, at up to Rs 90 
 - Note 35.1, the lease-rent dispute, not read: the amount and the counterparty are unknown.
 - The Plaza Hotels contract terms not read.
 - Prior repo note not re-read in this pass.
+
+### Open item closed, 31 December 2026
+
+Note 35.1 of the consolidated statements, on the lease dispute. The Director of Sports levied lease rent for the period 1 November 2014 to 31 March 2025, and the subsidiary Orchid Hotels Pune Private Limited has **accounted for a liability of Rs 2,055.19 lakh (Rs 20.55 Cr), net of Rs 129.54 lakh paid during the year**. The carrying amount of lease premium payable rose from Rs 1,925.34 lakh to Rs 2,055.19 lakh. The Bombay High Court appointed a sole arbitrator in the year ended 31 March 2020, and the note states that interest or penalty will be accounted in the period in which the dispute is resolved.
+
+So the exposure is provided for rather than contingent, and the open end is interest and penalty on top of the Rs 20.55 Cr. That is the number to carry: Rs 20.55 Cr provided, interest and penalty unquantified.
