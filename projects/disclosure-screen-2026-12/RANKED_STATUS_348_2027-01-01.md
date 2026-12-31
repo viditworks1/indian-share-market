@@ -1,5 +1,5 @@
-# Final ranked list: 348 companies, 1 January 2027
-**Research as of 31 December 2026.** Written 1 January 2027. Revision 1.
+# Ranked status, not a final list: 348 companies, 1 January 2027
+**Research as of 31 December 2026.** Written 1 January 2027. Revision 1. **Status document, not the deliverable.** 45 rows in Part 2 have no annual-report scan and 86 have no dive; the final document is the one where every row carries either a verdict or a sourced reason why it cannot have one yet.
 ## What this document is
 
 The universe is 348 companies, drawn from 394 depth-scored forum threads with 39 duplicate threads collapsed and six sector threads excluded. This is the whole of it: the 28 names that have been through a full dive, the 41 that have cleared the ratio screen and the auditor gate, the 132 that fail the screen, and the 114 where the data does not permit a verdict.

@@ -296,3 +296,21 @@ Added 31 December 2026. Shortlist ranks 24, 29 and 30. Files: `names/jeena-sikho
 | 28 | Repro India | 0.62x | avoid |
 
 Still four owns out of 28. Three of the four new names this batch landed as watch or avoid, and two of them on disclosure gates rather than on arithmetic: an auditor who resigned mid-term, and a promoter who holds 4.6% of his own company.
+
+---
+
+## Batch 9: Pix Transmissions, Dhabriya Polywood, Arrow Greentech
+
+Added 1 January 2027. First three of the eight small caps from the widened universe that cleared the ratio screen and the auditor gate. Files: `names/pix-transmissions-ltd.md`, `names/dhabriya-polywood.md`, `names/arrow-greentech.md`.
+
+**Pix Transmissions** enters at 1.06x as a watch. 15.7x, 21.7% ROCE, Rs 19 Cr of borrowings against Rs 756 Cr of reserves, cash conversion 1.21x. Held back by inventory at 189 days and a revenue line flat at Rs 150-170 Cr a quarter for six quarters.
+
+**Dhabriya Polywood** enters at 1.12x as a watch, the highest of the three. 15.0x, 25.5% ROCE, sales up from Rs 62 Cr to Rs 78 Cr a quarter and profit from Rs 6.5 Cr to Rs 9.2 Cr. Held back by cash conversion of 0.24x, borrowings of Rs 101 Cr against reserves of Rs 137 Cr and inventory at 197 days.
+
+**Arrow Greentech** enters at 1.08x as a watch. 14.3x, 29.6% ROCE, Rs 2 Cr of borrowings, patent-led. Held back by a step change in the last two quarters that has not been explained, cash conversion of 0.60x, and a promoter holding that slipped from 68.60% to 64.81% before recovering.
+
+None of the three is an own, and the reason is the same in each case: the price is fair rather than cheap, and the cash or the working capital has not yet confirmed the profit. That is a different failure from the ones earlier in this programme, where the business itself was the problem.
+
+### Interim order across 31 names
+
+Unchanged at the top. Pix Transmissions sits between Waaree Energies and Medi Assist on 1.06x; Dhabriya Polywood between Sanghvi Movers and Waaree Energies on 1.12x; Arrow Greentech level with Waaree Energies on 1.08x and placed below it on the balance-sheet tie-break.
