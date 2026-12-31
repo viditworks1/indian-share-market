@@ -249,3 +249,50 @@ Ordered on weighted base-case expected return, with the tie-break rule applied w
 | 25 | Repro India | 0.62x | avoid |
 
 Four owns out of 25 dived, all sized small, all one tier up from the cheapest end: Websol, Transrail, DDev and now BLS. The cheap end continues to fail on business quality, and the pattern is consistent enough to say plainly: every name under 1.0x on the weighted measure got there through a balance sheet, a write-off, or a promoter and auditor problem, not through price.
+
+---
+
+## Batch 8: Jeena Sikho Lifecare, Jyoti Resins & Adhesives, Medi Assist Healthcare Services
+
+Added 31 December 2026. Shortlist ranks 24, 29 and 30. Files: `names/jeena-sikho-lifecare.md`, `names/jyoti-resins-adhesives.md`, `names/medi-assist-healthcare-services-ltd.md`.
+
+**Jeena Sikho Lifecare** enters at 0.89x as an avoid, on an audit and integrity gate rather than on price. 64% ROCE and 61% ROE are real, but Note 42 records a GST order dated 3 February 2025 demanding Rs 5.08 Cr including Rs 2.54 Cr of penalty, alleging suppression of turnover and incorrect classification, following a DGGI search in April 2018 at the company's premises and those of other promoter companies. The statutory auditor, KRA & Co, signed the FY25 accounts on 16 May 2025 and resigned on 14 August 2025, mid-term. The September 2026 quarter fell 44%. The resignation letter is the open item that could change the call.
+
+**Jyoti Resins & Adhesives** enters at 1.03x as a watch. 14.4x, no borrowings at all, Rs 153 Cr of cash and bank balances against a Rs 1,067 Cr market cap, 26% net margin, unmodified audit. Against that: cash conversion of 0.20x (operating cash flow Rs 14.8 Cr on Rs 73.9 Cr of profit) and receivables up 34% on 10% revenue growth, to 161 days. The screener record for this name is unusable, showing Rs 54 Cr of equity capital and negative reserves against an annual report with Rs 12 Cr of capital and Rs 229 Cr of net worth, so the last four quarters are **not computable** from that source and the document says so rather than scoring them.
+
+**Medi Assist Healthcare Services** enters at 1.07x as a watch. Promoter holding went from 38.91% at listing to 4.61%, ROCE fell from 26% to 13%, revenue has been flat at about Rs 240 Cr a quarter since June 2025, and the quarterly profit series runs Rs 23, 8, 4, 54, 28, 22 Cr. It ranks above Bhageria on the same 1.07x because its balance sheet is the cleaner of the two.
+
+### Interim order across 28 names
+
+| # | Name | Weighted | Call |
+|---|---|---|---|
+| 1 | SAMHI | 1.53x | watch |
+| 2 | Websol | 1.41x | own |
+| 3 | Transrail Lighting | 1.41x | own, first pass |
+| 4 | IRM Energy | 1.40x | watch |
+| 5 | DDev Plastiks | 1.39x | own, first pass |
+| 6 | BLS International | 1.34x | own, sized small |
+| 7 | Valiant Organics | 1.34x | watch |
+| 8 | 20 Microns | 1.25x | watch |
+| 9 | Waaree Renewable | 1.16x | watch |
+| 10 | Aries Agro | 1.15x | watch |
+| 11 | Great Eastern | 1.13x | watch at a price |
+| 12 | Sanghvi Movers | 1.11x | watch |
+| 13 | Waaree Energies | 1.08x | watch |
+| 14 | Medi Assist | 1.07x | watch |
+| 15 | Bhageria | 1.07x | watch |
+| 16 | Bodal | 1.05x | avoid |
+| 17 | Pennar Industries | 1.06x | watch |
+| 18 | Capacit'e | 1.05x | avoid, audit gate |
+| 19 | Jyoti Resins | 1.03x | watch |
+| 20 | TCI Express | 1.01x | avoid |
+| 21 | Ambika | 0.94x | avoid |
+| 22 | Rain | 0.94x | avoid |
+| 23 | Deep Industries | 0.90x | avoid |
+| 24 | Kamat Hotels | 0.90x | avoid |
+| 25 | Jeena Sikho Lifecare | 0.89x | avoid, audit gate |
+| 26 | West Coast Paper | 0.87x | avoid |
+| 27 | Sarda Energy | 0.87x | avoid |
+| 28 | Repro India | 0.62x | avoid |
+
+Still four owns out of 28. Three of the four new names this batch landed as watch or avoid, and two of them on disclosure gates rather than on arithmetic: an auditor who resigned mid-term, and a promoter who holds 4.6% of his own company.
