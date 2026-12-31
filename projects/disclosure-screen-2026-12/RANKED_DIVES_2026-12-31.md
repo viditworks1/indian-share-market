@@ -203,3 +203,49 @@ Four more, same basis. All first-pass; each document lists what is open.
 22. Repro India 0.62x (avoid)
 
 **A note on the two Waaree entities.** Waaree Energies (the manufacturer) and Waaree Renewable Technologies (the EPC and O&M arm) share a promoter group and a related-party resolution. Neither document should be read without the other, and the inter-company terms are open in both.
+
+---
+
+## Batch 7: Pennar Industries, BLS International, Deep Industries
+
+Added 31 December 2026. Three names from shortlist ranks 26, 27 and 28. Files: `names/pennar-industries.md`, `names/bls-international.md`, `names/deep-industries.md`.
+
+**BLS International** enters at 1.34x and is an own, sized small. 15.0x earnings, 30% ROCE, 32% ROE, operating cash flow Rs 903 Cr against Rs 761 Cr of profit, receivables at 21 days, borrowings 15% of reserves. It ranks above Valiant despite the same 1.34x because the tie-break on balance-sheet risk is not close. The one flag is the auditor's emphasis of matter on the Punjab Government terminating a master service agreement with two subsidiaries: this is a contract business and the size should reflect that.
+
+**Pennar Industries** enters at 1.06x as a watch, placed below Bodal (1.05x) by the tie-break rule: within 0.2x, the lower balance-sheet risk ranks higher, and Pennar's borrowings of Rs 1,209 Cr are roughly equal to its reserves of Rs 1,192 Cr against a 15% ROCE. New flag this pass: investments in related parties went from 23% to 98% of total investments.
+
+**Deep Industries** enters at 0.90x as an avoid, placed above Kamat Hotels on the same 0.90x because its balance sheet is stronger, though its receivables at 197 days and the Rs 207 Cr write-off quarter are why it is an avoid at all.
+
+### Interim order across 25 names
+
+Ordered on weighted base-case expected return, with the tie-break rule applied where two names fall within 0.2x of each other.
+
+| # | Name | Weighted | Call |
+|---|---|---|---|
+| 1 | SAMHI | 1.53x | watch |
+| 2 | Websol | 1.41x | own |
+| 3 | Transrail Lighting | 1.41x | own, first pass |
+| 4 | IRM Energy | 1.40x | watch |
+| 5 | DDev Plastiks | 1.39x | own, first pass |
+| 6 | BLS International | 1.34x | own, sized small |
+| 7 | Valiant Organics | 1.34x | watch |
+| 8 | 20 Microns | 1.25x | watch |
+| 9 | Waaree Renewable | 1.16x | watch |
+| 10 | Aries Agro | 1.15x | watch |
+| 11 | Great Eastern | 1.13x | watch at a price |
+| 12 | Sanghvi Movers | 1.11x | watch |
+| 13 | Waaree Energies | 1.08x | watch |
+| 14 | Bhageria | 1.07x | watch |
+| 15 | Bodal | 1.05x | avoid |
+| 16 | Pennar Industries | 1.06x | watch |
+| 17 | Capacit'e | 1.05x | avoid, audit gate |
+| 18 | TCI Express | 1.01x | avoid |
+| 19 | Ambika | 0.94x | avoid |
+| 20 | Rain | 0.94x | avoid |
+| 21 | Deep Industries | 0.90x | avoid |
+| 22 | Kamat Hotels | 0.90x | avoid |
+| 23 | West Coast Paper | 0.87x | avoid |
+| 24 | Sarda Energy | 0.87x | avoid |
+| 25 | Repro India | 0.62x | avoid |
+
+Four owns out of 25 dived, all sized small, all one tier up from the cheapest end: Websol, Transrail, DDev and now BLS. The cheap end continues to fail on business quality, and the pattern is consistent enough to say plainly: every name under 1.0x on the weighted measure got there through a balance sheet, a write-off, or a promoter and auditor problem, not through price.

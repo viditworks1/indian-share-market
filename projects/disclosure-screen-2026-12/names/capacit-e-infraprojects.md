@@ -50,3 +50,21 @@ No clean peer comparison this pass. The construction names in the universe (Penn
 - The forum argument not written up.
 
 None of these is a reason to reject the name; the name is rejected on the qualification, which is a solid reason.
+## 31 December 2026, later: Note 41 read, and it makes the avoid stronger
+
+| Item (Rs lakh) | 31 Mar 2025 | 31 Mar 2024 |
+|---|---|---|
+| Income tax demand disputed | 1,104.56 | 403.85 |
+| **GST demand disputed** | **8,965.92** | 5,121.58 |
+| EPF demand for short remittance, disputed | 106.29 | 106.29 |
+| Other matters | 338.03 | nil |
+| **Guarantees given on behalf of the associate entity** | **16,853.02** | 16,853.02 |
+| **Total** | **27,367.82** | 22,484.74 |
+
+Rs 273.68 Cr of contingent liabilities against reserves of Rs 1,913 Cr is 14.3%, and against Rs 183 Cr of annual profit it is one and a half years of earnings. Three things in that table matter more than the total:
+
+- The **GST demand went from Rs 51.22 Cr to Rs 89.66 Cr in one year**, a 75% increase, and it alone is half a year's profit. A growing tax demand in a contractor with 151 debtor days is not a stable position.
+- The company has given **Rs 168.53 Cr of guarantees for an associate entity**, unchanged for a year. That is 14% of the market cap standing behind a business the shareholder does not own directly.
+- The income-tax demand nearly tripled, from Rs 4.04 Cr to Rs 11.05 Cr.
+
+Combined with the qualified auditor opinion on receivables, this is no longer a name where the arithmetic decides anything. **Avoid stands, and the reason is now threefold: the qualification, the receivable days, and a contingent liability load equal to a year and a half of profit including guarantees for an associate.**
