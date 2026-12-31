@@ -1,0 +1,47 @@
+{
+ "slug": "ambika-cotton-mills",
+ "name": "Ambika Cotton Mills",
+ "research_as_of": "2026-12-31",
+ "revision": "2026-12-31 first dive",
+ "recommendation": {
+  "call": "avoid",
+  "price_trigger_inr": null,
+  "reason": "cheap for a reason: 4.3% five-year sales growth, cyclical spread, no mechanism to triple in three years"
+ },
+ "screen": {
+  "verdict": "PASS",
+  "evidence_class": "clean",
+  "pe": 8.4,
+  "pb": 1.6,
+  "market_cap_cr": 779,
+  "pat_fy25_cr": 27,
+  "cfo_fy25_cr": 228,
+  "inventory_days": 387,
+  "debtor_days": 15
+ },
+ "manual_tests": {
+  "auditor": {
+   "status": "closed",
+   "finding": "unmodified opinion",
+   "source": "FY2025 AR auditor's report",
+   "date": "2026-12-31"
+  },
+  "contingent": {
+   "status": "closed",
+   "finding": "Rs 72.6 Cr total, Rs 68.0 Cr of it export bills under LC; customs Rs 4.1 Cr and GST Rs 0.5 Cr are the real disputes; ~6.6% of net worth gross",
+   "source": "FY2025 AR contingent liabilities note",
+   "date": "2026-12-31"
+  },
+  "rpt": {
+   "status": "open",
+   "finding": "separate statement referenced in the directors' report; not in the extracted section, not called clean on absence",
+   "source": "FY2025 AR directors' report",
+   "date": "2026-12-31"
+  }
+ },
+ "scenarios": {
+  "base": 1.15,
+  "bull": 2.0,
+  "bear": 0.55
+ }
+}
