@@ -2,6 +2,8 @@
 
 **Research as of 31 December 2026.** Revision: rev2, 31 Dec 2026 (auditor test closed, related-party loans sized).
 
+*Correction of 31 Dec 2026: the multiple, profit and book figures in the first section are superseded. See the arithmetic correction at the end of this document.*
+
 ## Recommendation
 
 **Watch it, do not own it yet: the price is right and the earnings are not clean.** 8.0x reported earnings and about 1.5x book for a branded-hotel platform with a real operating turnaround, but the headline profit is flattered by a deferred-tax credit and the group still carries roughly three times EBITDA in net debt. Own it when the core earnings, not the tax line, carry the multiple.
@@ -71,3 +73,29 @@ The one test left open in rev1 is now read. Source: FY2024-25 annual report PDF,
 **What this changes.** The auditor line in "What would change the call" is now satisfied: the opinion is unmodified and the change of auditor is a scheduled rotation, which is what a well-governed company does at the end of a firm's term, not a warning. The call itself does not move, because the two flags land on the same point the rev1 note already made: this is a leveraged group whose parent funds its subsidiaries. Nearly half the loan book being related-party lending, a third of it with no repayment terms, is part of the leverage story, not a separate one. The audit-trail exception is a process finding and is common; it is recorded rather than weighted.
 
 The recommendation stays: watch, do not own yet, until core earnings carry the multiple and net debt/EBITDA is under 2.5x.
+## 31 December 2026, later still: arithmetic correction
+
+The multiple in the first section is wrong, and correcting it sharpens rather than weakens the argument.
+
+| Figure | First section said | Corrected | Source |
+|---|---|---|---|
+| P/E | 8.0x reported | **6.6x** on the twelve months to Sep 2026 (market cap Rs 3,369 Cr / profit Rs 513 Cr); the filings page's own P/E field read 7.98x when captured, which implies a different profit base | market cap 31 Dec 2026; quarterly series |
+| Profit quality | "flattered by a deferred-tax credit" | The Mar-2026 quarter is Rs 399 Cr against Rs 46 Cr in Mar-2025 and Rs 25-48 Cr in the two quarters after it. Strip it and the other three quarters annualise to about Rs 160 Cr | quarterly series |
+| Core P/E | not stated | **about 21x** on those three quarters annualised | same |
+| Price to book | about 1.5x | 1.52x: market cap Rs 3,369 Cr against reserves Rs 2,214 Cr | balance sheet |
+| FY25, audited | not stated | total income Rs 1,150 Cr; EBITDA pre-ESOP and one-time Rs 443 Cr (reported Rs 426 Cr); PAT Rs 85.5 Cr, against a Rs 234.6 Cr loss in FY24 | FY2024-25 annual report, financial highlights |
+
+So the honest framing is the opposite of the one I published. The headline 6.6x is not cheap; it is a tax-affected quarter sitting on top of a business that earns about Rs 160 Cr a year and trades at roughly 21x that. On the other side, the enterprise is at 11.8x FY25 EBITDA (market cap plus borrowings of Rs 1,871 Cr against EBITDA of Rs 443 Cr), at the bottom of the 11-15x range for Indian branded hotels, and that is where the value is if there is any.
+
+For a levered hotel company the enterprise frame is the right one, so the scenarios are built there: EBITDA, an exit EV/EBITDA, less net debt of about Rs 1,500-1,900 Cr.
+
+| | Assumption | Three-year outcome |
+|---|---|---|
+| Base | EBITDA Rs 600 Cr (from Rs 443 Cr), exit 11x, net debt Rs 1,500 Cr | 1.51x |
+| Bull | EBITDA Rs 750 Cr, exit 13x | 2.45x |
+| Capital-loss | EBITDA Rs 450 Cr, exit 9x, net debt Rs 1,900 Cr | 0.64x |
+| Weighted (50/25/25) | | **1.53x** |
+
+Two caveats on the bear case. It does not model the equity raise that interest cover of 2.0x could force in a downturn; if it did, the bear case would be nearer 0.5x. And the exit multiple is an assumption, not an observation: the 11-15x peer range is carried over from the prior repo work and I have not re-verified it this pass.
+
+The recommendation stands, and the reason is now stated correctly: **watch, do not own yet.** Not because the price is high, but because the cheap-looking headline multiple is an artefact and the real earnings power is priced at about 21x. Own it when the core profit, not the tax line, is what the multiple is measured on.

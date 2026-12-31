@@ -2,7 +2,7 @@
  "slug": "ambika-cotton-mills",
  "name": "Ambika Cotton Mills",
  "research_as_of": "2026-12-31",
- "revision": "2026-12-31 rev2",
+ "revision": "2026-12-31 rev3 (arithmetic corrected)",
  "recommendation": {
   "call": "avoid",
   "price_trigger_inr": null,
@@ -40,8 +40,16 @@
   }
  },
  "scenarios": {
-  "base": 1.15,
-  "bull": 2.0,
-  "bear": 0.55
- }
+  "base": 0.92,
+  "bull": 1.39,
+  "bear": 0.54,
+  "weighted": 0.94,
+  "basis": "PAT TTM Rs 93 Cr; base flat at 8x"
+ },
+ "corrections": [
+  {
+   "date": "2026-12-31",
+   "what": "scenario table rebuilt: quarterly profit had been read as annual; see the dated correction section in the .md"
+  }
+ ]
 }

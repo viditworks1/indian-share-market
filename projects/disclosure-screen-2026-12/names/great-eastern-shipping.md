@@ -2,6 +2,8 @@
 
 **Research as of 31 December 2026.** Revision: rev2, 31 Dec 2026 (Note 37 and Note 35 read and sized).
 
+*Correction of 31 Dec 2026: the multiple, profit and book figures in the first section are superseded. See the arithmetic correction at the end of this document.*
+
 ## Recommendation
 
 **Watch it at a price: own below about Rs 1,190 a share (0.9x book), not at Rs 1,511.** At 1.14x book with earnings at a cycle high, the base case is roughly 1.2-1.4x over three years and the capital-loss case is a 40% drawdown; the quality is not in question, the entry price is.
@@ -98,3 +100,25 @@ Note 36, for completeness: capital commitments Rs 16.86 Cr (down from Rs 518.88 
 - Two customers accounted for Rs 1,193.85 Cr of Rs 3,793.70 Cr revenue in FY25 (31.5%), against Rs 1,165.76 Cr the year before. Charter concentration is a structural feature of this business, and it is the reason the earnings swing so hard across the cycle.
 
 Nothing here changes the call. The recommendation stays: watch it at a price, own below about Rs 1,190 a share (0.9x book), because the balance sheet is sound and the entry price is not.
+## 31 December 2026, later still: arithmetic correction
+
+Two figures in the first section are wrong. The call is not.
+
+| Figure | First section said | Corrected | Source |
+|---|---|---|---|
+| Bull-case profit | "PAT holds near Rs 1,200 Cr" | The twelve months to Sep 2026 are **Rs 4,435 Cr**, against Rs 2,166 Cr in FY25. A bull case at Rs 1,200 Cr is a 73% decline, not a bull case | quarterly series; FY25 annual report |
+| Market cap | Rs 21,566 Cr | Rs 21,566 Cr on 14.3 Cr shares at Rs 1,511 (price times shares), but the market-cap field in the valuation feed reads Rs 20,071 Cr, which implies Rs 1,403 a share. The gap is 7% and does not change the call, but the price used should be stated: **Rs 1,511, giving 1.14x book** | both, 31 Dec 2026 |
+| Profit history | not stated | quarterly profit Rs 504, 581, 813, 1,044, 1,309, 1,269 Cr over the last six quarters, on quarterly revenue of Rs 1,454-1,824 Cr | quarterly series |
+
+The profit series is the important addition: earnings are not merely high, they are still rising quarter on quarter, which is what a strong freight market looks like and also what makes a 4.9x multiple on current earnings a poor guide to three years out.
+
+The book-based scenarios in the first section stand, because for an asset-heavy cyclical the book is the anchor and the earnings are the swing factor. Restated with the arithmetic shown:
+
+| | Assumption | Three-year outcome |
+|---|---|---|
+| Base | Book compounds about 8% a year to Rs 23,900 Cr, exit at 1.07x book (a slight de-rating from 1.14x) | 1.18x |
+| Bull | Book compounds the same, exit at 1.4x book on sustained day rates | 1.55x |
+| Capital-loss | Earnings halve, book flat after dividends at about Rs 20,000 Cr, exit at 0.66x book | 0.61x |
+| Weighted (50/25/25) | | **1.13x** |
+
+That is a thinner base case than the 1.25x I first published and a deeper capital-loss case, which strengthens the conclusion rather than weakening it: at Rs 1,511 you are paying for the cycle, not for the company. **Watch it at a price, own below about Rs 1,190 (0.9x book)**, where the base case clears 1.3x and the capital-loss case stops being a 40% drawdown.

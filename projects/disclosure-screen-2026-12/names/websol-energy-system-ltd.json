@@ -2,7 +2,7 @@
  "slug": "websol-energy-system-ltd",
  "name": "Websol Energy System",
  "research_as_of": "2026-12-31",
- "revision": "2026-12-31 rev2",
+ "revision": "2026-12-31 rev3 (arithmetic corrected)",
  "recommendation": {
   "call": "own",
   "price_trigger_inr": null,
@@ -46,8 +46,16 @@
   "sector_median": "11-14x"
  },
  "scenarios": {
-  "base": 1.7,
-  "bull": 3.0,
-  "bear": 0.45
- }
+  "base": 1.43,
+  "bull": 2.41,
+  "bear": 0.39,
+  "weighted": 1.41,
+  "basis": "PAT TTM Rs 347 Cr; base assumes flat profit at 11x"
+ },
+ "corrections": [
+  {
+   "date": "2026-12-31",
+   "what": "scenario table rebuilt: quarterly profit had been read as annual; see the dated correction section in the .md"
+  }
+ ]
 }

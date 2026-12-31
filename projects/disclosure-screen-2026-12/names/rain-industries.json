@@ -2,7 +2,7 @@
  "slug": "rain-industries",
  "name": "Rain Industries",
  "research_as_of": "2026-12-31",
- "revision": "2026-12-31 rev2",
+ "revision": "2026-12-31 rev3 (arithmetic corrected)",
  "recommendation": {
   "call": "avoid",
   "reason": "7.3x is a leverage trap: Rs 10,795 Cr borrowings vs Rs 7,927 Cr reserves, ROE ~3% through a cycle"
@@ -43,8 +43,16 @@
   "sector_median": "15x"
  },
  "scenarios": {
-  "base": 1.0,
-  "bull": 1.8,
-  "bear": 0.35
- }
+  "base": 0.9,
+  "bull": 1.71,
+  "bear": 0.26,
+  "weighted": 0.94,
+  "basis": "PAT mid-cycle Rs 600 Cr at 7x; TTM Rs 780 Cr at 6.0x today"
+ },
+ "corrections": [
+  {
+   "date": "2026-12-31",
+   "what": "scenario table rebuilt: quarterly profit had been read as annual; see the dated correction section in the .md"
+  }
+ ]
 }

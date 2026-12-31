@@ -2,7 +2,7 @@
  "slug": "samhi-hotels",
  "name": "SAMHI Hotels",
  "research_as_of": "2026-12-31",
- "revision": "2026-12-31 rev2",
+ "revision": "2026-12-31 rev3 (arithmetic corrected)",
  "recommendation": {
   "call": "watch",
   "price_trigger_inr": null,
@@ -41,8 +41,16 @@
   }
  },
  "scenarios": {
-  "base": 1.5,
-  "bull": 2.4,
-  "bear": 0.6
- }
+  "base": 1.51,
+  "bull": 2.45,
+  "bear": 0.64,
+  "weighted": 1.53,
+  "basis": "EV/EBITDA: FY25 EBITDA Rs 443 Cr; base EBITDA 600 at 11x less net debt 1,500"
+ },
+ "corrections": [
+  {
+   "date": "2026-12-31",
+   "what": "scenario table rebuilt: quarterly profit had been read as annual; see the dated correction section in the .md"
+  }
+ ]
 }

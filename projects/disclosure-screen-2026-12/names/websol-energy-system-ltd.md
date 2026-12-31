@@ -2,6 +2,8 @@
 
 **Research as of 31 December 2026.** Revision: rev2, 31 Dec 2026 (contingent liabilities and capital commitments tabulated).
 
+*Correction of 31 Dec 2026: the multiple, profit and book figures in the first section are superseded. See the arithmetic correction at the end of this document.*
+
 ## Recommendation
 
 **Own it, sized small: this is the only name in the first five dives where quality and price point the same way.** 7.8x earnings, net cash, 63% ROCE and 67% ROE, against listed solar-cell peers at 11-14x. The risk is the solar cycle and a near-death history, which is why it is a small position and not a core one.
@@ -86,3 +88,27 @@ Two things matter here.
 The letter of comfort of Rs 5.90 Cr for a related party is small and has not moved in a year. **Class: flag, sized.**
 
 The recommendation does not change: own it, sized small. The reason to size it small was never the balance sheet; it is the solar policy cycle, and a Rs 75 Cr tax demand that is being argued rather than settled adds to that rather than replacing it.
+## 31 December 2026, later still: arithmetic correction
+
+I checked my own figures against the underlying series and found an error that runs through the first section. The filings data I used serves the **quarterly** profit and sales array under the annual labels as well (the same array is returned for both), and I read the last value as a year. For Websol that made FY26 profit look like Rs 80 Cr. It is Rs 302 Cr, and the twelve months to September 2026 are Rs 347 Cr.
+
+| Figure | First section said | Corrected | Source |
+|---|---|---|---|
+| Profit, latest period | Rs 80 Cr (one quarter: Sep 2026) | FY26 Rs 302 Cr; twelve months to Sep 2026 Rs 347 Cr | quarterly series, Jun 2025 to Sep 2026 |
+| Sales | not stated | FY26 Rs 1,249 Cr; twelve months to Sep 2026 Rs 1,396 Cr, against Rs 605 Cr in FY25 | same |
+| P/E | 7.8x | 7.8x, unchanged: market cap Rs 2,695 Cr / Rs 347 Cr | market cap 31 Dec 2026 |
+| Cash conversion | "operating cash flow Rs 255 Cr against Rs 80 Cr PAT", i.e. 3.2x | FY26 operating cash flow Rs 255 Cr against FY26 PAT Rs 302 Cr, i.e. **0.84x** | cash-flow series |
+| Income-tax demand against profit | "close to a full year's PAT" | Rs 75.07 Cr against Rs 347 Cr, i.e. 22% of a year's profit | Note 35 |
+
+The P/E is right, which is why the call survives. Two things I wrote are not: the cash-conversion claim and the weight I gave the tax demand. Websol's cash conversion is 0.84x, not 3.2x. Reported profit is not understating cash; it is modestly ahead of it, which is what a company building inventory and receivables for expansion looks like. That is not a red flag, but it is not the bull point I claimed either, and the Rs 78.24 Cr of capital commitments explains it.
+
+The scenario table in the first section is superseded. This is the corrected version, on the same basis for every name in this set: profit or EBITDA as stated, an exit multiple, and the result as a multiple of today's market cap of Rs 2,695 Cr.
+
+| | Assumption | Three-year outcome |
+|---|---|---|
+| Base | Profit holds near Rs 350 Cr (no growth from here, margins normalise), exit at 11x, the bottom of the listed solar peer range | 1.43x |
+| Bull | Capacity doubles, profit Rs 500 Cr, exit 13x | 2.41x |
+| Capital-loss | Cell prices fall through the domestic cost curve, profit Rs 150 Cr, exit 7x | 0.39x |
+| Weighted (50/25/25) | | **1.41x** |
+
+The base case is deliberately flat: no growth at all from a company that has just tripled its revenue, because the honest risk in a commodity cell business is that the current margin is a spike. Even on that assumption the name returns 1.43x, which is the whole argument. The recommendation stands: **own it, sized small.**

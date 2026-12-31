@@ -2,6 +2,8 @@
 
 **Research as of 31 December 2026.** Revision: rev2, 31 Dec 2026 (related-party statement read and sized).
 
+*Correction of 31 Dec 2026: the multiple, profit and book figures in the first section are superseded. See the arithmetic correction at the end of this document.*
+
 ## Recommendation
 
 **Avoid at this price, watch the cycle: it is cheap for a reason.** 8.4x earnings and roughly 1.6x book for a business whose five-year sales growth is 4.3% and whose returns are cyclical. There is no capital-loss risk worth fearing - it is debt-free with cash - but there is also no mechanism by which this triples in three years.
@@ -68,3 +70,28 @@ The directors' report states that the company has no transactions with related p
 Rs 28.75 lakh in total, against a company with Rs 779 Cr of market cap. **Class: clean.** There is no promoter trading company, no group entity taking a margin, no loans to related parties and no rent paid to the family. For a Coimbatore family-controlled mill that is the single most common way value leaks out, and here it does not.
 
 The recommendation does not change: avoid, and for the reason already given, which has nothing to do with governance. The business has not grown in thirteen years.
+## 31 December 2026, later still: arithmetic correction
+
+Two figures in the first section are wrong, and one of them changes how the name reads.
+
+| Figure | First section said | Corrected | Source |
+|---|---|---|---|
+| Price to book | "~1.6x book" | **0.78x**: market cap Rs 779 Cr against reserves Rs 1,001 Cr | market cap 31 Dec 2026; balance sheet |
+| Profit | "PAT ~Rs 30 Cr" in the base case | twelve months to Sep 2026 Rs 93 Cr, on quarterly profits of Rs 26-27 Cr | quarterly series |
+| P/E | 8.4x | 8.4x, unchanged: Rs 779 Cr / Rs 93 Cr | same |
+| Debt | debt-free | debt-free, confirmed: borrowings nil in the latest balance sheet | balance sheet |
+
+The error came from the same place as the others in this set: the filings series serves the quarterly profit array under the annual labels, and I read one quarter as a year. Ambika earns about Rs 93 Cr a year, not Rs 30 Cr.
+
+The book figure is the one that matters. Ambika trades at 0.78x book with no debt and Rs 1,001 Cr of net worth against a Rs 779 Cr market cap. That is a materially different starting point from the 1.6x I published, and it means the downside is bounded by assets rather than by the earnings multiple. It does not make the case, because the assets earn about 9% and have not grown in thirteen years, but it changes the capital-loss case from "the multiple compresses" to "the inventory and the mill are worth roughly what you paid".
+
+Corrected scenarios, on the same basis as the rest of this set, against a market cap of Rs 779 Cr:
+
+| | Assumption | Three-year outcome |
+|---|---|---|
+| Base | Sales flat, profit holds Rs 90 Cr, exit 8x | 0.92x |
+| Bull | Yarn spread widens for two years, profit Rs 120 Cr, exit 9x | 1.39x |
+| Capital-loss | Spread compresses, profit Rs 60 Cr, exit 7x | 0.54x |
+| Weighted (50/25/25) | | **0.94x** |
+
+A base case below 1.0x is the whole finding: at 0.78x book you are not overpaying, but you are buying a business with no growth mechanism and no catalyst, and three years of holding it returns less than cash unless the yarn spread cooperates. **Avoid stands**, and the reason is the flat top line, not the price.

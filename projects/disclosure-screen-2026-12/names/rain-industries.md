@@ -2,6 +2,8 @@
 
 **Research as of 31 December 2026.** Revision: rev2, 31 Dec 2026 (contingent liabilities tabulated).
 
+*Correction of 31 Dec 2026: the multiple, profit and book figures in the first section are superseded. See the arithmetic correction at the end of this document.*
+
 ## Recommendation
 
 **Avoid: the cheap multiple is a leverage trap, not a value opportunity.** 7.3x earnings looks cheap until you see Rs 10,795 Cr of borrowings against Rs 7,927 Cr of reserves and an ROE near 3%. A cyclical with that balance sheet does not get to re-rate.
@@ -83,3 +85,25 @@ Rs 3.34 bn, about Rs 334 Cr, against reserves of Rs 7,927 Cr: roughly 4% of net 
 **Class: bad, but not because of the size.** These are long-running tax and electricity-regulatory disputes in the Indian cement and carbon subsidiaries, some twenty years old, and they sit on top of a company whose interest cover is already the reason it ranks last. Nothing here is a fraud signal; what it shows is a group that has spent two decades arguing with regulators in its most capital-intensive businesses while earning close to nothing on its equity. That is the same fact the leverage finding already carries.
 
 The recommendation does not change: avoid. The contingent liabilities are not the reason; the Rs 10,795 Cr of borrowings against Rs 7,927 Cr of reserves is.
+## 31 December 2026, later still: arithmetic correction
+
+The return-on-equity claim in the first section is wrong as stated, and it was doing real work in the argument.
+
+| Figure | First section said | Corrected | Source |
+|---|---|---|---|
+| Return on equity | "ROE near 3%" and "ROE near 3% over a full cycle" | **0.6% in calendar 2024**, the loss year; **9.8% on the twelve months to Sep 2026** (Rs 780 Cr on Rs 7,927 Cr) | annual and quarterly series |
+| P/E | 7.3x | **6.0x** on the twelve months to Sep 2026 (Rs 4,685 Cr / Rs 780 Cr); 7.3x on the last full year | market cap 31 Dec 2026 |
+| Profit history | not stated | seven consecutive loss-making quarters from Sep 2023 to Mar 2025 (worst: Rs 1,079 Cr loss in Dec 2023), then six profitable quarters | quarterly series |
+
+The honest version is more interesting than the one I published. Rain did not earn 3% through a cycle; it lost money for seven straight quarters and then earned Rs 780 Cr in the last four. The 6.0x multiple is therefore measured on recovered, arguably peak, earnings, and the previous peak was followed by a Rs 1,079 Cr quarterly loss. That is the trap, and it is sharper than "a low ROE": you are being asked to pay 6x for earnings that have swung from deeply negative to positive within two years, on a balance sheet carrying Rs 10,795 Cr of borrowings against Rs 7,927 Cr of reserves.
+
+Corrected scenarios against a market cap of Rs 4,685 Cr:
+
+| | Assumption | Three-year outcome |
+|---|---|---|
+| Base | Profit settles at Rs 600 Cr mid-cycle, exit 7x | 0.90x |
+| Bull | Spread widens, profit Rs 1,000 Cr, exit 8x | 1.71x |
+| Capital-loss | Spread compresses, profit Rs 200 Cr, exit 6x | 0.26x |
+| Weighted (50/25/25) | | **0.94x** |
+
+The call is unchanged and the reasoning is now correct: **avoid**, because the base case does not beat cash and the capital-loss case is a 74% drawdown on a levered cyclical that has already shown it can lose money for two years running.
