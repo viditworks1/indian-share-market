@@ -22,7 +22,7 @@ Four owns. Each is a small cap, each carries a company-specific risk that is nam
 |---|---|---|---|---|
 | Websol Energy System | Rs 62 | 1-2% of the equity book | **Rs 88** | 7.8x, ROCE above 30%, solar cells with a capacity expansion already funded |
 | Transrail Lighting | Rs 376 | 1-2% | **Rs 530** | 11.8x, T&D EPC with a Rs 15,915 Cr order book and L1, low debt |
-| DDev Plastiks | not available from the source | 1-2% | not computable until the price is read | 8-9x, polymer compounds, high returns on capital, little debt |
+| DDev Plastiks | Rs 215 | 1-2% | **Rs 299** | 8-9x, polymer compounds, high returns on capital, little debt |
 | BLS International | Rs 278 | 1-2% | **Rs 373** | 15.0x, 30% ROCE, cash conversion 1.19x, sized small for government-contract concentration |
 
 The sizing is my recommendation, not a rule of the user's: 1-2% per name and no more than 4% of the equity book across the four, because each is a small cap whose specific risk is a single contract, a single customer or a single auditor question. The stop prices are arithmetic: current price multiplied by the weighted expected return, which is where that return reaches zero.
@@ -155,7 +155,7 @@ These pass the seven automated tests and have not had a full dive. The disclosur
 
 Eight of these have since been dived (Mayur Uniquoters, Pix Transmissions, Dhabriya Polywood, Arrow Greentech, NGL Fine Chem, Suprajit, Sika Interplant, Steelcast) and they now sit in Part 1 or are recorded there as unranked. Of the rest, several are large caps that came in on forum depth rather than size (DMart, Marico, Polycab, NALCO, Cummins India, Abbott India, P&G Hygiene, Tube Investments, Sona BLW) and will not produce a tenfold from here whatever their quality.
 
-**What every row in this part still lacks:** a line-by-line reading of its related-party and contingent liabilities notes. The scan covers the audit report. That reading is the next batch of work, and until it is done none of these names can be ranked against the ones in Part 1.
+**What every row in this part still lacks:** a line-by-line reading of its related-party and contingent liabilities notes. The scan covers the audit report. `PART2_NOTES_2027-01-01.md` records that reading so far: the notes were extracted for 17 of the 43 small names and could not be extracted for the other 26, which are listed there as unread rather than clean. Until it is done none of these names can be ranked against the ones in Part 1.
 
 ---
 

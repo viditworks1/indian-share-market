@@ -36,3 +36,13 @@ Steel and alloy castings for mining, cement, power and earthmoving customers, ex
 - The market capitalisation and P/E from a source that carries them.
 - Note 38(c) read in full, including whether the USD 277,379 has been provided or only paid.
 - Prior repo note not re-read in this pass.
+
+### Correction, 1 January 2027: the valuation is computable, and it is expensive
+
+The section above says the price could not be read. That was true of the screener page and it was the wrong place to stop. The annual report's balance sheet carries equity share capital of Rs 1,012.00 lakh, and the face value is Re 1 following a split, so there are **10.12 crore shares**. The exchange price on 31 December 2026 was **Rs 347.60**, which gives a market capitalisation of **Rs 3,518 Cr** and about **40x** FY26 earnings of Rs 86.9 Cr.
+
+So Steelcast is not the cheap casting company the first reading suggested. It is a debt-free, 20%-ROE business at 40x. The earlier text stays above as written; this paragraph replaces its conclusion.
+
+**Revised call: avoid on price.** Base case, profit Rs 100 Cr at 30x, gives 0.85x; bull, Rs 120 Cr at 34x, gives 1.16x; capital-loss, Rs 65 Cr at 18x, gives 0.33x. Weighted expected return **0.80x**.
+
+The lesson is worth recording: a blank field on one source is not evidence that a fact does not exist, and I treated it as one for a day. The share count was in the annual report I had already downloaded.

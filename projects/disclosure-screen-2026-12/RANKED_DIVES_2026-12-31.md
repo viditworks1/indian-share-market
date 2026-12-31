@@ -336,3 +336,13 @@ Added 1 January 2027. The remaining five of the eight small caps from the widene
 Mayur Uniquoters enters at 1.24x, between 20 Microns and Waaree Renewable. Pix 1.06x, Arrow 1.08x, Dhabriya 1.12x, NGL 0.98x and Suprajit 0.98x slot into the watch band below the owns. Sika 0.78x joins the avoid list. Steelcast is unranked pending its price.
 
 The eight small caps produced one near-own (Mayur), five watches, one avoid and one unranked. None of them failed on business quality: they failed on cash conversion or on price. That is a materially different result from the first 28, where the failures were balance sheets, write-offs and auditor problems, and it is what widening the universe was meant to test.
+
+---
+
+## Correction, 1 January 2027: Steelcast is ranked, at 0.80x
+
+Batch 10 recorded Steelcast as "valuation not computable" because the screener page carries no price for it. That was a stop in the wrong place: the annual report in hand states equity share capital of Rs 1,012.00 lakh at Re 1 face value, i.e. 10.12 crore shares, and the exchange price on 31 December 2026 was Rs 347.60. Market capitalisation Rs 3,518 Cr, about 40x FY26 profit of Rs 86.9 Cr.
+
+Steelcast is therefore an **avoid on price at 0.80x weighted**, not an unranked watch. The dated correction sits at the foot of `names/steelcast.md`; the original text is not deleted.
+
+The eight small caps of batches 9 and 10 therefore produced one near-own (Mayur Uniquoters 1.24x), five watches, two avoids (Sika 0.78x, Steelcast 0.80x), and no new own.
