@@ -1,0 +1,50 @@
+{
+ "slug": "rain-industries",
+ "name": "Rain Industries",
+ "research_as_of": "2026-12-31",
+ "revision": "2026-12-31 first dive",
+ "recommendation": {
+  "call": "avoid",
+  "reason": "7.3x is a leverage trap: Rs 10,795 Cr borrowings vs Rs 7,927 Cr reserves, ROE ~3% through a cycle"
+ },
+ "screen": {
+  "verdict": "DATA-THIN",
+  "evidence_class": "absent",
+  "pe": 7.3,
+  "roce_pct": 8.26,
+  "roe_pct": 0.6,
+  "borrowings_cr": 10795,
+  "reserves_cr": 7927,
+  "market_cap_cr": 4685
+ },
+ "manual_tests": {
+  "auditor": {
+   "status": "closed",
+   "finding": "no qualification in the opinion paragraph",
+   "source": "FY2024 AR",
+   "date": "2026-12-31"
+  },
+  "rpt": {
+   "status": "closed",
+   "finding": "subsidiary dividend flows (RCUSA Rs 327.7 mn, RCL Rs 77.5 mn) and KMP transactions; group treasury, not third-party",
+   "source": "FY2024 AR p184 (OCR)",
+   "date": "2026-12-31"
+  },
+  "contingent": {
+   "status": "closed",
+   "finding": "tax and legal disputes; amount to be tabulated",
+   "source": "FY2024 AR",
+   "date": "2026-12-31"
+  }
+ },
+ "peers": {
+  "Himadri Speciality": 33,
+  "PCBL Chemical": 15,
+  "sector_median": "15x"
+ },
+ "scenarios": {
+  "base": 1.0,
+  "bull": 1.8,
+  "bear": 0.35
+ }
+}

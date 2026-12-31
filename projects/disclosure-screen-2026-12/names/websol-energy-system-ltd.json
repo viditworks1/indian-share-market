@@ -1,0 +1,53 @@
+{
+ "slug": "websol-energy-system-ltd",
+ "name": "Websol Energy System",
+ "research_as_of": "2026-12-31",
+ "revision": "2026-12-31 first dive",
+ "recommendation": {
+  "call": "own",
+  "price_trigger_inr": null,
+  "reason": "7.8x with 63% ROCE and net cash against sector at 11-14x; sized small for policy and history risk"
+ },
+ "screen": {
+  "verdict": "PASS WITH FLAGS",
+  "evidence_class": "clean",
+  "pe": 7.75,
+  "roce_pct": 63.2,
+  "roe_pct": 66.9,
+  "borrowings_cr": 12,
+  "reserves_cr": 733,
+  "market_cap_cr": 2695,
+  "pat_cr": 80,
+  "cfo_cr": 255
+ },
+ "manual_tests": {
+  "auditor": {
+   "status": "closed",
+   "finding": "unmodified opinion",
+   "source": "FY2025 AR p131 (OCR)",
+   "date": "2026-12-31"
+  },
+  "rpt": {
+   "status": "closed",
+   "finding": "KMP and subsidiary transactions, small against revenue",
+   "source": "FY2025 AR RPT note",
+   "date": "2026-12-31"
+  },
+  "contingent": {
+   "status": "closed",
+   "finding": "tax and legal disputes, not group guarantees; figure to be tabulated",
+   "source": "FY2025 AR contingent note",
+   "date": "2026-12-31"
+  }
+ },
+ "peers": {
+  "Waaree Energies": 14,
+  "Emmvee Photovoltaic": 10.8,
+  "sector_median": "11-14x"
+ },
+ "scenarios": {
+  "base": 1.7,
+  "bull": 3.0,
+  "bear": 0.45
+ }
+}

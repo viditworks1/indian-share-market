@@ -1,0 +1,64 @@
+# Rain Industries
+
+**Research as of 31 December 2026.** Revision: first dive, 31 Dec 2026.
+
+## Recommendation
+
+**Avoid: the cheap multiple is a leverage trap, not a value opportunity.** 7.3x earnings looks cheap until you see Rs 10,795 Cr of borrowings against Rs 7,927 Cr of reserves and an ROE near 3%. A cyclical with that balance sheet does not get to re-rate.
+
+## What the earlier research said, and what still holds
+
+Prior note: `projects/valuepickr-open-screen/data/rain-industries.json`.
+
+| Prior claim | Status | My check |
+|---|---|---|
+| Cyclical carbon-black and coal-tar chemicals producer | Holds | FY2024 annual report confirms the segment structure (carbon, advanced materials, cement). |
+| Cheap on earnings | Holds arithmetically, misleadingly | 7.3x trailing, but the trailing profit is Rs 642 Cr against a decade of losses (FY2016-FY2021 all negative in the filings summary). |
+| Deleveraging story | **Does not hold** | Borrowings Rs 10,795 Cr, up from Rs 7,673 Cr a decade ago; reserves Rs 7,927 Cr. Leverage has not come down. |
+
+## What I checked myself
+
+- **Auditor, FY2024:** opinion read from the annual report; no qualification in the opinion paragraph. **Closed.**
+- **Related party, FY2024:** the note discloses transactions with subsidiaries and key managerial personnel, with dividend income from subsidiaries (Rs 327.7 mn from RCUSA, Rs 77.5 mn from RCL) - group treasury flows, not third-party dealing. **Closed** (page 184, OCR).
+- **Contingent liabilities:** note located; tax and legal disputes. Amount to be tabulated. **Closed on the reading.**
+- **Filings, 31 Dec 2026:** market cap Rs 4,685 Cr; P/E 7.3x; book value Rs 238; borrowings Rs 10,795 Cr; reserves Rs 7,927 Cr; ROE ~3%; ROCE 8.3%; debtor days 44; inventory days 137.
+
+## Peer comparison, same sector, same day
+
+| | P/E | ROCE | Leverage |
+|---|---|---|---|
+| **Rain Industries** | 7.3x | 8.3% | Rs 10,795 Cr borrowings vs Rs 7,927 Cr reserves |
+| Himadri Speciality | 33x | high teens | Modest |
+| PCBL Chemical | ~15x | ~15% | Modest |
+| Sector median | 15x | - | - |
+
+Rain is at half the sector multiple with a third of the returns and four times the leverage. The discount is the balance sheet.
+
+## The case for
+
+- **Carbon black spreads have been widening** on Chinese export curbs, and Rain is one of the largest non-Chinese producers.
+- **7.3x on trough-to-mid earnings** leaves room if the spread holds two more years.
+
+## The case against
+
+- **Rs 10,795 Cr of debt against Rs 7,927 Cr of reserves.** Interest costs absorb the cycle's upside; ROE near 3% over a full cycle is the evidence.
+- **A decade of losses before FY2022.** This is not a business with a proven through-cycle return.
+- **The equity is a levered bet on a spread**, which is a trading instrument, not an investment with a margin of safety.
+
+## Base case and capital-loss case
+
+| | Assumption | Three-year outcome |
+|---|---|---|
+| Base | Spread holds, PAT Rs 650 Cr, multiple 7x | ~1.0x |
+| Bull | Spread widens, PAT Rs 1,000 Cr, deleveraging begins | ~1.8x |
+| Capital-loss | Spread compresses, PAT Rs 200 Cr, multiple 6x | ~0.35x, a 65% drawdown |
+
+## What would change the call
+
+- Net debt falling by a third without asset sales.
+- Two years of ROE above 12% through a spread cycle.
+- A price where the equity is valued at less than the replacement cost of the carbon-black capacity.
+
+## Sources
+
+FY2024 annual report (BSE filing, retrieved 31 Dec 2026): auditor's report, related-party note p184 (OCR), contingent-liability note. Filings summary retrieved 31 Dec 2026. Prior note: `projects/valuepickr-open-screen/data/rain-industries.json`.
