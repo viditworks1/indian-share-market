@@ -1,0 +1,48 @@
+{
+ "slug": "samhi-hotels",
+ "name": "SAMHI Hotels",
+ "research_as_of": "2026-12-31",
+ "revision": "2026-12-31 first dive",
+ "recommendation": {
+  "call": "watch",
+  "price_trigger_inr": null,
+  "reason": "right price, unclean earnings: headline PAT flattered by deferred tax, ~3x net debt/EBITDA; own when core PAT carries the multiple"
+ },
+ "screen": {
+  "verdict": "DATA-THIN",
+  "evidence_class": "absent",
+  "pe": 7.98,
+  "pb": 1.5,
+  "roce_pct": 8.9,
+  "roe_pct": 24.5,
+  "borrowings_cr": 1871,
+  "reserves_cr": 2214,
+  "market_cap_cr": 3369,
+  "book_value_inr": 101
+ },
+ "manual_tests": {
+  "auditor": {
+   "status": "open",
+   "finding": "two-column layout; opinion paragraph does not extract reliably, page located, OCR needed",
+   "source": "FY2024-25 AR",
+   "date": "2026-12-31"
+  },
+  "contingent": {
+   "status": "closed",
+   "finding": "income-tax demands Rs 19.6 Cr, Rs 2.0 Cr paid under protest, plus group guarantees; 0.9% of net worth",
+   "source": "FY2024-25 AR Note 40 p178",
+   "date": "2026-12-31"
+  },
+  "rpt": {
+   "status": "closed",
+   "finding": "directors' report: Section 188 transactions arm's length, ordinary course, none materially significant",
+   "source": "FY2024-25 AR directors' report p27",
+   "date": "2026-12-31"
+  }
+ },
+ "scenarios": {
+  "base": 1.5,
+  "bull": 2.4,
+  "bear": 0.6
+ }
+}
