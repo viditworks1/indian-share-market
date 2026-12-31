@@ -30,3 +30,22 @@ Prices and multiples at the 31 Dec 2026 close. Filings summaries retrieved 31 De
 ## Revision history
 - 2026-12-31 rev1: first screen, 200 names, single NOT JUDGEABLE bucket.
 - 2026-12-31 rev2: evidence split into clean / absent / bad; DATA-THIN is its own bucket and is not ranked below judged names for thin history; metrics that cannot be computed are stated with their reason, never scored zero.
+
+## Revision 4, 1 January 2027: the universe extended to 348, and the dives
+
+The 200 was a depth-score cut, not a quality cut, and it had become the binding limit on what got looked at. The universe is now every company that qualifies on the depth rule: 394 depth-scored forum threads, 39 duplicate threads for companies already counted collapsed, six sector and portfolio threads excluded with their reason stated, one company unresolved. **348 companies.** The 200 already screened reproduce their published counts exactly (76 FAIL, 63 DATA-THIN, 24 PASS, 37 PASS WITH FLAGS), so the extension moved no existing verdict.
+
+Across all 348: **132 FAIL, 114 DATA-THIN, 54 PASS, 48 PASS WITH FLAGS.** The full screen is `data/Screen_394.csv`, the universe with the in-200 flag is `data/universe-348.csv`.
+
+**48 of the 348 have been dived**, across 12 batches, each starting from the prior repo research, verified independently, ending in a weighted base-case expected return and one of three calls. **Five are owns:** BCL Industries 1.44x, Websol 1.41x, Transrail Lighting 1.41x, DDev Plastiks 1.39x, BLS International 1.34x. All five are small caps, each sized 1-2% of the equity book, each with the price at which it stops being an own.
+
+The deliverable is `FINAL_RANKED_348_2027-01-01.md`: every one of the 348 rows carries either a verdict or a stated, sourced reason it cannot have one yet.
+
+New files:
+- `FINAL_RANKED_348_2027-01-01.md` - the ranked list, five parts.
+- `RANKED_STATUS_348_2027-01-01.md` - the working status document this replaced.
+- `RANKED_DIVES_2026-12-31.md` - every dive batch with the weighted returns and the reasoning.
+- `names/` - 48 per-company documents with the three-class evidence table, the scenarios and the open items.
+- `PART2_NOTES_2027-01-01.md` - the related-party and contingent note reading for the small names that pass the screen but have not been dived.
+- `NEW_NAMES_DISCLOSURE_PASS_2026-12-31.md` - the auditor-gate scan on the 85 screen-pass names.
+- `EXTENDED_UNIVERSE_2026-12-31.md` - how 200 became 348, with the arithmetic.
