@@ -80,3 +80,11 @@ He asked for a single final recommendation rather than two ranked lists. `INVEST
 Below them sit the other ten of the previous eighteen as a tail he adds only if he wants more names, in ranked order and each with the reason it is not one of the eight; SAMHI leads that tail at 1.53x, cut because 8.0x reported earnings is about 21x on the deferred-tax credit with net debt near 3x EBITDA. The eight anticipation names sit below that as an explicit watch list, not a recommendation.
 
 Two things are deliberately absent rather than estimated: stops for IRM Energy, Valiant Organics and Mayur Uniquoters, because none was computed for those three, and any price target for any name. Five of the eight carry the stop computed with their dive. Nothing from revision 1 was deleted; the eighteen-name ordering survives as the tail.
+
+### Revision 8, 1 January 2027: the growth sleeve, built separately
+
+He pushed back that the ranked list is value-biased, and the pushback is right: a weighted multiple with the capital-loss case at full weight kills growth names on price. `GROWTH_SLEEVE_2027-01-01.md` is a second, separate construction on the same 348 - **bull 40%, base 40%, loss 20%, over three years, no re-rating assumed, ranked on incremental return on capital and reinvestment runway, with valuation as a veto only** (a name is vetoed when the construction cannot clear 1.0x, not when the multiple looks high).
+
+199 of the 348 have the annual profit and capital series the construction needs; 30 do not and are recorded as unrated rather than failed. Nine names carry both a high incremental return and a dated, page-cited reinvestment fact: Waaree Renewable, Jeena Sikho, Privi Speciality, HBL Engineering, Manorama, Va Tech Wabag, Shaily Engineering, TD Power and Transrail. Eight more score as well but are capped by size, and nine score well with the reinvestment evidence not in hand and are named as such with what is missing.
+
+The document states the risk difference plainly rather than implying this is the safer sleeve: the loss case here is a 55-80% loss, against 40-50% in the value list, because a growth name that stops growing loses the earnings and the multiple. No stops and no price targets are given for this sleeve, because none was computed for it.

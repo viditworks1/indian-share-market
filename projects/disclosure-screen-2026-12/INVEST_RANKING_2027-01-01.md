@@ -59,6 +59,10 @@ These fail the price test and are listed so the evidence is collected when the m
 
 A further six sit just below on the same test: Exide (12 GW of cell capacity being built, FY25 annual report p99, at 33x), KPI Green (27% sales growth at 11.8x), Raymond Realty (sales up 148% at 11.9x), Affle (20% growth at 44.5x), PC Jeweller (29% growth at 14.1x) and Neuland (51% growth at 65.4x).
 
+## A second construction, not blended into this one
+
+He pushed back on 1 January that this list is value-biased, and he is right: a weighted multiple with the capital-loss case at full weight kills growth names on price. `GROWTH_SLEEVE_2027-01-01.md` runs the other construction on the same 348 - bull 40%, base 40%, loss 20%, three years, no re-rating, ranked on incremental return on capital and reinvestment runway with valuation as a veto only - and it is a separate list, not a blend. It ranks nine evidenced names, led by Waaree Renewable, Jeena Sikho, Privi Speciality and HBL Engineering, and it flags Transrail Lighting as a name that appears in both sleeves, where the position should be sized once rather than twice.
+
 ## What would change this list
 
 - **The five stops.** BCL Rs 38, Websol Rs 88, Transrail Rs 530, DDev Rs 299, BLS Rs 373: the price at which each name's weighted return reaches 1.00x. All five sit above the 1 January price, so no buy has been invalidated by the move since the screen.
