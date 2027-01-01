@@ -182,3 +182,19 @@ That is the archetype the second lens exists to find: a name that fails valuatio
 **The watchlist now stands at twelve names:** Azad Engineering 120x (order book 8.9x revenue), Va Tech Wabag 27.1x (3.2x), Capacit'e 6.6x (3.2x, audit gate), Himadri 33.5x (50,000 MTPA capacity), Aarti 26.2x (NCB plant), Acutaas 79.3x (1,100 KL), Exide 33.0x (12 GW cells), Genus Power 9.9x (sales +42%), KPI Green 11.8x (sales +27%), Neuland 65.4x (1,174 KL), PC Jeweller 14.1x, Raymond Realty 11.9x, plus Affle 44.5x. Every one carries a named reason the price might be right, and none is an own.
 
 **One discipline note from this pass.** The extraction accepted Va Tech Wabag's order book only after reading the sentence, because an EPC company's "order book" can be a pipeline rather than a contract. The sentence describes a confirmed order book of Rs 13,600 Cr at the year end. The same pass rejected three capacity hits that turned out to be the customer's capacity rather than the company's.
+
+---
+
+## Revision 6, 1 January 2027: coverage to 280 annual reports, and one new top-ten name
+
+**Coverage.** Annual reports in hand for **280 of 348**, up from 234 at Revision 5. Order books extracted and verified for 26, capacities for 41. Fifty-two names have no retrievable report from the source and are recorded as such; the fetch continues in the next pass.
+
+**One name entered the top ten: Knowledge Marine & Engineering Works — 4 points.**
+
+Order book **Rs 882 Cr, 2.6x trailing revenue** (FY25 annual report, p11), with sales of the last four quarters **69% above the prior four**. Those are the two strongest single tells in the lens. What keeps the score at 4 rather than 6 is the third line: **promoter holding down 10.39 points over four quarters, to 50.30% from 60.69%** — the only name in the top ten where the promoter has been selling rather than buying, and the reason it is not higher.
+
+At **66.4x** on trailing profit, with a market capitalisation of Rs 9,136 Cr, it is a fails-valuation name on the same test as the rest of the watchlist, and it is **not** added to it: a 2.6x book is real evidence, but 66x plus a ten-point promoter reduction is two doubts against one fact. What would have to be true: the 10.39-point reduction is a stake sale to fund fleet capacity rather than an exit (the shareholding note and the buyer of the block would settle it), and the Rs 882 Cr book converts at the margin the trailing numbers imply. Until the first of those is read, it stays a lead in this lens and nothing more.
+
+**The fails-valuation watchlist is unchanged at twelve names** (Azad Engineering, Va Tech Wabag, Capacit'e, Himadri, Aarti, Acutaas, Exide, Genus Power, KPI Green, Neuland, PC Jeweller, Raymond Realty, plus Affle). No name moved out, and the buy list in `INVEST_RANKING_2027-01-01.md` is unchanged by this pass.
+
+**Discipline note.** This pass added eleven annual reports and produced exactly one new top-ten name, which is the expected yield now: the names that were easy to fetch were fetched first, and the remainder are the ones the source serves least readily. Three capacity hits were rejected in this pass because the figure belonged to a customer's plant or to a plant under construction rather than installed, and one order-book hit was rejected because the sentence described a tender pipeline rather than a confirmed book.
