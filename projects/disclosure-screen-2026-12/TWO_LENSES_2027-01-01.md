@@ -166,3 +166,19 @@ That is the archetype the second lens exists to find: a name that fails valuatio
 | Manorama Industries | 2 | 30,000 TPA and 25,000 TPA fractionation plants commissioned (FY25 annual report) |
 
 **The gap that remains, stated plainly.** 167 names still have no annual report in hand. The source serves roughly six to eight a minute and refuses the rest, and nineteen names have no page at all. That work continues in the next pass; until it is done, a zero for those names means no evidence recorded, not no step-change, and the document says so in the limits section rather than in a footnote.
+
+---
+
+## Revision 5, 1 January 2027: coverage to 234 annual reports, and two new names
+
+**Coverage.** Annual reports in hand for **234 of 348**. Order books extracted and verified for 26, capacities for 41. Thirty-five names have no retrievable report from the source and are recorded as such; the rest of the fetch continues.
+
+**Two names entered the top five with the wider net.**
+
+**Va Tech Wabag — 5 points, and it joins the fails-valuation watchlist.** Order book **Rs 13,600 Cr, 3.2x trailing revenue** (FY25 annual report), sales 21% above the prior four quarters, ROCE 21.3%, borrowings of Rs 185 Cr against reserves of Rs 2,738 Cr, at **27.1x** on trailing profit of Rs 413 Cr. That is the best combination in the set: a contracted book worth three years of revenue, a return on capital above 20%, and almost no debt. What would have to be true: the water and waste-water EPC book converts at the margin it is being booked at, and the Middle East and North Africa orders keep the book from shrinking as it executes. At 27x the catch-up bar is the same 42% a year, and a 3.2x book is the kind of thing that can produce it.
+
+**Walchandnagar Industries — 5 points, valuation not computable.** Order book **Rs 762 Cr, 2.1x trailing revenue** (FY25 annual report) with sales 68% above the prior four quarters. The source carries no market capitalisation, price or P/E for this company, so the valuation leg cannot be computed and the name is recorded as such rather than scored. It is a heavy-engineering turnaround with a history of losses; the order book is the first hard evidence of a change and it is worth a price lookup before anything else is said about it.
+
+**The watchlist now stands at twelve names:** Azad Engineering 120x (order book 8.9x revenue), Va Tech Wabag 27.1x (3.2x), Capacit'e 6.6x (3.2x, audit gate), Himadri 33.5x (50,000 MTPA capacity), Aarti 26.2x (NCB plant), Acutaas 79.3x (1,100 KL), Exide 33.0x (12 GW cells), Genus Power 9.9x (sales +42%), KPI Green 11.8x (sales +27%), Neuland 65.4x (1,174 KL), PC Jeweller 14.1x, Raymond Realty 11.9x, plus Affle 44.5x. Every one carries a named reason the price might be right, and none is an own.
+
+**One discipline note from this pass.** The extraction accepted Va Tech Wabag's order book only after reading the sentence, because an EPC company's "order book" can be a pipeline rather than a contract. The sentence describes a confirmed order book of Rs 13,600 Cr at the year end. The same pass rejected three capacity hits that turned out to be the customer's capacity rather than the company's.
