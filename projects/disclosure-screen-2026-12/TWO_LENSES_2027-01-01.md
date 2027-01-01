@@ -198,3 +198,17 @@ At **66.4x** on trailing profit, with a market capitalisation of Rs 9,136 Cr, it
 **The fails-valuation watchlist is unchanged at twelve names** (Azad Engineering, Va Tech Wabag, Capacit'e, Himadri, Aarti, Acutaas, Exide, Genus Power, KPI Green, Neuland, PC Jeweller, Raymond Realty, plus Affle). No name moved out, and the buy list in `INVEST_RANKING_2027-01-01.md` is unchanged by this pass.
 
 **Discipline note.** This pass added eleven annual reports and produced exactly one new top-ten name, which is the expected yield now: the names that were easy to fetch were fetched first, and the remainder are the ones the source serves least readily. Three capacity hits were rejected in this pass because the figure belonged to a customer's plant or to a plant under construction rather than installed, and one order-book hit was rejected because the sentence described a tender pipeline rather than a confirmed book.
+
+---
+
+## Revision 7, 1 January 2027: the final coverage statement
+
+**Coverage, reconciled against the universe file rather than against the fetcher's own counter.** Of the 348 names: **292 have annual-report text in hand**, and **56 have no retrievable report from the source**. 292 + 56 = 348 exactly. The fetcher's running counter reads 294 because it also counts two documents that are not in the universe file; the number that matters is the one reconciled to the 348, and it is 292.
+
+**The fetch has stopped yielding.** Three consecutive passes added eleven, nine and five reports; the third pass changed no name's score and moved nothing in the top ten. The remaining 56 are the names the source will not serve: 26 SME listings with no filings page behind the screener stub, and 30 where the page exists but returns no annual-report link or a link that 404s. Further passes would spend the same time for the same result, so the grind stops here and is recorded as stopped rather than as finished. It resumes in one command (`run_ar_need.py`) if the source starts serving them or if an exchange-filing route is added, which is the one thing that would change this number.
+
+**What the coverage bought.** Order books extracted and verified for **26 names**, installed capacities for **41**, and the five-tell scoring in this document rests on those two sets plus the quarterly sales series that covers all 348. The top ten and the twelve-name fails-valuation watchlist have been unchanged across the last three passes, which is the evidence that coverage is no longer the binding constraint on this lens.
+
+**What is still not computable, stated rather than zeroed.** For the 56 names without a report, the anticipation score reflects only the quarterly series and the promoter record; an order book or a capacity could exist and is not recorded, so a low score there means no evidence recorded, not no step-change. Two names remain without a computed valuation (Walchandnagar, and the 39 size exclusions are computed but not ranked), and the audit gate on Capacit'e and Jeena Sikho stays unresolved.
+
+**The buy list is unchanged by this work.** `INVEST_RANKING_2027-01-01.md` stands as delivered: eighteen names ranked, eight anticipation names below them, five owns with stop prices. Nothing in the last three passes moved a name into or out of it.
