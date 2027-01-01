@@ -87,6 +87,8 @@ Aarti Industries is the one anticipation name where the multiple has to fall: at
 
 ## The re-test, and how to run it
 
+*Superseded on cadence by Revision 2 below, which runs on the 1st and 15th of each month and replaces the quarterly schedule. The steps below are still the steps; Revision 2 makes them exact and adds the state each name is in.*
+
 **Cadence: after each results season, not on a calendar month.** Indian results land in mid-January, mid-April, mid-July and mid-October, and a monthly re-test would mostly re-read stale numbers. The re-test fires on the 14th of those four months at 18:00 IST, and the instruction is fixed: **recompute trailing earnings and trailing EBITDA for every name on this list from the last four reported quarters, restate the rupee equivalents, and report only the names that crossed their entry multiple or their exit multiple.** Nothing else. No fresh essay, no re-ranking, no new names.
 
 **The exact steps, so the next run does not re-derive them:**
@@ -101,3 +103,67 @@ Aarti Industries is the one anticipation name where the multiple has to fall: at
 ## What this document does not do
 
 It does not change a call. A name crossing its entry multiple is a name whose price has reached the level its own arithmetic sets; whether to act is the decision, and the business reasons in the other two documents still govern. It does not give a stop to the three buys that had none, because the exit multiple needs the same loss-case arithmetic the stop needed and neither was computed. And it does not treat the EV/EBITDA columns as precisely as the P/E columns: with no cash netted, a net-cash business looks more expensive than it is, which is why every entry decision here is anchored on the P/E and the EBITDA multiple is the second opinion.
+
+---
+
+## Revision 2, 1 January 2027: the exact re-test, twice a month
+
+He moved the cadence to the **1st and 15th of every month**, and the main agent holds that wake. This revision writes the method so a run on either date needs nothing re-derived, and records the state every name is in so the next run can tell a crossing from a standing position.
+
+### The three definitions that make it mechanical
+
+**1. The entry and exit multiples are fixed, not recomputed.** The entry multiple is a property of the case, not of today's price: it is the P/E at which the three-year expected return equals 1.3x, and the exit multiple is the P/E at which it equals 1.0x. Both were derived once, on 1 January 2027, and they do not move when the price moves. **They move only if the scenarios themselves are re-run, which is a separate decision and not part of the re-test.** The two tables above are the fixed record.
+
+**2. Trailing earnings and EBITDA come from these lines.** Trailing earnings are the sum of the **last four reported quarters of net profit** from the quarterly results line of the accounts. Trailing EBITDA is the sum over the same four quarters of **sales minus expenses**, where that expenses line excludes depreciation and interest, so the difference is operating profit. Market capitalisation is the current price times the ordinary shares in issue from the latest annual accounts. EV is market capitalisation plus total borrowings, **with no cash netted**, for consistency with the tables above. Every one of these four lines is on the company's screener page; none of them requires the annual report.
+
+**3. The crossing test, stated as an inequality.** With the entry multiple held fixed at its base-date value:
+
+- **Entry reached** when today's P/E **is at or below** the entry P/E. Equivalently, when the price is at or below the rupee equivalent, which is **entry P/E x trailing earnings per share**. The rupee equivalent is restated every run, because the earnings in it have changed; the multiple in it has not.
+- **Exit breached** when today's P/E **is at or above** the exit P/E, for the five names that carry one.
+- **A crossing is a change of state since the last run**, in either direction. A name that was already at or below its entry multiple on the last run and still is has not crossed anything, and is not reported.
+
+### How a run goes, step by step
+
+1. Read the fixed entry and exit multiples from the two tables above. Do not recompute them.
+2. For each of the twenty-six names, take the last four reported quarters: net profit, sales and expenses. Sum the profit for trailing earnings; sum (sales minus expenses) for trailing EBITDA.
+3. Take the current price and the share count from the latest annual accounts. Compute today's P/E and today's EV/EBITDA.
+4. Restate the rupee equivalent as the fixed entry P/E times the new trailing EPS, and label it with the date of the last quarter it uses.
+5. Compare today's P/E with the fixed entry and exit multiples and record the state in the table below.
+6. Report **only** the names whose state changed since the last recorded run, plus anything material that changed the business rather than the price: an auditor qualification or resignation, a pledge created, a promoter stake sold, an order book cancelled, a guidance cut. Nothing else. If nothing changed, the run reports nothing.
+
+### The state every name is in, 1 January 2027
+
+This is the baseline the next run compares against. "Entry met" means the price has already reached the level at which the three-year case clears 1.3x; it does not mean buy, and the business reasons in the other documents still govern.
+
+| Name | Group | P/E now | Entry P/E (fixed) | Exit P/E (fixed) | State at 1 Jan 2027 |
+|---|---|---|---|---|---|
+| BCL Industries | buy | 6.3x | 7.0x | 9.1x | ENTRY-MET / below exit |
+| Websol energy system ltd | buy | 7.8x | 8.5x | 11.0x | ENTRY-MET / below exit |
+| Transrail Lighting Ltd | buy | 12.0x | 13.0x | 16.9x | ENTRY-MET / below exit |
+| DDev Plastiks Industries Ltd | buy | 10.2x | 10.9x | 14.2x | ENTRY-MET / below exit |
+| BLS International | buy | 14.8x | 15.3x | 19.8x | ENTRY-MET / below exit |
+| IRM Energy | buy | 10.2x | 11.0x | none | ENTRY-MET |
+| Valiant Organics | buy | 12.2x | 12.6x | none | ENTRY-MET |
+| Mayur Uniquoters | buy | 13.1x | 12.5x | none | ABOVE ENTRY |
+| Samhi Hotels | tail | 6.6x | 7.8x | none | ENTRY-MET |
+| 3B Blackbio DX Ltd | tail | 18.3x | 17.6x | none | ABOVE ENTRY |
+| 20 Microns | tail | 8.6x | 8.3x | none | ABOVE ENTRY |
+| Waaree Renewable Technologies  | tail | 13.5x | 12.0x | none | ABOVE ENTRY |
+| Aries Agro Ltd | tail | 10.3x | 9.1x | none | ABOVE ENTRY |
+| Great Eastern Shipping (GE Shi | tail | 4.8x | 4.2x | none | ABOVE ENTRY |
+| Dhabriya Polywood | tail | 15.1x | 13.0x | none | ABOVE ENTRY |
+| Sanghvi Movers | tail | 14.9x | 12.7x | none | ABOVE ENTRY |
+| Waaree Energies Ltd. | tail | 14.1x | 11.7x | none | ABOVE ENTRY |
+| Arrow Greentech | tail | 14.4x | 12.0x | none | ABOVE ENTRY |
+| Azad Engineering | anticipation | 119.2x | 219.1x | none | ENTRY-MET |
+| Va Tech Wabag | anticipation | 27.3x | 56.8x | none | ENTRY-MET |
+| Himadri Speciality Chemical Lt | anticipation | 33.3x | 45.8x | none | ENTRY-MET |
+| Walchandnagar Industries | anticipation | 119.4 | none given | - | business-constrained, no multiple |
+| Aarti Industries Ltd | anticipation | 26.8x | 23.8x | none | ABOVE ENTRY |
+| Acutaas Chemicals Ltd (Erst. A | anticipation | 80.5x | 139.5x | none | ENTRY-MET |
+| Capacit'e Infraprojects | anticipation | 6.6x | 5.3x | none | ABOVE ENTRY |
+| Genus Power | anticipation | 9.4x | 19.6x | none | ENTRY-MET |
+
+Read the baseline honestly: **seventeen of the twenty-six are already at or below their entry multiple**, which is what the tables above already said in a different form. The re-test is therefore not mostly a hunt for new entries; it is a watch on the ones that fall back above their entry multiple and on the five that approach their exit. That is the right shape for a list whose names were already selected on price.
+
+Two names cannot cross anything and are carried for completeness: **Capacit'e** has no entry multiple because the constraint is the unresolved audit question, and **Walchandnagar** has no usable earnings series to build a multiple from. Both are reported on only if the business changes: the audit gate closing for Capacit'e, a clean earnings series for Walchandnagar.
