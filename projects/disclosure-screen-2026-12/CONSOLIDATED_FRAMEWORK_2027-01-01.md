@@ -25,38 +25,39 @@ It is not invented here. The repo already holds the work: `projects/valuepickr-o
 ## The list
 
 | # | Name | Ticker | Price | P/E today | Master | Qual | Reinv | Price | Cons | Asym | Verdict | Size | The line that decides it |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|| 1 | Acutaas Chemicals Ltd (Erst. A | ACUTAAS | Rs 4,305.00 | 80.5x | **82** | 84 | 81 | 60 | 100 | 83 | own | too large for the mandate | High-return pharma intermediates at 80x; the framework pays for the reinvestment, not the multiple. |
-| 2 | Waaree Renewable Technologies  | WAAREERTL | Rs 615.60 | 13.5x | **81** | 100 | 100 | 45 | 100 | 69 | own | tenfold possible | 100 on quality and 100 on reinvestment, and the only name in the list that scores top on both. |
-| 3 | Va Tech Wabag | WABAG | Rs 1,808.90 | 27.3x | **79** | 69 | 96 | 60 | 100 | 71 | own | compounder, not a tenfold | A 3.2x order book, 46% incremental return on capital and almost no debt, at 27x. |
-| 4 | TD Power Systems | TDPOWERSYS | Rs 576.45 | 53.3x | **78** | 74 | 80 | 60 | 100 | 73 | own | compounder, not a tenfold | 41% incremental return, 53x, and an order book at 0.7x revenue. |
-| 5 | Transrail Lighting Ltd | TRANSRAILL | Rs 374.20 | 12.0x | **77** | 92 | 79 | 54 | 100 | 65 | own | tenfold possible | 92 on quality, 100 on consistency, 2.0x order book, 12x. |
-| 6 | HBL Engineering | HBLENGINE | Rs 733.20 | 34.7x | **76** | 86 | 94 | 60 | 50 | 72 | own | compounder, not a tenfold | 78% incremental return on capital at 34.7x, with capacity being added. |
-| 7 | BLS International | BLS | Rs 273.85 | 14.8x | **75** | 88 | 74 | 52 | 100 | 68 | own | compounder, not a tenfold | 88 on quality, 30% ROCE, 1.19x cash conversion. |
-| 8 | Waaree Energies Ltd. | WAAREEENER | Rs 1,908.00 | 14.1x | **75** | 98 | 75 | 42 | 100 | 66 | own | too large for the mandate | 98 on quality and a Rs 49,000 Cr order book at 14x. |
-| 9 | DDev Plastiks Industries Ltd | DDEVPLSTIK | Rs 216.68 | 10.2x | **73** | 88 | 60 | 53 | 100 | 72 | own | tenfold possible | 88 on quality, ROCE 31-45%, no pledge, no dilution, at 10x. |
-| 10 | 3B Blackbio DX Ltd | 3BBLACKBIO | Rs 1,260.90 | 18.3x | **72** | 81 | 70 | 48 | 100 | 73 | own | tenfold possible | 81 on quality, 25.5% ROCE, no debt, at 18x. |
-| 11 | Arrow Greentech | ARROWGREEN | Rs 687.05 | 14.4x | **72** | 80 | 77 | 42 | 100 | 73 | own | tenfold possible | 80 on quality, 29.6% ROCE, no debt, at 14x. |
-| 12 | Shaily Engineering Plastics | SHAILY | Rs 3,778.50 | 93.4x | **68** | 55 | 94 | 60 | 100 | 77 | wait for a multiple | compounder, not a tenfold | 94 on reinvestment and 77 on asymmetry. |
-| 13 | Websol energy system ltd | WEBELSOLAR | Rs 62.35 | 7.8x | **68** | 66 | 100 | 54 | 50 | 67 | wait for a multiple | tenfold possible | 100 on reinvestment, 7.8x, net cash. |
-| 14 | Aries Agro Ltd | ARIES | Rs 412.65 | 10.3x | **67** | 62 | 77 | 44 | 100 | 69 | wait for a multiple | tenfold possible | Debtor days from 118 to 46 and ROCE from 13% to 21%. |
-| 15 | Mayur Uniquoters | MAYURUNIQ | Rs 677.55 | 13.1x | **64** | 80 | 67 | 48 | 50 | 73 | wait for a multiple | tenfold possible | 80 on quality, net cash, six quarters of growth. |
-| 16 | Dhabriya Polywood | DHABRIYA | Rs 475.25 | 15.1x | **61** | 68 | 87 | 43 | 50 | 57 | wait for a multiple | tenfold possible | 87 on reinvestment, 25.5% ROCE. |
-| 17 | Sanghvi Movers | SANGHVIMOV | Rs 348.45 | 14.9x | **60** | 56 | 55 | 43 | 100 | 59 | wait for a multiple | tenfold possible | 14.9x, 15-16% ROCE, fleet being paid for. |
-| 18 | Genus Power | GENUSPOWER | Rs 226.45 | 9.4x | **59** | 32 | 71 | 60 | 100 | 45 | wait for a multiple | tenfold possible | 100 on consistency and 100 on price on the growth case. |
-| 19 | 20 Microns | 20MICRONS | Rs 157.76 | 8.6x | **59** | 71 | 58 | 48 | 50 | 64 | wait for a multiple | tenfold possible | 71 on quality, 8.6x, almost no debt. |
-| 20 | Privi Speciality Chemicals | PRIVISCL | Rs 4,073.60 | 43.0x | **57** | 52 | 93 | 60 | 100 | 54 | wait for a multiple | compounder, not a tenfold | 93 on reinvestment: 7,200 MTPA commissioned at an 80% incremental return. |
-| 21 | Himadri Speciality Chemical Lt | HSCL | Rs 567.05 | 33.3x | **55** | 61 | 77 | 60 | 0 | 69 | wait for a multiple | too large for the mandate | 77 on reinvestment: 50,000 MTPA of carbon capacity installed. |
-| 22 | Manorama Industries | MANORAMA | Rs 1,586.40 | 33.4x | **53** | 34 | 96 | 60 | 50 | 59 | pass | tenfold possible | 96 on reinvestment: capacity from 15,000 to 40,000 MTPA. |
-| 23 | Great Eastern Shipping (GE Shi | GESHIP | Rs 1,496.40 | 4.8x | **48** | 56 | 25 | 43 | 50 | 71 | pass | compounder, not a tenfold | 4.8x and a strong balance sheet. |
-| 24 | BCL Industries | BCLIND | Rs 26.85 | 6.3x | **46** | 45 | 60 | 55 | 0 | 56 | pass | tenfold possible | Cheap at 6.3x and 0.83x book, with 2.1x cash conversion. |
-| 25 | IRM Energy | IRMENERGY | Rs 213.31 | 10.2x | **44** | 46 | 40 | 54 | 0 | 71 | pass | tenfold possible | 0.84x book and sales up 29%. |
-| 26 | Jeena Sikho Lifecare | JSLL | Rs 276.20 | 16.0x | **43** | 100 | 100 | 60 | - | 66 | pass | tenfold possible | 100 on quality and reinvestment. |
-| 27 | Azad Engineering | AZAD | Rs 2,546.30 | 119.2x | **41** | 22 | 54 | 60 | 0 | 80 | pass | compounder, not a tenfold | A Rs 6,080 Cr order book at 8.9x revenue. |
-| 28 | Samhi Hotels | SAMHI | Rs 151.78 | 6.6x | **40** | 26 | 53 | 59 | 0 | 50 | pass | tenfold possible | 6.6x on trailing profit. |
-| 29 | Valiant Organics | VALIANTORG | Rs 288.10 | 12.2x | **36** | 39 | 19 | 52 | 0 | 64 | pass | tenfold possible | 12.2x and 1.0x book. |
-| 30 | Aarti Industries Ltd | AARTIIND | Rs 437.60 | 26.8x | **33** | 32 | 40 | 44 | 0 | 51 | pass | compounder, not a tenfold | 40% sales growth. |
-| 31 | Capacit'e Infraprojects | CAPACITE | Rs 143.80 | 6.6x | **30** | 58 | 55 | 40 | 100 | 66 | pass | tenfold possible | A 3.2x order book at 6.6x. |
-| 32 | Walchandnagar Industries | WALCHANNAG | Rs 162.73 | 119.4x | **23** | 23 | - | - | 0 | 54 | pass | tenfold possible | A 2.1x order book. |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | Acutaas Chemicals Ltd (Erst. A | ACUTAAS | Rs 4,305.00 | 80.5x | **82.2** | 83.5 | 80.8 | 60.0 | 100.0 | 82.6 | own | too large for the mandate | High-return pharma intermediates at 80x; the framework pays for the reinvestment, not the multiple. |
+| 2 | Waaree Renewable Technologies  | WAAREERTL | Rs 615.60 | 13.5x | **81.5** | 100.0 | 100.0 | 44.6 | 100.0 | 68.8 | own | tenfold possible | 100 on quality and 100 on reinvestment, and the only name in the list that scores top on both. |
+| 3 | Va Tech Wabag | WABAG | Rs 1,808.90 | 27.3x | **79.5** | 69.2 | 95.7 | 60.0 | 100.0 | 70.6 | own | compounder, not a tenfold | A 3.2x order book, 46% incremental return on capital and almost no debt, at 27x. |
+| 4 | TD Power Systems | TDPOWERSYS | Rs 576.45 | 53.3x | **77.6** | 74.2 | 79.8 | 60.0 | 100.0 | 72.5 | own | compounder, not a tenfold | 41% incremental return, 53x, and an order book at 0.7x revenue. |
+| 5 | Transrail Lighting Ltd | TRANSRAILL | Rs 374.20 | 12.0x | **77.2** | 92.5 | 79.0 | 54.2 | 100.0 | 65.1 | own | tenfold possible | 92 on quality, 100 on consistency, 2.0x order book, 12x. |
+| 6 | HBL Engineering | HBLENGINE | Rs 733.20 | 34.7x | **75.5** | 86.0 | 93.8 | 60.0 | 50.0 | 72.2 | own | compounder, not a tenfold | 78% incremental return on capital at 34.7x, with capacity being added. |
+| 7 | BLS International | BLS | Rs 273.85 | 14.8x | **74.9** | 87.5 | 74.5 | 51.5 | 100.0 | 68.3 | own | compounder, not a tenfold | 88 on quality, 30% ROCE, 1.19x cash conversion. |
+| 8 | Waaree Energies Ltd. | WAAREEENER | Rs 1,908.00 | 14.1x | **74.7** | 97.5 | 75.1 | 41.5 | 100.0 | 66.2 | own | too large for the mandate | 98 on quality and a Rs 49,000 Cr order book at 14x. |
+| 9 | DDev Plastiks Industries Ltd | DDEVPLSTIK | Rs 216.68 | 10.2x | **73.1** | 88.4 | 59.5 | 53.5 | 100.0 | 71.5 | own | tenfold possible | 88 on quality, ROCE 31-45%, no pledge, no dilution, at 10x. |
+| 10 | 3B Blackbio DX Ltd | 3BBLACKBIO | Rs 1,260.90 | 18.3x | **72.1** | 81.2 | 69.6 | 48.1 | 100.0 | 72.6 | own | tenfold possible | 81 on quality, 25.5% ROCE, no debt, at 18x. |
+| 11 | Arrow Greentech | ARROWGREEN | Rs 687.05 | 14.4x | **71.8** | 80.5 | 76.7 | 41.5 | 100.0 | 72.7 | own | tenfold possible | 80 on quality, 29.6% ROCE, no debt, at 14x. |
+| 12 | Shaily Engineering Plastics | SHAILY | Rs 3,778.50 | 93.4x | **68.5** | 54.8 | 94.3 | 60.0 | 100.0 | 76.6 | wait for a multiple | compounder, not a tenfold | 94 on reinvestment and 77 on asymmetry. |
+| 13 | Websol energy system ltd | WEBELSOLAR | Rs 62.35 | 7.8x | **67.6** | 65.7 | 100.0 | 54.2 | 50.0 | 67.5 | wait for a multiple | tenfold possible | 100 on reinvestment, 7.8x, net cash. |
+| 14 | Aries Agro Ltd | ARIES | Rs 412.65 | 10.3x | **67.3** | 62.2 | 76.8 | 44.2 | 100.0 | 68.6 | wait for a multiple | tenfold possible | Debtor days from 118 to 46 and ROCE from 13% to 21%. |
+| 15 | Mayur Uniquoters | MAYURUNIQ | Rs 677.55 | 13.1x | **63.8** | 80.0 | 67.4 | 47.7 | 50.0 | 72.8 | wait for a multiple | tenfold possible | 80 on quality, net cash, six quarters of growth. |
+| 16 | Dhabriya Polywood | DHABRIYA | Rs 475.25 | 15.1x | **61.3** | 68.5 | 86.6 | 43.1 | 50.0 | 57.3 | wait for a multiple | tenfold possible | 87 on reinvestment, 25.5% ROCE. |
+| 17 | Sanghvi Movers | SANGHVIMOV | Rs 348.45 | 14.9x | **59.6** | 56.0 | 55.2 | 42.7 | 100.0 | 59.3 | wait for a multiple | tenfold possible | 14.9x, 15-16% ROCE, fleet being paid for. |
+| 18 | Genus Power | GENUSPOWER | Rs 226.45 | 9.4x | **59.1** | 32.4 | 71.3 | 60.0 | 100.0 | 45.3 | wait for a multiple | tenfold possible | 100 on consistency and 100 on price on the growth case. |
+| 19 | 20 Microns | 20MICRONS | Rs 157.76 | 8.6x | **58.5** | 71.2 | 57.6 | 48.1 | 50.0 | 64.4 | wait for a multiple | tenfold possible | 71 on quality, 8.6x, almost no debt. |
+| 20 | Privi Speciality Chemicals | PRIVISCL | Rs 4,073.60 | 43.0x | **56.9** | 52.0 | 93.3 | 60.0 | 100.0 | 53.7 | wait for a multiple | compounder, not a tenfold | 93 on reinvestment: 7,200 MTPA commissioned at an 80% incremental return. |
+| 21 | Himadri Speciality Chemical Lt | HSCL | Rs 567.05 | 33.3x | **55.5** | 61.0 | 77.4 | 60.0 | 0.0 | 68.6 | wait for a multiple | too large for the mandate | 77 on reinvestment: 50,000 MTPA of carbon capacity installed. |
+| 22 | Manorama Industries | MANORAMA | Rs 1,586.40 | 33.4x | **53.1** | 34.2 | 96.0 | 60.0 | 50.0 | 59.1 | pass | tenfold possible | 96 on reinvestment: capacity from 15,000 to 40,000 MTPA. |
+| 23 | Great Eastern Shipping (GE Shi | GESHIP | Rs 1,496.40 | 4.8x | **48.1** | 56.0 | 25.1 | 43.5 | 50.0 | 71.3 | pass | compounder, not a tenfold | 4.8x and a strong balance sheet. |
+| 24 | BCL Industries | BCLIND | Rs 26.85 | 6.3x | **45.7** | 45.2 | 60.4 | 55.4 | 0.0 | 56.4 | pass | tenfold possible | Cheap at 6.3x and 0.83x book, with 2.1x cash conversion. |
+| 25 | IRM Energy | IRMENERGY | Rs 213.31 | 10.2x | **43.6** | 46.0 | 40.0 | 53.8 | 0.0 | 71.0 | pass | tenfold possible | 0.84x book and sales up 29%. |
+| 26 | Jeena Sikho Lifecare | JSLL | Rs 276.20 | 16.0x | **43.0** | 100.0 | 100.0 | 60.0 | - | 65.7 | pass | tenfold possible | 100 on quality and reinvestment. |
+| 27 | Azad Engineering | AZAD | Rs 2,546.30 | 119.2x | **40.7** | 21.8 | 53.6 | 60.0 | 0.0 | 79.7 | pass | compounder, not a tenfold | A Rs 6,080 Cr order book at 8.9x revenue. |
+| 28 | Samhi Hotels | SAMHI | Rs 151.78 | 6.6x | **39.5** | 26.2 | 53.4 | 58.8 | 0.0 | 50.3 | pass | tenfold possible | 6.6x on trailing profit. |
+| 29 | Valiant Organics | VALIANTORG | Rs 288.10 | 12.2x | **36.1** | 39.0 | 19.2 | 51.5 | 0.0 | 64.0 | pass | tenfold possible | 12.2x and 1.0x book. |
+| 30 | Aarti Industries Ltd | AARTIIND | Rs 437.60 | 26.8x | **33.3** | 32.0 | 40.0 | 44.3 | 0.0 | 50.8 | pass | compounder, not a tenfold | 40% sales growth. |
+| 31 | Capacit'e Infraprojects | CAPACITE | Rs 143.80 | 6.6x | **30.2** | 57.9 | 54.8 | 40.4 | 100.0 | 66.2 | pass | tenfold possible | A 3.2x order book at 6.6x. |
+| 32 | Walchandnagar Industries | WALCHANNAG | Rs 162.73 | 119.4x | **22.7** | 23.0 | - | - | 0.0 | 54.2 | pass | tenfold possible | A 2.1x order book. |
 
 ## What the list says, read as a whole
 
