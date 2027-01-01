@@ -88,3 +88,13 @@ He pushed back that the ranked list is value-biased, and the pushback is right: 
 199 of the 348 have the annual profit and capital series the construction needs; 30 do not and are recorded as unrated rather than failed. Nine names carry both a high incremental return and a dated, page-cited reinvestment fact: Waaree Renewable, Jeena Sikho, Privi Speciality, HBL Engineering, Manorama, Va Tech Wabag, Shaily Engineering, TD Power and Transrail. Eight more score as well but are capped by size, and nine score well with the reinvestment evidence not in hand and are named as such with what is missing.
 
 The document states the risk difference plainly rather than implying this is the safer sleeve: the loss case here is a 55-80% loss, against 40-50% in the value list, because a growth name that stops growing loses the earnings and the multiple. No stops and no price targets are given for this sleeve, because none was computed for it.
+
+### Revision 9, 1 January 2027: the watch list moves from prices to multiples
+
+He asked for the watch levels to be held on multiples rather than rupee prices, because earnings move every quarter and a rupee level goes stale the moment results land. `MULTIPLE_WATCHLIST_2027-01-01.md` covers all twenty-six names - the eight buys, the ten-name tail and the eight anticipation names - with today's P/E and EV/EBITDA, the entry multiple at which the three-year case clears 1.3x, the exit multiple that replaces the rupee stop for the five that had one, and the rupee equivalent labelled as today's only.
+
+The arithmetic is stated so it can be re-derived: **entry multiple = today's multiple x W / 1.3** and **exit multiple = today's multiple x W**, because every scenario scales the outcome inversely with the price paid. The five rupee stops read as 9.1x (BCL), 11.0x (Websol), 16.9x (Transrail), 14.2x (DDev) and 19.8x (BLS). Capacit'e and Walchandnagar get no entry multiple and the document says why: an unresolved audit gate is not a price question, and Walchandnagar has no usable earnings series to build a multiple from.
+
+The document also records where the two constructions visibly disagree: on the growth case Va Tech Wabag, Genus Power, Acutaas and Azad already clear 1.3x at today's prices, and the value construction rejects all four. Both are assumptions about the same future and the document says so rather than picking one silently.
+
+**Re-test cadence set to the results season, not the calendar month:** a scheduled wake on the 14th of January, April, July and October at 18:00 IST that recomputes trailing earnings and EBITDA, restates the rupee equivalents, and reports only the names that crossed an entry or exit multiple.
