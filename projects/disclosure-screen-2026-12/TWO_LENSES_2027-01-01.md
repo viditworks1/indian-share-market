@@ -101,3 +101,68 @@ Three of the eight are owns in Lens A (Transrail 1.41x, DDev 1.39x, Websol 1.41x
 - **121 of the 348 score zero.** That means no evidence was recorded, not that no step-change exists. The order-book and capacity extraction covers the 115 names with an annual report in hand; the sales and promoter tells cover the 227 with a filings series.
 - **Order book was extracted for 12 names and verified for all 12; capacity was extracted for 21 and accepted as company-owned for 11.** The rest were rejected as industry statistics or sustainability mentions, which is this lens's characteristic failure mode. Two examples rejected: a "500 GW" national renewable target and a director's biography mentioning a power plant.
 - **No policy claim rests on a forum post.** Where a policy tailwind matters it is cited to the annual report page that states it, or it is absent.
+
+---
+
+## Revision 3, 1 January 2027: the names the valuation lens hid
+
+The overlap in Revision 2 was computed among names that already cleared valuation, so by construction it could only confirm the other lens. This section is the opposite cut: **names that fail valuation today and carry a dated, contracted step-change.** They are a watchlist, not owns. Nothing here is promoted on anticipation alone.
+
+**The catch-up arithmetic, stated once and applied to each.** To double in three years with the multiple 30% lower than today, profit has to grow 2.86x, which is 42% a year compounded. That is the bar. A step-change that cannot plausibly deliver something near it is not a mismatch, it is an expensive stock.
+
+| Name | P/E today | The step-change, dated | Measured against | What would have to be true |
+|---|---|---|---|---|
+| Himadri Speciality | 33.5x | 50,000 MTPA of additional speciality carbon capacity (FY25 annual report, p81) | TTM profit Rs 859 Cr; sales of the last four quarters 25% above the prior four; promoter up 0.92 points to 52.49% | The new capacity has to add roughly 40% to revenue at the current margin, and the carbon black spread has to hold. At 42% a year the bar is three years of that compounding, not one. |
+| Aarti Industries | 26.2x | Large-scale NCB plant commissioned during the year (FY25 annual report, p14) | TTM profit Rs 593 Cr; sales +40% | The NCB plant has to earn a normal return rather than the thin spread the rest of the portfolio earns. Aarti's problem has never been demand, it is capital intensity. |
+| Acutaas Chemicals | 79.3x | Total installed capacity of 1,100 KL across the new units (FY25 annual report, p13) | TTM profit Rs 438 Cr; sales +45%; ROCE 31.6% | 79x needs the growth to continue at 40%+ for three years without a pause. The capacity supports it; the multiple leaves no room for a slip. |
+| Exide Industries | 33.0x | Cell manufacturing capacity of 12 GW being built across three factories (FY25 annual report, p99) | TTM profit Rs 1,050 Cr; sales +13% | The 12 GW has to convert to revenue at lithium-cell margins, against Chinese import prices, inside three years. The policy support is real: the PLI ACC scheme and the ALMM-style protection being built for cells. |
+| Genus Power | 9.9x | Sales of the last four quarters 42% above the prior four; promoter up 0.62 points to 39.96% | TTM profit Rs 668 Cr at 9.9x | Cheapest name on this list by a distance. The step-change is the smart-meter tender pipeline under the distribution reforms; what has to be true is that the orders convert at the margin they are being booked at. |
+| KPI Green Energy | 11.8x | Sales +27%; promoter up 2.61 points to 51.86% | TTM profit Rs 468 Cr at 11.8x | The order book is in captive solar; the risk is receivables from state discoms, not demand. |
+| Neuland Laboratories | 65.4x | Total manufacturing capacity of 1,174 KL (FY25 annual report, p71) | TTM profit Rs 454 Cr; sales +51% | CDMO capacity is real and the sales are following it. At 65x the bar is that the current growth rate is the new normal, not a spike. |
+| Azad Engineering | 120x | Sales +29%; promoter up 0.42 points to 55.84% | TTM profit Rs 138 Cr at 120x | Defence and energy components with a long qualification cycle. At 120x, 42% a year for three years is not enough; it needs more, and that is the whole objection. |
+| PC Jeweller | 14.1x | Sales +29%; promoter up 0.45 points to 37.64% | TTM profit Rs 896 Cr at 14.1x | A jewellery turnaround with a balance-sheet history. The profit is real; the question is whether it survives a gold-price cycle. |
+| Raymond Realty | 11.9x | Sales of the last four quarters 148% above the prior four; promoter up 2.06 points to 50.93% | TTM profit Rs 294 Cr at 11.9x | The demerged real-estate arm at 11.9x with pre-sales converting. Real estate earnings are lumpy and the 148% is a low base; what has to be true is that the launch pipeline keeps the base rising. |
+| Affle 3i | 44.5x | Sales +20%; promoter up 0.87 points to 55.82% | TTM profit Rs 497 Cr at 44.5x | Adtech at 44x needs the mobile inventory to keep compounding; a 20% growth rate does not clear a 42% bar. |
+| Capacit'e Infraprojects | 6.6x | Order book **Rs 9,011 Cr, 3.2x trailing revenue** (FY25 annual report, p6) | TTM revenue Rs 2,787 Cr; sales +12% | The strongest contracted step-change in the entire universe, at 6.6x, and it is an avoid because of the audit gate: a qualified opinion and Rs 273.68 Cr of contingent liabilities including Rs 168.53 Cr of guarantees for an associate. If that gate were cleared it would be the best name on this page. |
+
+**What this list is and is not.** It is the set the valuation lens could not see: eleven names where the evidence of a change is dated and the price has not taken it in. It is not a set of owns, because on each one there is a named reason the price might be right: a spread that may not hold, a qualification, a cycle, a multiple with no room. The one that would move to an own first is **Genus Power** at 9.9x, where the growth is already in the sales line and the multiple has not followed.
+
+## Revision 3: the dated policy facts
+
+Four policies matter enough to be scored, and each is cited to a government source with its date. These are the only policy claims in this document.
+
+| Policy | The dated fact | Source | Who it touches |
+|---|---|---|---|
+| Ethanol blending | India achieved 20% blending with petrol in November 2025; grain-based ethanol was 75% of supply in ESY 2025-26; and as of 23 July 2026 the government had taken no decision on raising the blend beyond 20% | The Hindu BusinessLine, 19 Dec 2025; PIB release 23 Jul 2026 (PRID 2288271) | BCL Industries and every ethanol name: the mandate is met, so growth has to come from capacity share rather than the blend curve. That caps the anticipation score for the sector. |
+| Solar cells under ALMM | ALMM List-II for solar PV cells took effect on 1 June 2026, and on 25 May 2026 the ministry confirmed there would be no blanket extension | PIB 10 Dec 2024 (PRID 2082901); PIB 25 May 2026 (PRID 2265119) | Websol and every domestic cell maker: a dated barrier against imported cells. This is the strongest dated tailwind behind any name in the portfolio. |
+| Transmission build-out | The National Electricity Plan (Volume II, Transmission, October 2024) plans 1,91,000 ckm of lines and 1,270 GVA of transformation capacity for 2022-23 to 2031-32, with investment estimated above Rs 10 lakh crore | CEA, National Electricity Plan Vol II, October 2024; PIB 14 Oct 2024 | Transrail, KEI and the T&D contractors: a ten-year visible pipeline with a published number. |
+| Defence indigenisation | The Ministry of Defence notified the fifth positive indigenisation list of 346 items on 16 July 2024 | PIB 16 Jul 2024 (PRID 2033615) | Data Patterns, Astra Microwave, Zen Technologies, Azad Engineering: a dated list that restricts imports of the items on it. |
+
+Two things this does not do. It does not score a policy where the only evidence is a forum post, and it does not treat a policy as a company-level fact: the ethanol mandate is met, which is a headwind for new capacity rather than a tailwind, and saying so is the point of dating the claim.
+
+---
+
+## Revision 4, 1 January 2027: coverage widened, and a name at the top
+
+**Coverage.** Annual reports are now in hand for **181 of the 348** names, up from 115. The order-book tell is extracted for 20 of them and the capacity tell for 32, both verified against the sentence and page. Nineteen names have no retrievable annual report from the source and are recorded as such rather than left blank; 148 still to fetch, of which 40 already score 2 or more on the tells that do not need an annual report.
+
+**A new name at the top of the anticipation ranking: Azad Engineering, 6 points.**
+
+| Tell | The dated fact | Measured against |
+|---|---|---|
+| Order book | **Rs 6,080 Cr**, of which Rs 3,500 Cr energy, Rs 1,720 Cr aerospace and defence and Rs 850 Cr oil and gas, described as long-term contracts (FY25 annual report, p11) | Trailing revenue Rs 684 Cr, so the order book is **8.9x revenue**, the highest multiple in the universe by a wide margin |
+| Sales | Last four quarters 29% above the prior four | Trailing profit Rs 138 Cr |
+| Promoter | Holding up 0.42 points over four quarters to 55.84% | — |
+
+That is the archetype the second lens exists to find: a name that fails valuation badly (120x earnings) and carries the largest contracted step-change in the set. **It is still not an own**, and the reason is arithmetic rather than doubt about the order book: at 120x, doubling in three years with the multiple 30% lower needs profit to compound at 42% a year, and 8.9x revenue of contracted work delivered over four to five years at a normal margin does not produce 42% earnings growth for three years from a standing start. What would change that: the energy segment converting faster than the contract tenor implies, and the margin on it being better than the 20% the current profit implies.
+
+**Other names that entered or moved in the top ten with the wider coverage:**
+
+| Name | Score | The new dated fact |
+|---|---|---|
+| Larsen & Toubro | 3 | Order book **Rs 5,79,137 Cr, 1.9x trailing revenue** (FY25 annual report, p38). A giant, and the arithmetic of size excludes it from a tenfold regardless. |
+| Solar Industries | 3 | Order book Rs 15,000 Cr, 1.17x trailing revenue (FY25 annual report), sales 53% above the prior four quarters |
+| Godawari Power & Ispat | 2 | 20 MW biomass capacity commissioned alongside sponge iron and steel (FY25 annual report) |
+| Manorama Industries | 2 | 30,000 TPA and 25,000 TPA fractionation plants commissioned (FY25 annual report) |
+
+**The gap that remains, stated plainly.** 167 names still have no annual report in hand. The source serves roughly six to eight a minute and refuses the rest, and nineteen names have no page at all. That work continues in the next pass; until it is done, a zero for those names means no evidence recorded, not no step-change, and the document says so in the limits section rather than in a footnote.
