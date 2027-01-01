@@ -98,3 +98,9 @@ The arithmetic is stated so it can be re-derived: **entry multiple = today's mul
 The document also records where the two constructions visibly disagree: on the growth case Va Tech Wabag, Genus Power, Acutaas and Azad already clear 1.3x at today's prices, and the value construction rejects all four. Both are assumptions about the same future and the document says so rather than picking one silently.
 
 **Re-test cadence set to the results season, not the calendar month:** a scheduled wake on the 14th of January, April, July and October at 18:00 IST that recomputes trailing earnings and EBITDA, restates the rupee equivalents, and reports only the names that crossed an entry or exit multiple.
+
+### Revision 10, 1 January 2027: the shortlist as a PDF
+
+`report/shortlist_26_companies_2027-01-01.pdf`, ten pages, built from the documents in this folder by `scripts/build_shortlist_pdf.py`. Front page: the eight buys with price, weighted return, entry multiple and exit multiple, plus the index of the ten in the tail and the eight on watch. Then a card per name - what the business does, the four numbers that decide it, what carries the case with its annual-report page, what breaks it, and the documents the figures come from - ordered buys, tail, watch. Last page: what is not known, including the 56 names with no annual report, the two with no entry multiple, the three with no exit multiple, and the IGI and Waaree Renewable open questions.
+
+Every figure is parsed from `INVEST_RANKING_2027-01-01.md`, `MULTIPLE_WATCHLIST_2027-01-01.md`, `GROWTH_SLEEVE_2027-01-01.md` and `FINAL_RANKED_348_2027-01-01.md`, so the PDF cannot drift from them without the script changing. Rendered pages were inspected one by one before it was called done.

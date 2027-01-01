@@ -158,10 +158,10 @@ This is the baseline the next run compares against. "Entry met" means the price 
 | Azad Engineering | anticipation | 119.2x | 219.1x | none | ENTRY-MET |
 | Va Tech Wabag | anticipation | 27.3x | 56.8x | none | ENTRY-MET |
 | Himadri Speciality Chemical Lt | anticipation | 33.3x | 45.8x | none | ENTRY-MET |
-| Walchandnagar Industries | anticipation | 119.4 | none given | - | business-constrained, no multiple |
+| Walchandnagar Industries | anticipation | 119.4 | none given | none | business-constrained, no multiple |
 | Aarti Industries Ltd | anticipation | 26.8x | 23.8x | none | ABOVE ENTRY |
 | Acutaas Chemicals Ltd (Erst. A | anticipation | 80.5x | 139.5x | none | ENTRY-MET |
-| Capacit'e Infraprojects | anticipation | 6.6x | 5.3x | none | ABOVE ENTRY |
+| Capacit'e Infraprojects | anticipation | 6.6x | none given | none | business-constrained, no multiple |
 | Genus Power | anticipation | 9.4x | 19.6x | none | ENTRY-MET |
 
 Read the baseline honestly: **seventeen of the twenty-six are already at or below their entry multiple**, which is what the tables above already said in a different form. The re-test is therefore not mostly a hunt for new entries; it is a watch on the ones that fall back above their entry multiple and on the five that approach their exit. That is the right shape for a list whose names were already selected on price.
