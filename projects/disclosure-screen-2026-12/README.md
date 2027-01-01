@@ -72,3 +72,11 @@ New files:
 - `INVEST_RANKING_2027-01-01.md` - the consolidated buy list and the anticipation watchlist.
 
 Corrections in this revision, stated rather than silently fixed: the Transrail order book is Rs 14,551 Cr at 2.0x revenue per the FY25 annual report p16, not the Rs 15,915 Cr written in Revision 1; the deliverable's prose counts are now the table counts (75 dived, 39 size-excluded, 132 fails, 102 data-thin, which is 348); and KMC Speciality Hospital, dived in batch 13 and dropped from the tables, is now row 75 of Part 1 as a dive without a return estimate.
+
+### Revision 7, 1 January 2027: one recommendation instead of two lists
+
+He asked for a single final recommendation rather than two ranked lists. `INVEST_RANKING_2027-01-01.md` is now revision 2: **eight buys, equal weight, no single name above 15% of the equity allocation** - BCL Industries, Websol, Transrail Lighting, DDev Plastiks, BLS International, IRM Energy, Valiant Organics, Mayur Uniquoters.
+
+Below them sit the other ten of the previous eighteen as a tail he adds only if he wants more names, in ranked order and each with the reason it is not one of the eight; SAMHI leads that tail at 1.53x, cut because 8.0x reported earnings is about 21x on the deferred-tax credit with net debt near 3x EBITDA. The eight anticipation names sit below that as an explicit watch list, not a recommendation.
+
+Two things are deliberately absent rather than estimated: stops for IRM Energy, Valiant Organics and Mayur Uniquoters, because none was computed for those three, and any price target for any name. Five of the eight carry the stop computed with their dive. Nothing from revision 1 was deleted; the eighteen-name ordering survives as the tail.
