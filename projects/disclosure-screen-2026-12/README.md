@@ -55,3 +55,20 @@ New files:
 Every name in the universe now has either a dive or a stated reason. Batch 13 dived the last 27 small names that clear both gates (`DIVES_BATCH13_2027-01-01.md`, with individual files for the six watches); batch 14 dived the last 39, all of which are above Rs 10,000 Cr and are therefore excluded on size arithmetic rather than deferred (`DIVES_BATCH14_2027-01-01.md`).
 
 **75 names dived. Five owns. 348 of 348 rows carry a verdict or a stated reason.** The deliverable's four parts reconcile exactly: 75 dived, 39 excluded on size, 132 failed with their reason, 102 data-thin with the missing series named.
+
+### Revision 6, 1 January 2027: every name priced and tickered, and one ordered list
+
+He asked on 1 January for the ticker and the current price of every remaining name, and then for one consolidated ranking of what to invest in.
+
+**All 348 are priced.** 329 carry their NSE symbol, 19 carry a BSE symbol because the stock is BSE-only (mostly SME listings), and two (Dr Agarwal's Eye Hospital, Sunlite) carry the symbol their source page uses. Every row carries the price date next to the price, so a later re-check knows what it is comparing against: 336 rows are 1 January 2027, ten are 30 or 31 December 2026 where the last print is older, and two are a company page's last-traded price stamped with the read date. 346 prices come from the exchange feed behind Yahoo Finance's chart endpoint, two from the screener.in company page.
+
+Cross-check against the December screener scrape: 268 names carry both prices, and 239 of the 268 agree to within 3%. The 29 that differ are names that moved between the two reads; the largest gaps are ordinary small-cap December-to-January movement, not mapping errors.
+
+**One ordered list of what to invest in:** `INVEST_RANKING_2027-01-01.md`. Eighteen names are investable today, best first, each with ticker, price, price date, weighted expected return and one reason it ranks where it does; then the eight names that fail on valuation today but carry a dated, contracted step-change, each with the annual-report page behind it.
+
+New files:
+- `PRICES_2027-01-01.md` - the price and ticker register for all 348, in the deliverable's order.
+- `data/prices-2027-01-01.csv` - the same register, machine-readable.
+- `INVEST_RANKING_2027-01-01.md` - the consolidated buy list and the anticipation watchlist.
+
+Corrections in this revision, stated rather than silently fixed: the Transrail order book is Rs 14,551 Cr at 2.0x revenue per the FY25 annual report p16, not the Rs 15,915 Cr written in Revision 1; the deliverable's prose counts are now the table counts (75 dived, 39 size-excluded, 132 fails, 102 data-thin, which is 348); and KMC Speciality Hospital, dived in batch 13 and dropped from the tables, is now row 75 of Part 1 as a dive without a return estimate.
